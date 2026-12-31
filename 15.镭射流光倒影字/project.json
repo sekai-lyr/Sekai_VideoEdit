@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 7,
+  "name": "镭射流光倒影字",
+  "effect": "chrome-type",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "c86db70d035d36121a877386a6000c6f14dd4b9aa51a4749ec67ddd3418cd02b",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "56c7e6bb8548067bf5775450bde7a4182669c11e945310a7219342623465146a",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "ee27a476d47c7c4be52b4b4fad08799d07e322f42707870081118adbb4d148d1",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "3f4b35a0008ad0d287a20572ed391eff83fee372188fa51eef151715cc1bba82",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "bc90d5d84058f5ea183dfb6d696a1ee9fa4e3cae13e92943448a4feb35063187",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "5afbce63af57f3a9ddbd844ad84fb013f182279a555e5ee4b41e5f7a1acca9dd",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "d3f57fed2a50aad1e0c0b2521daa88842d01b3dcad4273c87b319c6187aa2ab2",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "df2c96351eed454ec9cc3615f144684c69a760ecc6ab9faa8d71553de87a11ae",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "3e8237911d13bdf635e47d5fee6f0dfeb14aa523e6957883b62772f39ac2898f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "88ff99989e53cf634dbdfadb021225e2fc325f3c4d761c87ac3297c6535d94ed",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "e43754886387f2e0d126736b63acf104dae8b83dea4a890f2216e82fc9a9d58a",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "13d0fc94bf97a348c94e418afb1a8ad910b992b8c45a4366a147d3986358739d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "49ab8b84e707ad15cbfb8ebd3945ef952e9e9dad84c80df9c2b447c75ef304f1",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "4b7225c2965e20088614a4279f3276446bcc75b5264f962b779353b29dc02a8c",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "3d243c83ec8d6e28ae6f21192cc39ef1bf51d719739af2032af71f81efc9371c",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "6aedce27911c524aae8e6a56dbd9fabb21c9f8c84358ef5e11c4f4a3b9171d52",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "3f1733cfb50933f2e07301d97fc1be1588201a58f4d71a77bc9aba57cb9b852d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "bdd4b9903e8c6d672397bc17002258690bb982652a78bffe44227fd8b4f858dd",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "1001aa1b83dcb5a0c49664e2786397224e8708d7102eb91585f8eb39cdc76c77",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "b1b2f771f4cb783c96d1927facb1b330643f8022fee381ab375388f85cd1dd1c",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "fa6905f1dc6ce5a3a73734923835e5fb3bba570cfa3a8774931e8198aee9a5b5",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "96446c80af2b2e91477e41b27f948b38302442ac1526f734616a88a8ead334b3",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "f464f9c965456d6d92b3a2dcf6850e74589521373e6a6bf972d770652d3cd841",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "ad065198cd09c8792e95e528dd34995f6ec5005a9c69dde8f1473c3329054be2",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      100.0
+    ],
+    [
+      325,
+      100.0
+    ],
+    [
+      535,
+      100.0
+    ],
+    [
+      640,
+      100.0
+    ],
+    [
+      115,
+      180.0
+    ],
+    [
+      220,
+      180.0
+    ],
+    [
+      325,
+      180.0
+    ],
+    [
+      430,
+      180.0
+    ],
+    [
+      535,
+      180.0
+    ],
+    [
+      640,
+      180.0
+    ],
+    [
+      745,
+      180.0
+    ],
+    [
+      220,
+      260.0
+    ],
+    [
+      325,
+      260.0
+    ],
+    [
+      430,
+      260.0
+    ],
+    [
+      535,
+      260.0
+    ],
+    [
+      640,
+      260.0
+    ],
+    [
+      325,
+      340.0
+    ],
+    [
+      430,
+      340.0
+    ],
+    [
+      535,
+      340.0
+    ],
+    [
+      430,
+      420.0
+    ]
+  ],
+  "reference": {
+    "id": 7,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794398848761 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794398848761.mp4"
+    ],
+    "duration": 46.8,
+    "sha256": "a97b059c56d49a48e46e3b7e0d356cef90ba1e7311dcf4e36df6ac5bb39918e3"
+  },
+  "visual": "黑底Love Color金属字内部持续流过蓝紫粉高光，下方翻转倒影渐隐，外沿微弱泛光。",
+  "timing": "0–1淡入；1–11高光沿文字横移并改变色相，倒影与主字同步；11–12淡出。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "无职转生",
+  "season": 3,
+  "anime_short": "转生",
+  "anime_roman": "MUSHOKU",
+  "music": {
+    "title": "決意の唄",
+    "source": "https://www.bilibili.com/video/BV1EDMP6PEBf/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "无职转生",
+    "season": 3
+  },
+  "material_key": "mushoku-s3-scenes"
+}

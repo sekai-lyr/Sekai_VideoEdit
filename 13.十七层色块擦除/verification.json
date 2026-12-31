@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "media_checks_pass": true,
+  "decoded_frames": 360,
+  "fps": 30.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "duration": 12.0,
+  "unique_source_files": 24,
+  "source_interval_overlaps": 0,
+  "looping_main_shots": 0,
+  "motion_changed_pixels": [
+    41827,
+    38795,
+    41139,
+    43813,
+    41722,
+    41609
+  ],
+  "audio_source_correlation": 0.9998826093889543,
+  "anime": "无职转生",
+  "music": {
+    "title": "旅人の唄",
+    "source": "https://www.bilibili.com/video/BV1LN4y1U7eB/?p=1",
+    "source_in": 45,
+    "duration": 12,
+    "anime": "无职转生",
+    "season": 1
+  },
+  "sha256": "594f3e2df08770175a664c3f3a766f4cf78e90263c3c574a7b8779f7eeb37a95",
+  "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+}

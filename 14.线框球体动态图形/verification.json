@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "media_checks_pass": true,
+  "decoded_frames": 360,
+  "fps": 30.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "duration": 12.0,
+  "unique_source_files": 24,
+  "source_interval_overlaps": 0,
+  "looping_main_shots": 0,
+  "motion_changed_pixels": [
+    39267,
+    57577,
+    19231,
+    57173,
+    57185,
+    44610
+  ],
+  "audio_source_correlation": 0.9999261251054877,
+  "anime": "无职转生",
+  "music": {
+    "title": "spiral",
+    "source": "https://www.bilibili.com/video/BV11a4y1q7mn/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "无职转生",
+    "season": 2
+  },
+  "sha256": "1dd109f18559dc050a014ac993f7e907c07dcb195eedad157056e512e18ce5c6",
+  "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+}

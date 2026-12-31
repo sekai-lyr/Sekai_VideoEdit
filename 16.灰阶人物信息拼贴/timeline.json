@@ -1,0 +1,41 @@
+{
+  "effect": "profile-collage",
+  "description": "横屏灰阶人物近景作背景，左侧三层圆形头像、右侧姓名和多行短句，细红点与编号组成信息海报。",
+  "timing": "0–1背景显现；1–3三圆头像依次入场；3–10短句逐行显现并轻视差；10–12信息完整保持。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "欢迎来到实力至上主义教室",
+    "season": 1,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "カーストルーム",
+    "source": "https://www.bilibili.com/video/BV1KWRLBsEBb/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "欢迎来到实力至上主义教室",
+    "season": 1
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}
