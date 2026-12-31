@@ -1,0 +1,10 @@
+{
+  "plugin": "video-lyric-pv@video-tutorials",
+  "version": "0.1.0",
+  "displayName": "歌词PV制作",
+  "marketplace": "视频剪辑特效",
+  "manifest_pass": true,
+  "installed_files_match": true,
+  "upstream_import_schema_pass": true,
+  "browser_mp4_export_tested": false
+}

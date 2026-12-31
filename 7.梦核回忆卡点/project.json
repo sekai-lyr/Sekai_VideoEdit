@@ -1,0 +1,325 @@
+{
+  "number": 7,
+  "title": "梦核回忆卡点",
+  "mode": "dream",
+  "duration": 20.0,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "seed": 20261030,
+  "headline": "记忆里的你",
+  "subtitle": "可塑性记忆",
+  "images": [
+    "clip-01.mp4",
+    "clip-02.mp4",
+    "clip-03.mp4",
+    "clip-04.mp4",
+    "clip-05.mp4",
+    "clip-06.mp4",
+    "clip-07.mp4",
+    "clip-08.mp4",
+    "clip-09.mp4",
+    "clip-10.mp4",
+    "clip-11.mp4",
+    "clip-12.mp4",
+    "clip-13.mp4",
+    "clip-14.mp4",
+    "clip-15.mp4",
+    "clip-16.mp4",
+    "clip-17.mp4",
+    "clip-18.mp4",
+    "clip-19.mp4",
+    "clip-20.mp4",
+    "clip-21.mp4",
+    "clip-22.mp4",
+    "clip-23.mp4",
+    "clip-24.mp4",
+    "clip-25.mp4",
+    "clip-26.mp4",
+    "clip-27.mp4",
+    "clip-28.mp4",
+    "clip-29.mp4",
+    "clip-30.mp4",
+    "clip-31.mp4",
+    "clip-32.mp4",
+    "clip-33.mp4"
+  ],
+  "character": "character.png",
+  "orbit_text": "与你同轨 · EVERY MEMORY HAS AN ORBIT · ",
+  "assets": "assets",
+  "review_times": [
+    0.9,
+    4.6,
+    8.3,
+    12.0,
+    15.7,
+    19.4
+  ],
+  "reference_url": "https://v.douyin.com/SlsV56LyQbI/",
+  "intro_lines": [
+    "总有一些相遇",
+    "留在记忆深处"
+  ],
+  "dream_caption": "PLASTIC MEMORIES",
+  "dream_word": "Memories",
+  "footer": "可塑性记忆",
+  "asset_origin": "用户指定日本动漫预告；见assets/sources.json",
+  "version": "3.2.0",
+  "focal_points": {},
+  "anime": "可塑性记忆",
+  "source_trim": [
+    0,
+    1
+  ],
+  "fit": "contain",
+  "music": "music.wav",
+  "music_tracks": [
+    {
+      "title": "Ring of Fortune",
+      "artist": "佐々木恵梨",
+      "source": "https://www.bilibili.com/video/BV17b411Y7Si/",
+      "uploader": "别利亚科夫",
+      "source_in": 45,
+      "duration": 20.0,
+      "source_sha256": "416f20336c0f6939cb0477d6f80cc7bde201a27fd918b487d58acba587756fd5"
+    }
+  ],
+  "cut_times": [
+    3.0,
+    3.6688,
+    4.1215,
+    4.8065,
+    5.2709,
+    5.7237,
+    6.3623,
+    6.9312,
+    7.3839,
+    7.8832,
+    8.4637,
+    8.9397,
+    9.4041,
+    9.8685,
+    10.3445,
+    10.9134,
+    11.401,
+    11.8654,
+    12.3182,
+    12.8174,
+    13.3863,
+    13.9552,
+    14.4312,
+    14.9072,
+    15.3832,
+    15.836,
+    16.3817,
+    16.939,
+    17.473,
+    17.949,
+    18.4134,
+    18.901,
+    19.4583
+  ],
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 3.0,
+      "end": 3.6688,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 3.6688,
+      "end": 4.1215,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 4.1215,
+      "end": 4.8065,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 4.8065,
+      "end": 5.2709,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 5.2709,
+      "end": 5.7237,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 5.7237,
+      "end": 6.3623,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 6.3623,
+      "end": 6.9312,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 6.9312,
+      "end": 7.3839,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 7.3839,
+      "end": 7.8832,
+      "loop": false
+    },
+    {
+      "file": "clip-10.mp4",
+      "start": 7.8832,
+      "end": 8.4637,
+      "loop": false
+    },
+    {
+      "file": "clip-11.mp4",
+      "start": 8.4637,
+      "end": 8.9397,
+      "loop": false
+    },
+    {
+      "file": "clip-12.mp4",
+      "start": 8.9397,
+      "end": 9.4041,
+      "loop": false
+    },
+    {
+      "file": "clip-13.mp4",
+      "start": 9.4041,
+      "end": 9.8685,
+      "loop": false
+    },
+    {
+      "file": "clip-14.mp4",
+      "start": 9.8685,
+      "end": 10.3445,
+      "loop": false
+    },
+    {
+      "file": "clip-15.mp4",
+      "start": 10.3445,
+      "end": 10.9134,
+      "loop": false
+    },
+    {
+      "file": "clip-16.mp4",
+      "start": 10.9134,
+      "end": 11.401,
+      "loop": false
+    },
+    {
+      "file": "clip-17.mp4",
+      "start": 11.401,
+      "end": 11.8654,
+      "loop": false
+    },
+    {
+      "file": "clip-18.mp4",
+      "start": 11.8654,
+      "end": 12.3182,
+      "loop": false
+    },
+    {
+      "file": "clip-19.mp4",
+      "start": 12.3182,
+      "end": 12.8174,
+      "loop": false
+    },
+    {
+      "file": "clip-20.mp4",
+      "start": 12.8174,
+      "end": 13.3863,
+      "loop": false
+    },
+    {
+      "file": "clip-21.mp4",
+      "start": 13.3863,
+      "end": 13.9552,
+      "loop": false
+    },
+    {
+      "file": "clip-22.mp4",
+      "start": 13.9552,
+      "end": 14.4312,
+      "loop": false
+    },
+    {
+      "file": "clip-23.mp4",
+      "start": 14.4312,
+      "end": 14.9072,
+      "loop": false
+    },
+    {
+      "file": "clip-24.mp4",
+      "start": 14.9072,
+      "end": 15.3832,
+      "loop": false
+    },
+    {
+      "file": "clip-25.mp4",
+      "start": 15.3832,
+      "end": 15.836,
+      "loop": false
+    },
+    {
+      "file": "clip-26.mp4",
+      "start": 15.836,
+      "end": 16.3817,
+      "loop": false
+    },
+    {
+      "file": "clip-27.mp4",
+      "start": 16.3817,
+      "end": 16.939,
+      "loop": false
+    },
+    {
+      "file": "clip-28.mp4",
+      "start": 16.939,
+      "end": 17.473,
+      "loop": false
+    },
+    {
+      "file": "clip-29.mp4",
+      "start": 17.473,
+      "end": 17.949,
+      "loop": false
+    },
+    {
+      "file": "clip-30.mp4",
+      "start": 17.949,
+      "end": 18.4134,
+      "loop": false
+    },
+    {
+      "file": "clip-31.mp4",
+      "start": 18.4134,
+      "end": 18.901,
+      "loop": false
+    },
+    {
+      "file": "clip-32.mp4",
+      "start": 18.901,
+      "end": 19.4583,
+      "loop": false
+    },
+    {
+      "file": "clip-33.mp4",
+      "start": 19.4583,
+      "end": 20.0,
+      "loop": false
+    }
+  ],
+  "wall_images": [],
+  "wall_columns": 0,
+  "no_repeat": true
+}

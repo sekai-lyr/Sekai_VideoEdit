@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "timingOrder": 2,
+  "appVersion": "0.13.0",
+  "title": "微光回声",
+  "artist": "",
+  "lyrics": "[00:00.40]把微光/写进夜里\n[00:03.00]让*心跳*/跟上节拍!\n[00:05.50]每一次相遇/都有回声\n[00:08.00]沿着光/继续向前",
+  "style": "noir",
+  "lang": "zh-Hans",
+  "seed": 20261111,
+  "aspect": "9:16",
+  "res": 1080,
+  "fps": 30,
+  "horror": false,
+  "extra": false,
+  "wa": true,
+  "typo": true,
+  "kinetic": true,
+  "timing": {
+    "bpm": 120,
+    "offset": 0.4,
+    "snap": true,
+    "tail": 0.9,
+    "lineTimes": {},
+    "lineScale": 1
+  }
+}

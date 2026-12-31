@@ -1,0 +1,51 @@
+{
+  "tracks": [
+    {
+      "title": "Ring of Fortune",
+      "artist": "佐々木恵梨",
+      "source": "https://www.bilibili.com/video/BV17b411Y7Si/",
+      "uploader": "别利亚科夫",
+      "source_in": 45,
+      "duration": 20.0,
+      "source_sha256": "416f20336c0f6939cb0477d6f80cc7bde201a27fd918b487d58acba587756fd5"
+    }
+  ],
+  "mix": "48kHz stereo; loudness target -16 LUFS, true peak -1.5dBTP",
+  "cut_detection": "positive log-spectral flux local peaks; not a certified musical beat transcription",
+  "cut_times": [
+    3.0,
+    3.6688,
+    4.1215,
+    4.8065,
+    5.2709,
+    5.7237,
+    6.3623,
+    6.9312,
+    7.3839,
+    7.8832,
+    8.4637,
+    8.9397,
+    9.4041,
+    9.8685,
+    10.3445,
+    10.9134,
+    11.401,
+    11.8654,
+    12.3182,
+    12.8174,
+    13.3863,
+    13.9552,
+    14.4312,
+    14.9072,
+    15.3832,
+    15.836,
+    16.3817,
+    16.939,
+    17.473,
+    17.949,
+    18.4134,
+    18.901,
+    19.4583
+  ],
+  "no_repeat_edit": "Shot cues may be pruned or shortened to fit unique source footage; do not loop."
+}

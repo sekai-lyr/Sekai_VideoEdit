@@ -1,0 +1,41 @@
+{
+  "effect": "signature-trace",
+  "description": "黑底或粉色背景，白色连笔签名按笔顺逐段书写，亮点沿实际曲线前进，最后长下划线回勾；不是整行擦除。",
+  "timing": "0–0.5空场；0.5–4.5逐笔写Heminghao；4.5–6.2回勾；6.2–12保持成字并让细光扫过。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "大王饶命",
+    "season": 1,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "不好惹",
+    "source": "https://www.bilibili.com/video/BV1gi4y1Z7Uo/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "大王饶命",
+    "season": 1
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}
