@@ -1,0 +1,166 @@
+{
+  "fps": 30,
+  "duration": 16,
+  "phases": [
+    {
+      "in": 0,
+      "out": 4,
+      "effect": "屏风打开—停留—合拢"
+    },
+    {
+      "in": 4,
+      "out": 8,
+      "effect": "屏风打开—停留—合拢"
+    },
+    {
+      "in": 8,
+      "out": 12,
+      "effect": "屏风打开—停留—合拢"
+    },
+    {
+      "in": 12,
+      "out": 16,
+      "effect": "屏风打开—停留—合拢"
+    }
+  ],
+  "recipe": "四秒为一轮的六折屏风，0.1秒后开始展开，1.5秒完成展开，3.4秒后在0.6秒内收拢；面板取完整原图高度，六块共同覆盖全部源图列。展开高度900像素，横屏上/下方放短标题。 每个主镜头及照片墙格各用独立素材，只播放一次；片段使用局部时间，不循环。素材不足时缩短时长。",
+  "version": "3.2.0",
+  "sources": [
+    {
+      "file": "clip-01.mp4",
+      "anime": "weathering-hd",
+      "source": "https://www.bilibili.com/video/BV1Zb411T7L6/",
+      "source_in": 5,
+      "duration": 4.033333333333333,
+      "scene_id": "weathering-hd-window-01",
+      "source_scene": [
+        5,
+        9.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 7.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-02.mp4",
+      "anime": "weathering-hd",
+      "source": "https://www.bilibili.com/video/BV1Zb411T7L6/",
+      "source_in": 17.875,
+      "duration": 4.033333333333333,
+      "scene_id": "weathering-hd-window-02",
+      "source_scene": [
+        17.875,
+        21.975
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 19.875,
+      "dhash": ""
+    },
+    {
+      "file": "clip-03.mp4",
+      "anime": "weathering-hd",
+      "source": "https://www.bilibili.com/video/BV1Zb411T7L6/",
+      "source_in": 29.75,
+      "duration": 4.033333333333333,
+      "scene_id": "weathering-hd-window-03",
+      "source_scene": [
+        29.75,
+        33.85
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 31.75,
+      "dhash": ""
+    },
+    {
+      "file": "clip-04.mp4",
+      "anime": "weathering-hd",
+      "source": "https://www.bilibili.com/video/BV1Zb411T7L6/",
+      "source_in": 46.5,
+      "duration": 4.033333333333333,
+      "scene_id": "weathering-hd-window-04",
+      "source_scene": [
+        46.5,
+        50.6
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 48.5,
+      "dhash": ""
+    }
+  ],
+  "focal_points": {},
+  "music": [
+    {
+      "title": "Grand Escape",
+      "artist": "RADWIMPS feat.三浦透子",
+      "source": "https://www.bilibili.com/video/av73504771/",
+      "uploader": "羊小星",
+      "source_in": 166,
+      "duration": 16,
+      "source_sha256": "27a3dde32488c85b6105f81b0066a6e3242f97beb655520747b65a476061b826"
+    }
+  ],
+  "cut_times": [
+    0.0,
+    4.0,
+    8.0,
+    12.0
+  ],
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 0.0,
+      "end": 4.0,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 4.0,
+      "end": 8.0,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 8.0,
+      "end": 12.0,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 12.0,
+      "end": 16.0,
+      "loop": false
+    }
+  ],
+  "no_repeat": true,
+  "wall_images": []
+}

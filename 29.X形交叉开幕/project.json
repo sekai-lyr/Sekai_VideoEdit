@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 21,
+  "name": "X形交叉开幕",
+  "effect": "x-opening",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "39f5684b329b153a5ab10137d8d7781b9462268181b6a959ccf9bfae52015606",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "64543615e229341430998123cb1d5944ef024c87e3adde11630bbdfd0bb61049",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "e34c5586c86ce2d9973737bb00d148daa486bea124f8d950620a138c2009d244",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "47df797efe965c8e8e999d27a1fdf63214bd2f3acaa15a190ba7733a0c289033",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "7d81fde2ebd9146f8187bad003e0138ca4d3cb1832c78eaaf9fd3b9fcd6c8a69",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "845c2f8a315275a90f623a93d356f089d93605801683369cbe9ecbcf78c7d5b1",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "01e00e00e924471332323379f570a0bf161bf164953d994593223df95a6c7033",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "7b513d1bcdb4d8d3ad28c8a4f8f6e5cf43bdb9134ba15b86a45225d7bcba278d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "08b6329d795dbbaae0bbaf4489848e9b2f2d75547d70a4a5f166e30e97ccc2ca",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "74ca5e7922603c29098d20de57604153adf9707cc6f8d96f10dec0223007c6a1",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "bbd28174791608594bfb7b625d4429e26e4c7bd20b0f4b230fae57b0b04a429e",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "2439e57f41a888b0002dce46c851b586958540dbef4c17d7fe5547971886ebcf",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "efa3218c6c9d63dcc4efa8b2fa83b95fb5ad097de8a8c233b3198dd99e0fb105",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "9dff17504607eac762bd2552db929b81d3b34d2a127f4da9cc298274a1ff82c0",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "531fab4690d66a9a95c32bb7f9f930720f940c28164056e85a22715eb90364ca",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "3e0da3d5882b7a39c664e575df1693e8bc90516fae579a2df707d6bed8971f05",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "c3e717a97f9989484a90a64dc8d57670fec6415fd18735b222f9e992471686a4",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "699dcfef282ca9c31aa1820d7cf01db52c3fdafc5b2d60e98f8b552577a9c4bd",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "e4eb4af00880d94adb8de03d5e191d4b0b4d5864124170a0313db031ddefa05c",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "620d5bd47a6fcbaaba80e3c7b7529267bfe33a157ae5dd030a4bdc9a56bd4d37",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "80531ccbfc5203f203d1b707995ab5cf28747a20e88c8f9ab5ccdd7b60af61da",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "f1adb308d5328302412414d7730e58676f842c01a096f5dc748a1648c5496685",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "33ea19365d38671035002c69c0e922a9a7c206d58adfdec49fb115c56d3111f1",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "82783fc96a0b73e612953c81e9db9fa762ef418b5fed52be3d5d8210dc8fd4d6",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      110
+    ],
+    [
+      325,
+      110
+    ],
+    [
+      535,
+      110
+    ],
+    [
+      640,
+      110
+    ],
+    [
+      115,
+      205
+    ],
+    [
+      220,
+      205
+    ],
+    [
+      325,
+      205
+    ],
+    [
+      430,
+      205
+    ],
+    [
+      535,
+      205
+    ],
+    [
+      640,
+      205
+    ],
+    [
+      745,
+      205
+    ],
+    [
+      220,
+      300
+    ],
+    [
+      325,
+      300
+    ],
+    [
+      430,
+      300
+    ],
+    [
+      535,
+      300
+    ],
+    [
+      640,
+      300
+    ],
+    [
+      325,
+      395
+    ],
+    [
+      430,
+      395
+    ],
+    [
+      535,
+      395
+    ],
+    [
+      430,
+      490
+    ]
+  ],
+  "reference": {
+    "id": 21,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794400006631 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794400006631.mp4"
+    ],
+    "duration": 33.733333333333334,
+    "sha256": "21971c7b3a10323e65a26a6b56c64d0aecb79dd4338cfa13edc776fa49ca519e"
+  },
+  "visual": "黑底中两条斜向画面带形成X，交叉中心向外扩展到完整动画画面；不是整画面淡入。",
+  "timing": "0–0.4细X；0.4–5对角带拓宽至全画面；5–12连续动漫镜头。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "大王饶命",
+  "season": 3,
+  "anime_short": "饶命",
+  "anime_roman": "DAWANG",
+  "music": {
+    "title": "我要生存下去",
+    "source": "https://www.bilibili.com/video/BV15TaZ6iEYV/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "大王饶命",
+    "season": 3
+  },
+  "material_key": "dawang-s3"
+}

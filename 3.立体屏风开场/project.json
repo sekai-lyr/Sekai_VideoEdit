@@ -1,0 +1,93 @@
+{
+  "number": 3,
+  "title": "立体屏风开场",
+  "mode": "screen",
+  "duration": 16,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "seed": 20261026,
+  "headline": "云散以后",
+  "subtitle": "天气之子",
+  "images": [
+    "clip-01.mp4",
+    "clip-02.mp4",
+    "clip-03.mp4",
+    "clip-04.mp4"
+  ],
+  "character": "character.png",
+  "orbit_text": "与你同轨 · EVERY MEMORY HAS AN ORBIT · ",
+  "assets": "assets",
+  "review_times": [
+    0.9,
+    3.8,
+    6.7,
+    9.6,
+    12.5,
+    15.4
+  ],
+  "reference_url": "https://v.douyin.com/qnfKPDOS0Lw/",
+  "labels": [
+    "雨中的东京",
+    "隔着玻璃",
+    "祈愿晴天",
+    "光落人间"
+  ],
+  "asset_origin": "用户指定日本动漫预告；见assets/sources.json",
+  "footer": "天气之子",
+  "version": "3.2.0",
+  "focal_points": {},
+  "anime": "天气之子",
+  "source_trim": [
+    0,
+    1
+  ],
+  "fit": "contain",
+  "music": "music.wav",
+  "music_tracks": [
+    {
+      "title": "Grand Escape",
+      "artist": "RADWIMPS feat.三浦透子",
+      "source": "https://www.bilibili.com/video/av73504771/",
+      "uploader": "羊小星",
+      "source_in": 166,
+      "duration": 16,
+      "source_sha256": "27a3dde32488c85b6105f81b0066a6e3242f97beb655520747b65a476061b826"
+    }
+  ],
+  "cut_times": [
+    0.0,
+    4.0,
+    8.0,
+    12.0
+  ],
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 0.0,
+      "end": 4.0,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 4.0,
+      "end": 8.0,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 8.0,
+      "end": 12.0,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 12.0,
+      "end": 16.0,
+      "loop": false
+    }
+  ],
+  "wall_images": [],
+  "wall_columns": 0,
+  "no_repeat": true
+}

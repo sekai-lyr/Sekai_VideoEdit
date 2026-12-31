@@ -1,0 +1,93 @@
+{
+  "sources": [
+    {
+      "file": "clip-01.mp4",
+      "anime": "weathering-hd",
+      "source": "https://www.bilibili.com/video/BV1Zb411T7L6/",
+      "source_in": 5,
+      "duration": 4.033333333333333,
+      "scene_id": "weathering-hd-window-01",
+      "source_scene": [
+        5,
+        9.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 7.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-02.mp4",
+      "anime": "weathering-hd",
+      "source": "https://www.bilibili.com/video/BV1Zb411T7L6/",
+      "source_in": 17.875,
+      "duration": 4.033333333333333,
+      "scene_id": "weathering-hd-window-02",
+      "source_scene": [
+        17.875,
+        21.975
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 19.875,
+      "dhash": ""
+    },
+    {
+      "file": "clip-03.mp4",
+      "anime": "weathering-hd",
+      "source": "https://www.bilibili.com/video/BV1Zb411T7L6/",
+      "source_in": 29.75,
+      "duration": 4.033333333333333,
+      "scene_id": "weathering-hd-window-03",
+      "source_scene": [
+        29.75,
+        33.85
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 31.75,
+      "dhash": ""
+    },
+    {
+      "file": "clip-04.mp4",
+      "anime": "weathering-hd",
+      "source": "https://www.bilibili.com/video/BV1Zb411T7L6/",
+      "source_in": 46.5,
+      "duration": 4.033333333333333,
+      "scene_id": "weathering-hd-window-04",
+      "source_scene": [
+        46.5,
+        50.6
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 48.5,
+      "dhash": ""
+    }
+  ],
+  "rights": "原动漫画面及歌曲版权归原权利人；不代表公开发布授权。"
+}

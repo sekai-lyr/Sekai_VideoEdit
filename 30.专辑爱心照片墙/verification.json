@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "media_checks_pass": true,
+  "decoded_frames": 360,
+  "fps": 30.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "duration": 12.0,
+  "unique_source_files": 24,
+  "source_interval_overlaps": 0,
+  "looping_main_shots": 0,
+  "motion_changed_pixels": [
+    4529,
+    11212,
+    9946,
+    17299,
+    18883,
+    26520
+  ],
+  "audio_source_correlation": 0.9997590904160506,
+  "anime": "玉子爱情故事",
+  "music": {
+    "title": "プリンシプル",
+    "source": "https://www.bilibili.com/video/BV1yQdPBbEyY/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "玉子爱情故事",
+    "season": 0
+  },
+  "sha256": "838b61b6c6bc2421201a3595677264cf23ee1f9db145861acdc9e3f1d0667b4b",
+  "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+}

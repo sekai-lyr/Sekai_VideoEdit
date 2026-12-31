@@ -1,0 +1,50 @@
+{
+  "file": "film.mp4",
+  "sha256": "a650b635ccca9d0961d7c87d20a65125e44f29bb6d194bec516237e4aeadad39",
+  "bytes": 11251275,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration": 16.0,
+  "decoded_frames": 480,
+  "decode_exit_code": 0,
+  "audio_stereo_48khz": true,
+  "audio_peak_dbfs": -6.8,
+  "audio_mean_dbfs": -20.2,
+  "expected_duration": 16,
+  "expected_frames": 480,
+  "audio_source_correlation": 0.9995601919634157,
+  "audio_matches_declared_music": true,
+  "music_tracks": [
+    {
+      "title": "Grand Escape",
+      "artist": "RADWIMPS feat.三浦透子",
+      "source": "https://www.bilibili.com/video/av73504771/",
+      "uploader": "羊小星",
+      "source_in": 166,
+      "duration": 16,
+      "source_sha256": "27a3dde32488c85b6105f81b0066a6e3242f97beb655520747b65a476061b826"
+    }
+  ],
+  "uniqueness": {
+    "passed": true,
+    "unique_assets": 4,
+    "unique_main_shots": 4,
+    "unique_wall_slots": 0,
+    "duplicate_file_hashes": 0,
+    "reused_scene_ids": 0,
+    "overlapping_source_intervals": 0,
+    "looping_shots": 0,
+    "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+  },
+  "media_checks_pass": true,
+  "review_frames_from_encoded_video": [
+    0.9,
+    3.8,
+    6.7,
+    9.6,
+    12.5,
+    15.4
+  ],
+  "visual_review": "See storyboard and actual playback; structural checks do not grade aesthetics."
+}

@@ -1,0 +1,41 @@
+{
+  "effect": "album-heart",
+  "description": "白底MY FAVORITE ALBUMS和爱心形矩形照片阵列，镜头推近一个专辑封面再退回阵列，卡片有独立深度与轻微旋转。",
+  "timing": "0–2空框爱心；2–5逐格填入不同照片；5–8中心封面推近；8–10回到爱心；10–12另一个封面推近。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "玉子爱情故事",
+    "season": 0,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "プリンシプル",
+    "source": "https://www.bilibili.com/video/BV1yQdPBbEyY/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "玉子爱情故事",
+    "season": 0
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}
