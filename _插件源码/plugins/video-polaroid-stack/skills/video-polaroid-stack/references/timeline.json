@@ -1,0 +1,41 @@
+{
+  "effect": "polaroid-stack",
+  "description": "连续人物镜头上不同照片以白色拍立得边框逐张斜向飞入、叠放、弹性落定，后景保留完整横幅。",
+  "timing": "0–2背景；2–9四张不同照片依次从四角飞入；9–12照片展开成横向照片列。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "无职转生",
+    "season": 3,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "決意の唄",
+    "source": "https://www.bilibili.com/video/BV1EDMP6PEBf/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "无职转生",
+    "season": 3
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

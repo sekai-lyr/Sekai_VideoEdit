@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-avatar-spin",
+  "version": "0.2.1",
+  "description": "黑底圆角头像卡绕Y轴连续翻转",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 头像立体旋转",
+        "shortDescription": "黑底圆角头像卡绕Y轴连续翻转",
+        "longDescription": "黑底圆角头像卡绕Y轴连续翻转，侧面极薄、正面完整，边缘白色流光掠过并带轻微彩色反射。，附可运行工程、素材与精确复现提示词。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "用头像立体旋转插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

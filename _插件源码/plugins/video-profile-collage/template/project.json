@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 8,
+  "name": "灰阶人物信息拼贴",
+  "effect": "profile-collage",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "2b3669b1b61239485b10f2ddc6a8bbd2696edadb9e6892c9bc168f8b883152cd",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "8918e6bf76757dbf2a34062ccb2f94aee7b75d05f1926117167760a7c78ac846",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "42000bc56bb59817e412325675db50cbaf7b4a59d972f6c213ca05880d2b1354",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "d5313efc88a3139410af84ab029e9c1d062356cbc8f01d7123d5f080c6ab6e5b",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "a29dd333d353de78cc9fd2cb29af503e3e3097d84cad511b3be1cf7365fef147",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "8c07bce0cd6d7441080cbfa1615b37e1d16082d6e9a38d8743963b959777a793",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "9a0bcfa96bcd2c352f12457703a6fc4422cc491ab6eefb6a2bd353bdd77eddc9",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "46bfc6f72413eb0e879f7294627f1c46de06f0d60249472688d809e427d390bc",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "2568cd46fab8b44dec0be6d7e1b543c9d4c1742781bdeb337493d20f670e7f0e",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "bfeb9166a7ffd7336815157e66d5257ae23e545c1605c0c4486947b7ec46ab37",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "ba41458f1677b35945444939b1957e6b29000164aa4fba267050da7141b00b9c",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "681e6801d6291404a622ddffe9c6645273bce26f66c0e6efb7165195f3045f11",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "fa1b981a96e44b5c119d5175c83daacb71bf1fa735bdf23e5a40cef17d2c2839",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "704279b86a8565568cd0226e7707d870d4259d4b0682b7deea18cd8ca065839e",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "121aa809b4de5f418adcacb5987f03d56179060c5e9229967d2ebbce6b1416d2",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "8b938256b8e3b02c01a6875bf57e9b9f7198e6ca10db5b7e90ebbe965c030210",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "66a06696ffb55f6a3f8a3f802da067ce91baf7b680d3ade274c21a9546a7fff0",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "ee47b6c02ac0035012557e75c767d7462a4ced1a971e04ba9b2bedf822c430a9",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "726d988c3070e2f6873d3c49c24a5cbfea54c598202a8a5d9ae54f2c1b2c37ba",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "14c9766c0dd04f2dc466b53acf2b4eb40a99bee5cfa1f3d003c35808377e6995",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "3859edf7bcf12ad595129e12e8fbb87f4a6db90d0a68ae86206b195eea11bba6",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "fc8a06ef72af2175cd1591c05ac516d6c0cbcd4f162e6a10658348fb0256a809",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "7248410f53fb09037b3d77207c73668c028ff618cec1e7e545ba6700db8595ce",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "6826869b981b98f72fa84ab7b9a549bda876341219d74efe6ab3316d63317d46",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      100.0
+    ],
+    [
+      325,
+      100.0
+    ],
+    [
+      535,
+      100.0
+    ],
+    [
+      640,
+      100.0
+    ],
+    [
+      115,
+      180.0
+    ],
+    [
+      220,
+      180.0
+    ],
+    [
+      325,
+      180.0
+    ],
+    [
+      430,
+      180.0
+    ],
+    [
+      535,
+      180.0
+    ],
+    [
+      640,
+      180.0
+    ],
+    [
+      745,
+      180.0
+    ],
+    [
+      220,
+      260.0
+    ],
+    [
+      325,
+      260.0
+    ],
+    [
+      430,
+      260.0
+    ],
+    [
+      535,
+      260.0
+    ],
+    [
+      640,
+      260.0
+    ],
+    [
+      325,
+      340.0
+    ],
+    [
+      430,
+      340.0
+    ],
+    [
+      535,
+      340.0
+    ],
+    [
+      430,
+      420.0
+    ]
+  ],
+  "reference": {
+    "id": 8,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399066400 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399066400.mp4"
+    ],
+    "duration": 13.733333333333333,
+    "sha256": "887652b0809ba47e1db2897b22b14551823aca8ec4993aab913db94186e66a0f"
+  },
+  "visual": "横屏灰阶人物近景作背景，左侧三层圆形头像、右侧姓名和多行短句，细红点与编号组成信息海报。",
+  "timing": "0–1背景显现；1–3三圆头像依次入场；3–10短句逐行显现并轻视差；10–12信息完整保持。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "欢迎来到实力至上主义教室",
+  "season": 1,
+  "anime_short": "实教",
+  "anime_roman": "CLASSROOM",
+  "music": {
+    "title": "カーストルーム",
+    "source": "https://www.bilibili.com/video/BV1KWRLBsEBb/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "欢迎来到实力至上主义教室",
+    "season": 1
+  },
+  "material_key": "elite-s1-clips"
+}

@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "media_checks_pass": true,
+  "decoded_frames": 360,
+  "fps": 30.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "duration": 12.0,
+  "unique_source_files": 24,
+  "source_interval_overlaps": 0,
+  "looping_main_shots": 0,
+  "motion_changed_pixels": [
+    55208,
+    53686,
+    31784,
+    42807,
+    47196,
+    32698
+  ],
+  "audio_source_correlation": 0.9999459573543986,
+  "anime": "无职转生",
+  "music": {
+    "title": "決意の唄",
+    "source": "https://www.bilibili.com/video/BV1EDMP6PEBf/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "无职转生",
+    "season": 3
+  },
+  "sha256": "be81bf9fbb45760f6323c46402485903f4340c4f86337fdf5972b17184583c74",
+  "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+}

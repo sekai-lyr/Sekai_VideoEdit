@@ -1,0 +1,997 @@
+{
+  "fps": 30,
+  "duration": 20.0,
+  "phases": [
+    {
+      "in": 0,
+      "out": 3,
+      "effect": "黑场引言"
+    },
+    {
+      "in": 3,
+      "out": 20,
+      "effect": "0.5秒/镜 + 光框 + 辉光文字"
+    }
+  ],
+  "recipe": "前3秒为暗化完整动画和两行渐入短句；之后按cut_times切换完整动画，叠加旋转菱形轮廓和上下两组Memories辉光字；保持横屏构图和柔光。 每个主镜头及照片墙格各用独立素材，只播放一次；片段使用局部时间，不循环。素材不足时缩短时长。",
+  "version": "3.2.0",
+  "sources": [
+    {
+      "file": "clip-01.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 70.0,
+      "duration": 0.7333333333333333,
+      "scene_id": "plastic-010",
+      "source_scene": [
+        70.0,
+        70.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 70.375,
+      "dhash": "caa4d2a6c1328271c269c26db4b4f0a458e559e63962db256d70757165712570"
+    },
+    {
+      "file": "clip-02.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 73.75,
+      "duration": 0.5,
+      "scene_id": "plastic-013",
+      "source_scene": [
+        73.75,
+        74.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 74.0,
+      "dhash": "649fac9b699fc99fd97fd9bedc9fd89f993ff8bfed7feb7ee63ee57bf2fff1fe"
+    },
+    {
+      "file": "clip-03.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 78.125,
+      "duration": 0.7333333333333333,
+      "scene_id": "plastic-017",
+      "source_scene": [
+        78.125,
+        79.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 78.5,
+      "dhash": "1e651b6951c94b7d51e550f35253555b46136695465552b13339233921796d5d"
+    },
+    {
+      "file": "clip-04.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 74.625,
+      "duration": 0.5,
+      "scene_id": "plastic-014",
+      "source_scene": [
+        74.625,
+        75.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 74.875,
+      "dhash": "7a66efa87ea236245524352c346d268c668c6b4c7b4c387c6c7c4e625e243e26"
+    },
+    {
+      "file": "clip-05.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 79.25,
+      "duration": 0.5,
+      "scene_id": "plastic-018",
+      "source_scene": [
+        79.25,
+        79.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 79.5,
+      "dhash": "fa25c9511e9334a522d6a856b93698d79b5798d7b9d72ac72b830b230db174d1"
+    },
+    {
+      "file": "clip-06.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 85.0,
+      "duration": 0.7,
+      "scene_id": "plastic-023",
+      "source_scene": [
+        85.0,
+        85.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 85.375,
+      "dhash": "0b608b30ea2882b882a4a9442b2c492c0a0c88188850c95188548aa18aa50d3c"
+    },
+    {
+      "file": "clip-07.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 93.25,
+      "duration": 0.6333333333333333,
+      "scene_id": "plastic-030",
+      "source_scene": [
+        93.25,
+        94.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 93.625,
+      "dhash": "972c01b4122e122f162a922a922a972a973817c213bc15300d3c173e252e705c"
+    },
+    {
+      "file": "clip-08.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 95.375,
+      "duration": 0.5,
+      "scene_id": "plastic-032",
+      "source_scene": [
+        95.375,
+        96.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 95.625,
+      "dhash": "12988518d198613ae36ae35a12489288960998493c496009b809302930193099"
+    },
+    {
+      "file": "clip-09.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 97.375,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-036",
+      "source_scene": [
+        97.375,
+        98.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 97.625,
+      "dhash": "0d5b0a5b0aaa0beb2beb939393938b435626f34671027148f14bf19a18d948ad"
+    },
+    {
+      "file": "clip-10.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 88.125,
+      "duration": 0.6333333333333333,
+      "scene_id": "plastic-026",
+      "source_scene": [
+        88.125,
+        89.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 88.5,
+      "dhash": "03c72cc525d756a354d1caa9c325c16a0632122ad22cd3ab92a551611554557e"
+    },
+    {
+      "file": "clip-11.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 92.125,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-029",
+      "source_scene": [
+        92.125,
+        93.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 92.5,
+      "dhash": "fe8ff2b7fa4fd567f5b5f227b277d373973297f2b7b2a7a5e36ea96aab6a797b"
+    },
+    {
+      "file": "clip-12.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 94.25,
+      "duration": 0.5,
+      "scene_id": "plastic-031",
+      "source_scene": [
+        94.25,
+        95.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 94.625,
+      "dhash": "72bc72b5fab56ef5aa54b656f2516a79daf15ef5faf9fa75faaaf4f8e1f970d8"
+    },
+    {
+      "file": "clip-13.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 99.875,
+      "duration": 0.5,
+      "scene_id": "plastic-038",
+      "source_scene": [
+        99.875,
+        100.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 100.25,
+      "dhash": "791c6d1c4d151c340c344cb6589464d51455345d64d4a6d6445a450a66566999"
+    },
+    {
+      "file": "clip-14.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 101.0,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-039",
+      "source_scene": [
+        101.0,
+        101.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 101.375,
+      "dhash": "5f46a336b39417191ed71e9316755630563156325256532d526753a649e25826"
+    },
+    {
+      "file": "clip-15.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 124.75,
+      "duration": 0.6333333333333333,
+      "scene_id": "plastic-054",
+      "source_scene": [
+        124.75,
+        125.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 125.125,
+      "dhash": "416f556f556b51271b053ea70e8f0ec70e870ac60ac734c7b22773549e0a1e5a"
+    },
+    {
+      "file": "clip-16.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 128.625,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-058",
+      "source_scene": [
+        128.625,
+        129.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 129.0,
+      "dhash": "124ebae623e7aad132d2169a51caa18aa3d2b3d6bb1c8395ab3aab3caba9a129"
+    },
+    {
+      "file": "clip-17.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 62.5,
+      "duration": 0.5,
+      "scene_id": "plastic-001",
+      "source_scene": [
+        62.5,
+        63.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 63.0,
+      "dhash": "54803480b482a1203628c798f551f55362b272b256676e2e3eac2eac7d3478ba"
+    },
+    {
+      "file": "clip-18.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 71.125,
+      "duration": 0.5,
+      "scene_id": "plastic-011",
+      "source_scene": [
+        71.125,
+        72.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 71.625,
+      "dhash": "72d7779777b377a377bb75a775a535ad752dffa5f785f78367c517c567892715"
+    },
+    {
+      "file": "clip-19.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 75.5,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-015",
+      "source_scene": [
+        75.5,
+        76.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 76.0,
+      "dhash": "096501490137051d05b5159615821d831900305831603392307439a919921980"
+    },
+    {
+      "file": "clip-20.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 106.125,
+      "duration": 0.6333333333333333,
+      "scene_id": "plastic-045",
+      "source_scene": [
+        106.125,
+        107.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 106.625,
+      "dhash": "6e00ef026f00df823f803d809ea0cf104fb04fb056b2d33093b891b8929e92c4"
+    },
+    {
+      "file": "clip-21.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 107.375,
+      "duration": 0.6333333333333333,
+      "scene_id": "plastic-046",
+      "source_scene": [
+        107.375,
+        108.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 107.875,
+      "dhash": "be217b615725735572853dcd3ccdbde52b6d3da3ddc1afc1bec11b511b851bc1"
+    },
+    {
+      "file": "clip-22.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 112.25,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-048",
+      "source_scene": [
+        112.25,
+        113.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 112.75,
+      "dhash": "0980218825803500351807184500450805000502a40280109110809084908114"
+    },
+    {
+      "file": "clip-23.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 72.375,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-012",
+      "source_scene": [
+        72.375,
+        73.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 72.875,
+      "dhash": "76b364865c8a5e0a6d8b648e4d9a8916c9a4ccc69147d0c348c2ade62d542964"
+    },
+    {
+      "file": "clip-24.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 76.75,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-016",
+      "source_scene": [
+        76.75,
+        77.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 77.25,
+      "dhash": "5a653b69bcc92e1db26575b734b332a14d3551a535ad1d991b010a2b2e2c3644"
+    },
+    {
+      "file": "clip-25.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 80.75,
+      "duration": 0.5,
+      "scene_id": "plastic-020",
+      "source_scene": [
+        80.75,
+        81.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 81.25,
+      "dhash": "ba6e297e677bc63bce7bce78567852584a986288788870c87a88616820e030c0"
+    },
+    {
+      "file": "clip-26.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 82.125,
+      "duration": 0.6,
+      "scene_id": "plastic-021",
+      "source_scene": [
+        82.125,
+        83.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 82.625,
+      "dhash": "43700e5883eb974802f016502a6a32605a6092e59265b6582d584d4c556876c8"
+    },
+    {
+      "file": "clip-27.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 86.0,
+      "duration": 0.6,
+      "scene_id": "plastic-024",
+      "source_scene": [
+        86.0,
+        87.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 86.5,
+      "dhash": "0463824bc1cbe4dcf111f5720a72125a16a58355c7c8c7c8c3cc4bd44a9ad42e"
+    },
+    {
+      "file": "clip-28.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 89.25,
+      "duration": 0.6,
+      "scene_id": "plastic-027",
+      "source_scene": [
+        89.25,
+        90.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 89.75,
+      "dhash": "62136a6b49ab6eab74d37513355336133ed3b213bab5b334a31ea29e0e8e1e46"
+    },
+    {
+      "file": "clip-29.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 125.875,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-055",
+      "source_scene": [
+        125.875,
+        127.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 126.375,
+      "dhash": "ff96fdb6f67eee78e6f2ee72ecf3e57bd53ed23ed33c83bfb7179a949c27be5a"
+    },
+    {
+      "file": "clip-30.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 83.5,
+      "duration": 0.5,
+      "scene_id": "plastic-022",
+      "source_scene": [
+        83.5,
+        84.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 84.125,
+      "dhash": "49665aa419709940b58ab70ad41674c5bab552a5592451b12da352a375223335"
+    },
+    {
+      "file": "clip-31.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 90.625,
+      "duration": 0.5333333333333333,
+      "scene_id": "plastic-028",
+      "source_scene": [
+        90.625,
+        91.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 91.25,
+      "dhash": "3d853fad37ae948596859ac54545a74c8d8c45e403e506bc9af5a4d5c277037a"
+    },
+    {
+      "file": "clip-32.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 113.5,
+      "duration": 0.6,
+      "scene_id": "plastic-049",
+      "source_scene": [
+        113.5,
+        114.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 114.125,
+      "dhash": "78baf82eff1eff54fdccfdc9fcd4fce4eaedead8e6a8cfb8c2b88b380fb00db2"
+    },
+    {
+      "file": "clip-33.mp4",
+      "anime": "plastic",
+      "source": "https://www.dailymotion.com/video/x7xiqke",
+      "source_in": 98.25,
+      "duration": 0.6,
+      "scene_id": "plastic-037",
+      "source_scene": [
+        98.25,
+        99.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 98.875,
+      "dhash": "9e150e258a34d818d0585188460a7286ca764a757461e4e16a596a53d253aa99"
+    }
+  ],
+  "focal_points": {},
+  "music": [
+    {
+      "title": "Ring of Fortune",
+      "artist": "佐々木恵梨",
+      "source": "https://www.bilibili.com/video/BV17b411Y7Si/",
+      "uploader": "别利亚科夫",
+      "source_in": 45,
+      "duration": 20.0,
+      "source_sha256": "416f20336c0f6939cb0477d6f80cc7bde201a27fd918b487d58acba587756fd5"
+    }
+  ],
+  "cut_times": [
+    3.0,
+    3.6688,
+    4.1215,
+    4.8065,
+    5.2709,
+    5.7237,
+    6.3623,
+    6.9312,
+    7.3839,
+    7.8832,
+    8.4637,
+    8.9397,
+    9.4041,
+    9.8685,
+    10.3445,
+    10.9134,
+    11.401,
+    11.8654,
+    12.3182,
+    12.8174,
+    13.3863,
+    13.9552,
+    14.4312,
+    14.9072,
+    15.3832,
+    15.836,
+    16.3817,
+    16.939,
+    17.473,
+    17.949,
+    18.4134,
+    18.901,
+    19.4583
+  ],
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 3.0,
+      "end": 3.6688,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 3.6688,
+      "end": 4.1215,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 4.1215,
+      "end": 4.8065,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 4.8065,
+      "end": 5.2709,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 5.2709,
+      "end": 5.7237,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 5.7237,
+      "end": 6.3623,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 6.3623,
+      "end": 6.9312,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 6.9312,
+      "end": 7.3839,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 7.3839,
+      "end": 7.8832,
+      "loop": false
+    },
+    {
+      "file": "clip-10.mp4",
+      "start": 7.8832,
+      "end": 8.4637,
+      "loop": false
+    },
+    {
+      "file": "clip-11.mp4",
+      "start": 8.4637,
+      "end": 8.9397,
+      "loop": false
+    },
+    {
+      "file": "clip-12.mp4",
+      "start": 8.9397,
+      "end": 9.4041,
+      "loop": false
+    },
+    {
+      "file": "clip-13.mp4",
+      "start": 9.4041,
+      "end": 9.8685,
+      "loop": false
+    },
+    {
+      "file": "clip-14.mp4",
+      "start": 9.8685,
+      "end": 10.3445,
+      "loop": false
+    },
+    {
+      "file": "clip-15.mp4",
+      "start": 10.3445,
+      "end": 10.9134,
+      "loop": false
+    },
+    {
+      "file": "clip-16.mp4",
+      "start": 10.9134,
+      "end": 11.401,
+      "loop": false
+    },
+    {
+      "file": "clip-17.mp4",
+      "start": 11.401,
+      "end": 11.8654,
+      "loop": false
+    },
+    {
+      "file": "clip-18.mp4",
+      "start": 11.8654,
+      "end": 12.3182,
+      "loop": false
+    },
+    {
+      "file": "clip-19.mp4",
+      "start": 12.3182,
+      "end": 12.8174,
+      "loop": false
+    },
+    {
+      "file": "clip-20.mp4",
+      "start": 12.8174,
+      "end": 13.3863,
+      "loop": false
+    },
+    {
+      "file": "clip-21.mp4",
+      "start": 13.3863,
+      "end": 13.9552,
+      "loop": false
+    },
+    {
+      "file": "clip-22.mp4",
+      "start": 13.9552,
+      "end": 14.4312,
+      "loop": false
+    },
+    {
+      "file": "clip-23.mp4",
+      "start": 14.4312,
+      "end": 14.9072,
+      "loop": false
+    },
+    {
+      "file": "clip-24.mp4",
+      "start": 14.9072,
+      "end": 15.3832,
+      "loop": false
+    },
+    {
+      "file": "clip-25.mp4",
+      "start": 15.3832,
+      "end": 15.836,
+      "loop": false
+    },
+    {
+      "file": "clip-26.mp4",
+      "start": 15.836,
+      "end": 16.3817,
+      "loop": false
+    },
+    {
+      "file": "clip-27.mp4",
+      "start": 16.3817,
+      "end": 16.939,
+      "loop": false
+    },
+    {
+      "file": "clip-28.mp4",
+      "start": 16.939,
+      "end": 17.473,
+      "loop": false
+    },
+    {
+      "file": "clip-29.mp4",
+      "start": 17.473,
+      "end": 17.949,
+      "loop": false
+    },
+    {
+      "file": "clip-30.mp4",
+      "start": 17.949,
+      "end": 18.4134,
+      "loop": false
+    },
+    {
+      "file": "clip-31.mp4",
+      "start": 18.4134,
+      "end": 18.901,
+      "loop": false
+    },
+    {
+      "file": "clip-32.mp4",
+      "start": 18.901,
+      "end": 19.4583,
+      "loop": false
+    },
+    {
+      "file": "clip-33.mp4",
+      "start": 19.4583,
+      "end": 20.0,
+      "loop": false
+    }
+  ],
+  "no_repeat": true,
+  "wall_images": []
+}

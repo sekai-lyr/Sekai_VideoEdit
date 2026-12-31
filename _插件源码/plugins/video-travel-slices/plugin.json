@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-travel-slices",
+  "version": "0.2.1",
+  "description": "连续风景或动漫横屏镜头",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 旅行横条错位",
+        "shortDescription": "连续风景或动漫横屏镜头",
+        "longDescription": "连续风景或动漫横屏镜头，通过上下三条不同偏移的画面切片滑动对齐，保持胶片暗角与轻颗粒。，附可运行工程、素材与精确复现提示词。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "用旅行横条错位插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

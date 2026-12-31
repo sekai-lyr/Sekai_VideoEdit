@@ -1,0 +1,50 @@
+{
+  "file": "film.mp4",
+  "sha256": "20ba4a44aafe5fe3318da96974abc1aafbe71f86a71effafc614a786579252cc",
+  "bytes": 7500093,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration": 10.07,
+  "decoded_frames": 302,
+  "decode_exit_code": 0,
+  "audio_stereo_48khz": true,
+  "audio_peak_dbfs": -8.1,
+  "audio_mean_dbfs": -19.0,
+  "expected_duration": 10.066666666666666,
+  "expected_frames": 302,
+  "audio_source_correlation": 0.998190796240814,
+  "audio_matches_declared_music": true,
+  "music_tracks": [
+    {
+      "title": "ハルカミライ",
+      "artist": "感覚ピエロ",
+      "source": "https://www.bilibili.com/video/BV1WyswztEN3/",
+      "uploader": "你不是说你在沈阳吗",
+      "source_in": 53,
+      "duration": 10.066666666666666,
+      "source_sha256": "974fa62b63728ff12362f8690ffb4d33ac676515776fedb12e5f24430dfcdd5c"
+    }
+  ],
+  "uniqueness": {
+    "passed": true,
+    "unique_assets": 23,
+    "unique_main_shots": 23,
+    "unique_wall_slots": 0,
+    "duplicate_file_hashes": 0,
+    "reused_scene_ids": 0,
+    "overlapping_source_intervals": 0,
+    "looping_shots": 0,
+    "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+  },
+  "media_checks_pass": true,
+  "review_frames_from_encoded_video": [
+    0.9,
+    2.613,
+    4.327,
+    6.04,
+    7.753,
+    9.467
+  ],
+  "visual_review": "See storyboard and actual playback; structural checks do not grade aesthetics."
+}

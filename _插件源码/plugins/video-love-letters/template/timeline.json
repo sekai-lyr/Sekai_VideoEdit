@@ -1,0 +1,41 @@
+{
+  "effect": "love-letters",
+  "description": "L O V E四个大衬线字横排，各自附英文释义和中文；镜头依次靠近单字，背景色同步切换，最后回到四字全景。",
+  "timing": "0–2四字总览；2–4.25 L；4.25–6.5 O；6.5–8.75 V；8.75–10.5 E；10.5–12全景。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "我想吃掉你的胰脏",
+    "season": 0,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "春夏秋冬",
+    "source": "https://www.bilibili.com/video/BV1Nt411s7K8/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "我想吃掉你的胰脏",
+    "season": 0
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

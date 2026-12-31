@@ -1,0 +1,41 @@
+{
+  "effect": "pastel-frame",
+  "description": "粉色或黄色菱格背景，白色碎片边缘，细双线框、四角星和中心数字；边框在横幅与中央竖幅间展开。",
+  "timing": "0–2Tokyo标题；2–6粉色横框收窄成竖框；6–10黄色横框再次展开；10–12第二张数字显现。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "大王饶命",
+    "season": 2,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "对对对",
+    "source": "https://www.bilibili.com/video/BV19G411v72N/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "大王饶命",
+    "season": 2
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

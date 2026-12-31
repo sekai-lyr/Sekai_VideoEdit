@@ -1,0 +1,20 @@
+{
+  "name": "video-rotating-square",
+  "version": "0.2.1",
+  "description": "纯色背景上两个细白正方框以不同角速度旋转",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 旋框数字卡点",
+    "shortDescription": "纯色背景上两个细白正方框以不同角速度旋转",
+    "longDescription": "纯色背景上两个细白正方框以不同角速度旋转，中心数字快速切换，四周细框与角落True love排版。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用旋框数字卡点插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

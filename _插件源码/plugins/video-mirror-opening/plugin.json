@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-mirror-opening",
+  "version": "1.0.0",
+  "description": "使用真实动漫素材制作镜面旋转开屏",
+  "author": {
+    "name": "Local developer"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 · 镜面旋转开屏",
+        "shortDescription": "镜面旋转开屏",
+        "longDescription": "使用真实动漫素材制作镜面旋转开屏",
+        "developerName": "Local developer",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "用这个效果，按我的简短需求制作完整动漫剪辑，先检查素材和镜头表，再渲染成片。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

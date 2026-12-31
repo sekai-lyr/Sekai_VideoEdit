@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-mask-beat",
+  "version": "3.2.1",
+  "description": "灰度底图中的彩色菱形破框",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 高级蒙版卡点",
+        "shortDescription": "灰度底图中的彩色菱形破框",
+        "longDescription": "高级蒙版卡点：横屏、对应动漫歌曲及唯一镜头时间表。禁止素材/帧循环、重复片段及照片墙复用，附实际源区间与查重脚本；本例10.067秒。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "使用「高级蒙版卡点」3.2.0工程，横屏完整构图、对应动漫歌曲；全片不重复镜头，不循环短素材，照片墙逐格不同；素材不足缩短，查重后交付。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

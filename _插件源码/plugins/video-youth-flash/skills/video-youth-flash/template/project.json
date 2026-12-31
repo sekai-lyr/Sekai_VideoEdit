@@ -1,0 +1,352 @@
+{
+  "number": 2,
+  "title": "青春频率快闪",
+  "mode": "flash",
+  "duration": 13.033333333333333,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "seed": 20261025,
+  "headline": "这一球 不落地",
+  "subtitle": "排球少年",
+  "images": [
+    "clip-01.mp4",
+    "clip-02.mp4",
+    "clip-03.mp4",
+    "clip-04.mp4",
+    "clip-05.mp4",
+    "clip-06.mp4",
+    "clip-07.mp4",
+    "clip-08.mp4",
+    "clip-09.mp4",
+    "clip-10.mp4",
+    "clip-11.mp4",
+    "clip-12.mp4",
+    "clip-13.mp4",
+    "clip-14.mp4",
+    "clip-15.mp4",
+    "clip-16.mp4",
+    "clip-17.mp4",
+    "clip-18.mp4",
+    "clip-19.mp4",
+    "clip-20.mp4",
+    "clip-21.mp4",
+    "clip-22.mp4",
+    "clip-23.mp4",
+    "clip-24.mp4",
+    "clip-25.mp4",
+    "clip-26.mp4",
+    "clip-27.mp4",
+    "clip-28.mp4",
+    "clip-29.mp4",
+    "clip-30.mp4",
+    "clip-31.mp4",
+    "clip-32.mp4",
+    "clip-33.mp4",
+    "clip-34.mp4",
+    "clip-35.mp4",
+    "clip-36.mp4",
+    "clip-37.mp4"
+  ],
+  "character": "character.png",
+  "orbit_text": "与你同轨 · EVERY MEMORY HAS AN ORBIT · ",
+  "assets": "assets",
+  "review_times": [
+    0.9,
+    3.207,
+    5.513,
+    7.82,
+    10.127,
+    12.433
+  ],
+  "reference_url": "https://v.douyin.com/GO7vOjkpUyo/",
+  "footer": "排球少年",
+  "outro": "每一次起跳 都奔向下一分",
+  "asset_origin": "用户指定日本动漫预告；见assets/sources.json",
+  "version": "3.2.0",
+  "focal_points": {},
+  "anime": "排球少年",
+  "source_trim": [
+    0,
+    1
+  ],
+  "fit": "contain",
+  "music": "music.wav",
+  "music_tracks": [
+    {
+      "title": "FLY HIGH!!",
+      "artist": "BURNOUT SYNDROMES",
+      "source": "https://www.bilibili.com/video/BV1Hy4y1S75z/",
+      "uploader": "索尼音乐中国",
+      "source_in": 54,
+      "duration": 13.033333333333333,
+      "source_sha256": "fe691d92d2231bbed31be2035583244f79f559ef021aef45401d10f7406d10cc"
+    }
+  ],
+  "cut_times": [
+    0.0,
+    0.685,
+    1.219,
+    1.6138,
+    1.9156,
+    2.2291,
+    2.6239,
+    2.9257,
+    3.2624,
+    3.6688,
+    3.9706,
+    4.3305,
+    4.6556,
+    5.0039,
+    5.329,
+    5.7005,
+    6.1765,
+    6.4784,
+    6.8267,
+    7.1517,
+    7.5,
+    7.8483,
+    8.1502,
+    8.4869,
+    8.8236,
+    9.1371,
+    9.4389,
+    9.764,
+    10.0891,
+    10.4025,
+    10.7973,
+    11.1804,
+    11.4939,
+    11.8073,
+    12.144,
+    12.4459,
+    12.7478
+  ],
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 0.0,
+      "end": 0.685,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 0.685,
+      "end": 1.219,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 1.219,
+      "end": 1.6138,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 1.6138,
+      "end": 1.9156,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 1.9156,
+      "end": 2.2291,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 2.2291,
+      "end": 2.6239,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 2.6239,
+      "end": 2.9257,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 2.9257,
+      "end": 3.2624,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 3.2624,
+      "end": 3.6688,
+      "loop": false
+    },
+    {
+      "file": "clip-10.mp4",
+      "start": 3.6688,
+      "end": 3.9706,
+      "loop": false
+    },
+    {
+      "file": "clip-11.mp4",
+      "start": 3.9706,
+      "end": 4.3305,
+      "loop": false
+    },
+    {
+      "file": "clip-12.mp4",
+      "start": 4.3305,
+      "end": 4.6556,
+      "loop": false
+    },
+    {
+      "file": "clip-13.mp4",
+      "start": 4.6556,
+      "end": 5.0039,
+      "loop": false
+    },
+    {
+      "file": "clip-14.mp4",
+      "start": 5.0039,
+      "end": 5.329,
+      "loop": false
+    },
+    {
+      "file": "clip-15.mp4",
+      "start": 5.329,
+      "end": 5.7005,
+      "loop": false
+    },
+    {
+      "file": "clip-16.mp4",
+      "start": 5.7005,
+      "end": 6.1765,
+      "loop": false
+    },
+    {
+      "file": "clip-17.mp4",
+      "start": 6.1765,
+      "end": 6.4784,
+      "loop": false
+    },
+    {
+      "file": "clip-18.mp4",
+      "start": 6.4784,
+      "end": 6.8267,
+      "loop": false
+    },
+    {
+      "file": "clip-19.mp4",
+      "start": 6.8267,
+      "end": 7.1517,
+      "loop": false
+    },
+    {
+      "file": "clip-20.mp4",
+      "start": 7.1517,
+      "end": 7.5,
+      "loop": false
+    },
+    {
+      "file": "clip-21.mp4",
+      "start": 7.5,
+      "end": 7.8483,
+      "loop": false
+    },
+    {
+      "file": "clip-22.mp4",
+      "start": 7.8483,
+      "end": 8.1502,
+      "loop": false
+    },
+    {
+      "file": "clip-23.mp4",
+      "start": 8.1502,
+      "end": 8.4869,
+      "loop": false
+    },
+    {
+      "file": "clip-24.mp4",
+      "start": 8.4869,
+      "end": 8.8236,
+      "loop": false
+    },
+    {
+      "file": "clip-25.mp4",
+      "start": 8.8236,
+      "end": 9.1371,
+      "loop": false
+    },
+    {
+      "file": "clip-26.mp4",
+      "start": 9.1371,
+      "end": 9.4389,
+      "loop": false
+    },
+    {
+      "file": "clip-27.mp4",
+      "start": 9.4389,
+      "end": 9.764,
+      "loop": false
+    },
+    {
+      "file": "clip-28.mp4",
+      "start": 9.764,
+      "end": 10.0891,
+      "loop": false
+    },
+    {
+      "file": "clip-29.mp4",
+      "start": 10.0891,
+      "end": 10.4025,
+      "loop": false
+    },
+    {
+      "file": "clip-30.mp4",
+      "start": 10.4025,
+      "end": 10.7973,
+      "loop": false
+    },
+    {
+      "file": "clip-31.mp4",
+      "start": 10.7973,
+      "end": 11.1804,
+      "loop": false
+    },
+    {
+      "file": "clip-32.mp4",
+      "start": 11.1804,
+      "end": 11.4939,
+      "loop": false
+    },
+    {
+      "file": "clip-33.mp4",
+      "start": 11.4939,
+      "end": 11.8073,
+      "loop": false
+    },
+    {
+      "file": "clip-34.mp4",
+      "start": 11.8073,
+      "end": 12.144,
+      "loop": false
+    },
+    {
+      "file": "clip-35.mp4",
+      "start": 12.144,
+      "end": 12.4459,
+      "loop": false
+    },
+    {
+      "file": "clip-36.mp4",
+      "start": 12.4459,
+      "end": 12.7478,
+      "loop": false
+    },
+    {
+      "file": "clip-37.mp4",
+      "start": 12.7478,
+      "end": 13.033333333333333,
+      "loop": false
+    }
+  ],
+  "wall_images": [],
+  "wall_columns": 0,
+  "no_repeat": true
+}

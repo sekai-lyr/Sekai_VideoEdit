@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-seventeen-wipes",
+  "version": "0.2.1",
+  "description": "纯色卡片按17个独立段落做斜角扇形、上下推拉和左右擦除",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 十七层色块擦除",
+        "shortDescription": "纯色卡片按17个独立段落做斜角扇形、上下推拉和左右擦除",
+        "longDescription": "纯色卡片按17个独立段落做斜角扇形、上下推拉和左右擦除，中心白色数字随卡片换新。，附可运行工程、素材与精确复现提示词。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "用十七层色块擦除插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

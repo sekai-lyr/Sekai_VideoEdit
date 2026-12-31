@@ -1,0 +1,42 @@
+{
+  "tracks": [
+    {
+      "title": "前前前世",
+      "artist": "RADWIMPS",
+      "source": "https://www.bilibili.com/video/BV1kg411r7ud/",
+      "uploader": "RADWIMPS拉德温普斯",
+      "source_in": 61,
+      "duration": 8,
+      "source_sha256": "bd516e12d786b5ae5efb6228b34ced51ab63cbf5c816cc441c711f9711b6d466"
+    },
+    {
+      "title": "One more time, One more chance",
+      "artist": "山崎まさよし",
+      "source": "https://www.bilibili.com/video/BV1qs41117aQ/",
+      "uploader": "Intopass",
+      "source_in": 100,
+      "duration": 8,
+      "source_sha256": "bf2849cf17cd87c5527c3f2093409ab69fa3c925fb6efea9f6ff3710305f5358"
+    }
+  ],
+  "mix": "48kHz stereo; loudness target -16 LUFS, true peak -1.5dBTP",
+  "cut_detection": "positive log-spectral flux local peaks; not a certified musical beat transcription",
+  "cut_times": [
+    2.8,
+    4.5627,
+    4.8646,
+    5.1664,
+    5.4915,
+    5.8166,
+    6.1185,
+    6.4203,
+    6.7222,
+    7.024,
+    7.3259,
+    7.6394,
+    11.1456,
+    11.5403,
+    15.1859
+  ],
+  "no_repeat_edit": "Shot cues may be pruned or shortened to fit unique source footage; do not loop."
+}

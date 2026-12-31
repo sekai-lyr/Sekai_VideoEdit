@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 5,
+  "name": "十七层色块擦除",
+  "effect": "seventeen-wipes",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "235cc86e24167b9bb5bf2800ec09a4f4eeef1a43152955b2aef94cd9f40b549f",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "1ffc1948f0f38c6abd0688ec7693a094e4a7436ad6972474c074c06159780726",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "1cb0d055a35e62dc25098edd87ebf50161cb1282c811e6db8f074dc6ef91ac6e",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "6a25bda0aa5935ca31bbbd84aac1034fac1a03771f340c2e392c68b88fe4d2b9",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "6faed428172f8de58c9936a77da3ebbe1e23c9adf2676396ed6d1aa9be36fde5",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "3eff34e02090f21d59d36b50d4c0d9b26b91600305578530727d7116d0a83706",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "69e2fdc1c5fbb90e315c9d802f0e59c7735d97a88136ef29103fd85db23b40de",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "cae35b09315a2c6f5043ffc68437861dfafac6a41c0fcc198fd288c813682746",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "1979923d5526c61e98dd0e680eb4ea7831a3f58efa46f77cf379b2f9359ca92c",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "9e5deda775f01d54665438afa67b635447325576706008de9f42a98816c33218",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "cfab85c724c16e48157dd548ba0fa926d135bcf58730780bcf02be48bed0293c",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "d5fb95979e0f42b47bc6b1cd6a8331e38f78cf7e3beab11d29801e10e0f26dcc",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "27d2c8efab02736b59e41208ae203dc6540ad7b3aee9cba459a01737cde30b3a",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "081ffcd61479f9e1269ce0fe4716825c2e7ac4412ce9e4960344906749b9c559",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "6d9ec36fab62b705be47eca4360d7c96e122d6437fec0f4f3cf1f994e36b9f36",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "10aeba09debb57f379465c783a05b257eaf93dc270587e24584a6ecbe1fdbb47",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "62be82e9a1d5d8fe77405a294b6fdd3353966ee5230b1c7020845732328b543d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "ad477fa936f3ac04bad0eb6b648b87d1daa8a6b599215464c9db2f10fd210254",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "1027b2ca905e17a73da777d21b85c47c1c9c0dd7de6d154e9885ec49be70e348",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "4d2caa4bc98b0b7429be6001c7314b97fc6d42a931a2b3d53965fcf2c7d0df8b",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "f781c6e75f587e0a339b40a5fd4ed47e08f279f7af16784ee67d8424f7f02d7e",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "b79b41989701edba59549c070d044a173884f1033fda50fcb467b088d5f39c59",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "2b19f6772b9e4b25ea3164552970cf1ddedcf9b74ca4a3899d7cf8729fe59590",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "4c3689725b43915de01b5ae6dc5d82cbc0d266507a4066e314804561f4cee714",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      100.0
+    ],
+    [
+      325,
+      100.0
+    ],
+    [
+      535,
+      100.0
+    ],
+    [
+      640,
+      100.0
+    ],
+    [
+      115,
+      180.0
+    ],
+    [
+      220,
+      180.0
+    ],
+    [
+      325,
+      180.0
+    ],
+    [
+      430,
+      180.0
+    ],
+    [
+      535,
+      180.0
+    ],
+    [
+      640,
+      180.0
+    ],
+    [
+      745,
+      180.0
+    ],
+    [
+      220,
+      260.0
+    ],
+    [
+      325,
+      260.0
+    ],
+    [
+      430,
+      260.0
+    ],
+    [
+      535,
+      260.0
+    ],
+    [
+      640,
+      260.0
+    ],
+    [
+      325,
+      340.0
+    ],
+    [
+      430,
+      340.0
+    ],
+    [
+      535,
+      340.0
+    ],
+    [
+      430,
+      420.0
+    ]
+  ],
+  "reference": {
+    "id": 5,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794398596032 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794398596032.mp4"
+    ],
+    "duration": 23.2,
+    "sha256": "77d365a18c7cf90c7ac5c9149b54c025c5b2a60349cb801593dc0b2501ae9020"
+  },
+  "visual": "纯色卡片按17个独立段落做斜角扇形、上下推拉和左右擦除，中心白色数字随卡片换新。",
+  "timing": "17段等长；每段前55%推进蒙版、其余保持；方向顺序左、上、斜角、下。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "无职转生",
+  "season": 1,
+  "anime_short": "转生",
+  "anime_roman": "MUSHOKU",
+  "music": {
+    "title": "旅人の唄",
+    "source": "https://www.bilibili.com/video/BV1LN4y1U7eB/?p=1",
+    "source_in": 45,
+    "duration": 12,
+    "anime": "无职转生",
+    "season": 1
+  },
+  "material_key": "mushoku-s1"
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-lyric-pv",
+  "version": "0.1.2",
+  "description": "基于JIZURA的歌词动态排版与PV制作",
+  "author": {
+    "name": "Sekai local"
+  },
+  "homepage": "https://github.com/852wa/JIZURA",
+  "repository": "https://github.com/852wa/JIZURA",
+  "license": "MIT",
+  "keywords": [
+    "视频",
+    "歌词",
+    "PV",
+    "JIZURA"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 歌词PV制作",
+        "shortDescription": "歌词动效编排、节拍同步与MP4导出",
+        "longDescription": "基于JIZURA字面，制作歌词动态排版视频。内置简体中文制作器、项目生成脚本、原版AE面板及完整MIT源码；支持歌词/LRC输入、按拍点编排、MP4和AE数据导出。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "使用歌词PV制作插件，把我的歌词和音乐制作成动态文字PV。优先用本地JIZURA中文制作器，保留可编辑项目、种子和素材，导出前核对拍点与歌词。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

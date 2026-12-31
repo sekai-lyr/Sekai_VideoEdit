@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-album-heart",
+  "version": "0.2.1",
+  "description": "白底MY FAVORITE ALBUMS和爱心形矩形照片阵",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 专辑爱心照片墙",
+        "shortDescription": "白底MY FAVORITE ALBUMS和爱心形矩形照片阵",
+        "longDescription": "白底MY FAVORITE ALBUMS和爱心形矩形照片阵列，镜头推近一个专辑封面再退回阵列，卡片有独立深度与轻微旋转。，附可运行工程、素材与精确复现提示词。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "用专辑爱心照片墙插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

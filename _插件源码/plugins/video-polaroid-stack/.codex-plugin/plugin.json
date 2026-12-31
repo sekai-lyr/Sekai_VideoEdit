@@ -1,0 +1,20 @@
+{
+  "name": "video-polaroid-stack",
+  "version": "0.2.1",
+  "description": "连续人物镜头上不同照片以白色拍立得边框逐张斜向飞入、叠放、",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 拍立得连拍叠放",
+    "shortDescription": "连续人物镜头上不同照片以白色拍立得边框逐张斜向飞入、叠放、",
+    "longDescription": "连续人物镜头上不同照片以白色拍立得边框逐张斜向飞入、叠放、弹性落定，后景保留完整横幅。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用拍立得连拍叠放插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

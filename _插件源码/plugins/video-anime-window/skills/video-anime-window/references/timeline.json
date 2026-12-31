@@ -1,0 +1,41 @@
+{
+  "effect": "anime-window",
+  "description": "动漫主画面内眼睛位置出现两个小白圆短闪，再切成多窗口黑底白框拼贴，主框缩放、侧框沿边滑入。",
+  "timing": "0–3完整镜头；3–3.25双圆闪光；3.25–6主框缩小且四个侧框入场；6–9镜头和窗口重新排布；9–12主框回到全屏。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "我想吃掉你的胰脏",
+    "season": 0,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "春夏秋冬",
+    "source": "https://www.bilibili.com/video/BV1Nt411s7K8/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "我想吃掉你的胰脏",
+    "season": 0
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

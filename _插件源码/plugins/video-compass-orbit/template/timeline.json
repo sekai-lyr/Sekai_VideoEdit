@@ -1,0 +1,41 @@
+{
+  "effect": "compass-orbit",
+  "description": "黑底中心白色四向罗盘持续旋转，周围彩色数字圆球按圆轨道移动，镜头冲进选中的圆球变成全屏色卡。",
+  "timing": "0–3罗盘和4球环绕；3–10每1.75秒冲进一个球再退回；10–12回到轨道。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "声之形",
+    "season": 0,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "恋をしたのは",
+    "source": "https://www.bilibili.com/video/BV1Sx41147VQ/?p=16",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "声之形",
+    "season": 0
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

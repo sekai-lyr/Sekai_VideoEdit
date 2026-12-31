@@ -1,0 +1,41 @@
+{
+  "effect": "geometry-mask",
+  "description": "连续动画底片上交替出现斜切三角、中心圆孔和矩形分屏，白色几何边界按拍点移动。",
+  "timing": "每3秒换一个唯一动画镜头；每段首0.7秒依次使用斜切、圆形、竖条、对角蒙版揭示。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "大王饶命",
+    "season": 2,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "对对对",
+    "source": "https://www.bilibili.com/video/BV19G411v72N/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "大王饶命",
+    "season": 2
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

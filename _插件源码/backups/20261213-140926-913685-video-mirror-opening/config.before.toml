@@ -1,0 +1,614 @@
+model = "gpt-6.1-sol"
+model_reasoning_effort = "low"
+sandbox_mode = "danger-full-access"
+approval_policy = "never"
+
+
+notify = [ "C:\\Users\\administration\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\c19acd1777153500\\bin\\node_modules\\@oai\\sky\\bin\\windows\\codex-computer-use.exe", "turn-ended" ]
+[marketplaces]
+
+[marketplaces.openai-curated]
+source_type = "local"
+source = '\\?\C:\Users\administration\.codex\.tmp\plugins'
+
+[marketplaces.openai-primary-runtime]
+source_type = "local"
+source = '\\?\C:\Users\administration\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime'
+
+[desktop]
+followUpQueueMode = "queue"
+conversationDetailMode = "STEPS_COMMANDS"
+appearanceTheme = "light"
+usePointerCursors = true
+external-agent-import-sync-item-types = "all"
+toys-confetti-enabled = true
+open-link-in-target-preference = "in-app-browser"
+browser-show-full-url = true
+show-context-window-usage = true
+sansFontSize = 14
+codeFontSize = 13
+ambient-suggestions-enabled = true
+
+[projects.'d:\sekai_two\memory-9']
+trust_level = "trusted"
+
+[projects.'e:\universitytimeline']
+trust_level = "trusted"
+
+[projects.'d:\sekai_two\memory-10']
+trust_level = "trusted"
+
+[marketplaces.openai-api-curated]
+source_type = "local"
+source = '\\?\C:\Users\administration\.codex\.tmp\plugins'
+
+[projects.'d:\sekai_two']
+trust_level = "trusted"
+
+[projects.'b:\dy91\python\bongocat-master']
+trust_level = "trusted"
+
+[marketplaces.ppt-tutorials]
+source_type = "local"
+source = '\\?\C:\Users\administration\Documents\Codex\2026-10-16\new-chat\outputs\ppt-ring-morph'
+
+[marketplaces.openai-bundled]
+source_type = "local"
+source = '\\?\C:\Users\administration\.codex\.tmp\bundled-marketplaces\openai-bundled'
+
+[projects.'b:\ykd\ykd_last_tent\7.16.pm']
+trust_level = "trusted"
+
+[projects.'b:\ykd\ykd_last_tent\7.16.am\src\main\java\com\sekai']
+trust_level = "trusted"
+
+[marketplaces.particle-effects]
+source_type = "local"
+source = '\\?\F:\Sekai_Project\Sekai_Html\_粒子插件'
+
+[marketplaces.video-tutorials]
+source_type = "local"
+source = '\\?\F:\Sekai_Data\Sekai_视频剪辑\_插件源码'
+
+[marketplaces.frontend-production]
+source_type = "local"
+source = '\\?\F:\Sekai_Project\Sekai_Html\_网页前端插件'
+
+[marketplaces.windows-tools]
+source_type = "local"
+source = '\\?\F:\Sekai_Project\Windows-MCP插件'
+
+[marketplaces.media-studio]
+source_type = "local"
+source = '\\?\F:\Sekai_Data\Sekai_Document\Codex\2026-12-12\new-chat\outputs\media-skill-plugins'
+
+[marketplaces.ai-image]
+source_type = "local"
+source = '\\?\F:\Sekai_Data\Sekai_Document\Codex\2026-12-12\new-chat\outputs\ai-image-plugins'
+
+[marketplaces.python-performances]
+source_type = "local"
+source = '\\?\F:\Sekai_Data\Sekai_Document\Codex\2026-12-12\new-chat\outputs\python-performance-plugins'
+
+[marketplaces.scrapling-local]
+source_type = "local"
+source = '\\?\F:\Sekai_Data\Sekai_Document\Codex\2026-12-12\codex-dsh-skill-1-dsh-skill\outputs\scrapling-local'
+
+[marketplaces.frontend3d-interactions]
+source_type = "local"
+source = '\\?\F:\Sekai_Data\Sekai_Document\Codex\2026-12-12\codex-dsh-skill-1-dsh-skill\outputs\frontend3d-plugins'
+
+[projects.'b:\ykd\ykd_last_tent\7.20.am']
+trust_level = "trusted"
+
+[projects.'b:\ykd\ykd_last_tent\7.20.pm']
+trust_level = "trusted"
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[projects.'b:\ykd\ykd_last_tent\7.21.am']
+trust_level = "trusted"
+
+[desktop.open-in-target-preferences]
+global = "fileManager"
+
+[projects.'d:\sekai_two\memory-11\nightcord-duel-network-idea-v1.4.0-yugioh-rules']
+trust_level = "trusted"
+
+[plugins."frontend-ui-replica@personal"]
+enabled = true
+
+[desktop.appearanceLightChromeTheme]
+accent = "#3a83f7"
+accentSource = "chatgpt"
+contrast = 39
+ink = "#1a1c1f"
+opaqueWindows = false
+surface = "#ffffff"
+
+[projects.'b:\ykd\ykd_last_tent\7.22.pm']
+trust_level = "trusted"
+
+[projects.'b:\sekai\sekai\sekai']
+trust_level = "trusted"
+
+[desktop.appearanceLightChromeTheme.fonts]
+
+[plugins."frontend-animation-animejs@personal"]
+enabled = true
+
+[projects.'e:\tmp']
+trust_level = "trusted"
+
+[desktop.appearanceLightChromeTheme.semanticColors]
+diffAdded = "#00a240"
+diffRemoved = "#ba2623"
+skill = "#924ff7"
+
+[projects.'b:\ykd\ykd_last_tent\7.23.pm']
+trust_level = "trusted"
+
+[desktop.open-in-target-preferences.perPath]
+'F:\Sekai_Project\Sekai_two\memory-16' = "fileManager"
+
+[plugins."frontend-design-direction@personal"]
+enabled = true
+
+[projects.'b:\ykd\ykd_last_tent\7.24.am']
+trust_level = "trusted"
+
+[projects.'b:\ykd\ykd_last_tent\7.24.pm']
+trust_level = "trusted"
+
+[plugins."interface-polish@personal"]
+enabled = true
+
+[projects.'d:\sekai_two\memory-11']
+trust_level = "trusted"
+
+[projects.'b:\ykd\a_ykd_last_tent\7.25.am']
+trust_level = "trusted"
+
+[plugins."frontend-visual-review@personal"]
+enabled = true
+
+[projects.'c:\users\administration']
+trust_level = "trusted"
+
+[plugins."frontend-react-patterns@personal"]
+enabled = true
+
+[projects.'b:\ykd\a_ykd_last_tent\7.25.pm']
+trust_level = "trusted"
+
+[plugins."frontend-accessibility@personal"]
+enabled = true
+
+[projects.'b:\ykd\a_ykd_last_tent\7.28.am']
+trust_level = "trusted"
+
+[plugins."browser-ui-qa@personal"]
+enabled = true
+
+[projects.'b:\ykd\a_ykd_last_tent\7.29.am']
+trust_level = "trusted"
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[projects.'b:\ykd\a_ykd_last_tent\7.31.am']
+trust_level = "trusted"
+
+[plugins."ppt-ring-morph@ppt-tutorials"]
+enabled = true
+
+[projects.'b:\ykd\a_ykd_last_tent\8.1.pm']
+trust_level = "trusted"
+
+[plugins."ppt-ring-zoom@ppt-tutorials"]
+enabled = true
+
+[projects.'d:\sekai_two\memory-14']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Data\简历']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_Three\memory-17']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_two\memory-14']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_Competition\华为ICV\memory-14']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Data\Sekai_Picture']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_Competition\华为ICV']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_Competition\RM\哨兵']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_ MCU']
+trust_level = "trusted"
+
+[projects.'f:\sekai_data\sekai_document']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_two\memory-11']
+trust_level = "trusted"
+
+[projects.'f:\sekai_data\deepseek']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_Renpy']
+trust_level = "trusted"
+
+[projects.'F:\Sekai_Project\Sekai_two\memory-3']
+trust_level = "trusted"
+
+[plugins."ppt-petal-cover@ppt-tutorials"]
+enabled = true
+
+[windows]
+sandbox = "unelevated"
+
+[plugins."ppt-thanks-flower@ppt-tutorials"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."ppt-split-reveal@ppt-tutorials"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."ppt-diamond-prism@ppt-tutorials"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."ppt-fan-unfold@ppt-tutorials"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."ppt-portrait-stage@ppt-tutorials"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."ppt-wheel-report@ppt-tutorials"]
+enabled = true
+
+[plugins."google-drive@openai-curated"]
+enabled = true
+
+[plugins."browser-control@personal"]
+enabled = true
+
+[plugins."ppt-radiant-journey@ppt-tutorials"]
+enabled = true
+
+[plugins."figma@openai-curated"]
+enabled = true
+
+[plugins."rea@personal"]
+enabled = true
+
+[plugins."ppt-swing-light@ppt-tutorials"]
+enabled = true
+
+[mcp_servers.intern_decision]
+command = 'C:\Users\administration\.codex-session-delete\intern-compat\venv\Scripts\python.exe'
+args = ['C:\Users\administration\.codex-session-delete\intern-compat\decision_mcp.py']
+startup_timeout_sec = 30
+tool_timeout_sec = 90
+
+[mcp_servers.node_repl]
+args = []
+command = 'C:\Users\administration\AppData\Local\OpenAI\Codex\runtimes\cua_node\c19acd1777153500\bin\node_repl.exe'
+env_vars = ["BROWSER_USE_ACCESS_EXECUTOR_ID", "BROWSER_USE_ACCESS_PIPE_PATH", "BROWSER_USE_ACCESS_VERIFYING_IDENTITY", "CODEX_WINDOWS_REGISTERED_CORE"]
+startup_timeout_sec = 120
+
+[mcp_servers.node_repl.env]
+NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
+NODE_REPL_NODE_MODULE_DIRS = 'C:\Users\administration\AppData\Local\OpenAI\Codex\runtimes\cua_node\c19acd1777153500\bin\node_modules'
+NODE_REPL_NODE_PATH = 'C:\Users\administration\AppData\Local\OpenAI\Codex\runtimes\cua_node\c19acd1777153500\bin\node.exe'
+NODE_REPL_TRUSTED_CODE_PATHS = 'C:\Users\administration\.codex;C:\Users\administration\AppData\Local\OpenAI\Codex\runtimes\cua_node\c19acd1777153500\bin\node_modules'
+CODEX_HOME = 'C:\Users\administration\.codex'
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab,mcpapps"
+BROWSER_USE_TINYSKY_ENABLED = "1"
+NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
+NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
+BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
+BROWSER_USE_CODEX_APP_VERSION = "26.1209.32027"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"C:/Users/administration/.codex/plugins/cache/openai-bundled/browser/26.1209.32027/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+SKY_CUA_NATIVE_PIPE = "1"
+SKY_CUA_NATIVE_PIPE_DIRECTORY = '\\.\pipe\codex-computer-use-a6da767d-04d8-4bf5-a6b6-5d2c5ff57713'
+CODEX_CLI_PATH = 'C:\Users\administration\.codex\bin\codex.exe'
+NODE_REPL_UNTRUSTED_ENV_ALLOWLIST = "CODEX_WINDOWS_REGISTERED_CORE"
+NODE_REPL_LAZY_TRUSTED_WORKER = "0"
+SKY_ENABLE_AUDIO = "0"
+NODE_REPL_ENABLE_AUDIO = "0"
+NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
+
+[plugins."linear@openai-curated"]
+enabled = true
+
+[plugins."ppt-curve-cutout@ppt-tutorials"]
+enabled = true
+
+[plugins."ppt-layer-cutout@ppt-tutorials"]
+enabled = true
+
+[mcp_servers]
+
+[plugins."heige-codex-skin-studio@personal"]
+enabled = true
+
+[plugins."ppt-triangle-aperture@ppt-tutorials"]
+enabled = true
+
+[plugins."ppt-portrait-diagonal@ppt-tutorials"]
+enabled = true
+
+[plugins."ppt-curved-carousel@ppt-tutorials"]
+enabled = true
+
+[plugins."ppt-stepped-gradient@ppt-tutorials"]
+enabled = true
+
+[plugins."ppt-comic-campaign@ppt-tutorials"]
+enabled = true
+
+[plugins."video-mask-beat@video-tutorials"]
+enabled = true
+
+[plugins."video-youth-flash@video-tutorials"]
+enabled = true
+
+[plugins."video-folding-screen@video-tutorials"]
+enabled = true
+
+[plugins."video-text-orbit@video-tutorials"]
+enabled = true
+
+[plugins."video-mask-montage@video-tutorials"]
+enabled = true
+
+[plugins."video-memory-travel@video-tutorials"]
+enabled = true
+
+[plugins."video-dreamcore@video-tutorials"]
+enabled = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."chrome@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."particle-heart@particle-effects"]
+enabled = true
+
+[plugins."particle-cake@particle-effects"]
+enabled = true
+
+[plugins."particle-castle@particle-effects"]
+enabled = true
+
+[plugins."particle-orbit@particle-effects"]
+enabled = true
+
+[plugins."particle-aurora@particle-effects"]
+enabled = true
+
+[plugins."video-lyric-pv@video-tutorials"]
+enabled = true
+
+[plugins."frontend-review-polish@frontend-production"]
+enabled = true
+
+[plugins."frontend-cinematic-replica@frontend-production"]
+enabled = true
+
+[plugins."windows-remote-control@windows-tools"]
+enabled = true
+
+[plugins."video-signature-trace@video-tutorials"]
+enabled = true
+
+[plugins."video-editorial-depth@video-tutorials"]
+enabled = true
+
+[plugins."video-geometry-mask@video-tutorials"]
+enabled = true
+
+[plugins."video-eleven-cards@video-tutorials"]
+enabled = true
+
+[plugins."video-seventeen-wipes@video-tutorials"]
+enabled = true
+
+[plugins."video-wireframe-motion@video-tutorials"]
+enabled = true
+
+[plugins."video-chrome-type@video-tutorials"]
+enabled = true
+
+[plugins."video-profile-collage@video-tutorials"]
+enabled = true
+
+[plugins."video-travel-slices@video-tutorials"]
+enabled = true
+
+[plugins."video-rotating-square@video-tutorials"]
+enabled = true
+
+[plugins."video-love-letters@video-tutorials"]
+enabled = true
+
+[plugins."video-compass-orbit@video-tutorials"]
+enabled = true
+
+[plugins."video-sixteen-panels@video-tutorials"]
+enabled = true
+
+[plugins."video-electric-cards@video-tutorials"]
+enabled = true
+
+[plugins."video-clock-echo@video-tutorials"]
+enabled = true
+
+[plugins."video-avatar-spin@video-tutorials"]
+enabled = true
+
+[plugins."video-pastel-frame@video-tutorials"]
+enabled = true
+
+[plugins."video-head-bounce@video-tutorials"]
+enabled = true
+
+[plugins."video-polaroid-stack@video-tutorials"]
+enabled = true
+
+[plugins."video-vinyl-quadrants@video-tutorials"]
+enabled = true
+
+[plugins."video-x-opening@video-tutorials"]
+enabled = true
+
+[plugins."video-album-heart@video-tutorials"]
+enabled = true
+
+[plugins."video-anime-window@video-tutorials"]
+enabled = true
+
+[plugins."ppt-studio@media-studio"]
+enabled = false
+
+[plugins."video-studio@media-studio"]
+enabled = false
+
+[plugins."ai-image-chalk-light@ai-image"]
+enabled = true
+
+[plugins."ai-image-dawn-light-01@ai-image"]
+enabled = true
+
+[plugins."ai-image-dawn-light-02@ai-image"]
+enabled = true
+
+[plugins."ai-image-image-collection-01@ai-image"]
+enabled = true
+
+[plugins."ai-image-krea2-scene@ai-image"]
+enabled = true
+
+[plugins."ai-image-krea2-close@ai-image"]
+enabled = true
+
+[plugins."python-performance-heartlight@python-performances"]
+enabled = true
+
+[plugins."python-performance-star-trails@python-performances"]
+enabled = true
+
+[plugins."python-performance-color-heart@python-performances"]
+enabled = true
+
+[plugins."python-performance-aurora@python-performances"]
+enabled = true
+
+[plugins."python-performance-birthday-cake@python-performances"]
+enabled = true
+
+[plugins."python-performance-stardust-castle@python-performances"]
+enabled = true
+
+[plugins."python-performance-interstellar-orbit@python-performances"]
+enabled = true
+
+[plugins."scrapling-web-crawler@scrapling-local"]
+enabled = true
+
+[plugins."douyin-tutorial-to-plugin@scrapling-local"]
+enabled = true
+
+[plugins."python-performance-christmas-gift@python-performances"]
+enabled = true
+
+[plugins."python-performance-christmas-vortex@python-performances"]
+enabled = true
+
+[plugins."python-performance-christmas-purple-aurora@python-performances"]
+enabled = true
+
+[plugins."python-performance-christmas-green-starlight@python-performances"]
+enabled = true
+
+[plugins."python-performance-christmas-pink-fireworks@python-performances"]
+enabled = true
+
+[plugins."python-performance-christmas-snow-crystal@python-performances"]
+enabled = true
+
+[plugins."python-performance-christmas-golden-galaxy@python-performances"]
+enabled = true
+
+[plugins."python-performance-christmas-blue-rings@python-performances"]
+enabled = true
+
+[plugins."python-performance-christmas-aurora-lake@python-performances"]
+enabled = true
+
+[plugins."python-performance-fingertip-bloom@python-performances"]
+enabled = true
+
+[plugins."python-performance-pixel-crying-cat@python-performances"]
+enabled = true
+
+[plugins."frontend3d-ocean-dive@frontend3d-interactions"]
+enabled = true
+
+[plugins."frontend3d-blackcat-portfolio@frontend3d-interactions"]
+enabled = true
+
+[plugins."frontend3d-citrus-gallery@frontend3d-interactions"]
+enabled = true
+
+[plugins."frontend3d-liquid-narrative@frontend3d-interactions"]
+enabled = true
+
+[plugins."frontend3d-iridescent-phoenix@frontend3d-interactions"]
+enabled = true
+
+[plugins."video-travel-fragments@video-tutorials"]
+enabled = true
+
+[plugins."video-freeze-slide@video-tutorials"]
+enabled = true
+
+[mcp_servers.playwright]
+command = 'D:\Node.js\npx.cmd'
+args = ['--cache', 'C:\Users\administration\.codex\cache\npm-playwright', '--registry', 'https://registry.npmjs.org', '-y', '@playwright/mcp@0.0.83', '--extension']
+startup_timeout_sec = 60
+
+[features]
+remote_compaction = false

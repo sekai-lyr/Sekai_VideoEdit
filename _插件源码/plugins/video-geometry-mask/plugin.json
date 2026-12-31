@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-geometry-mask",
+  "version": "0.2.1",
+  "description": "连续动画底片上交替出现斜切三角、中心圆孔和矩形分屏",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 几何蒙版连切",
+        "shortDescription": "连续动画底片上交替出现斜切三角、中心圆孔和矩形分屏",
+        "longDescription": "连续动画底片上交替出现斜切三角、中心圆孔和矩形分屏，白色几何边界按拍点移动。，附可运行工程、素材与精确复现提示词。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "用几何蒙版连切插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

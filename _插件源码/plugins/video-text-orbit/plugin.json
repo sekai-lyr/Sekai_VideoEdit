@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-text-orbit",
+  "version": "3.2.1",
+  "description": "文字绕人物前后穿行",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 动漫文字环绕",
+        "shortDescription": "文字绕人物前后穿行",
+        "longDescription": "动漫文字环绕：横屏、对应动漫歌曲及唯一镜头时间表。禁止素材/帧循环、重复片段及照片墙复用，附实际源区间与查重脚本；本例18.000秒。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "使用「动漫文字环绕」3.2.0工程，横屏完整构图、对应动漫歌曲；全片不重复镜头，不循环短素材，照片墙逐格不同；素材不足缩短，查重后交付。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

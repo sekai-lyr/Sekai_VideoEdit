@@ -1,0 +1,933 @@
+{
+  "fps": 30,
+  "duration": 9.5,
+  "phases": [
+    {
+      "in": 0,
+      "out": 1,
+      "effect": "刷边"
+    },
+    {
+      "in": 1,
+      "out": 2,
+      "effect": "百叶"
+    },
+    {
+      "in": 2,
+      "out": 3,
+      "effect": "斜切"
+    },
+    {
+      "in": 3,
+      "out": 4,
+      "effect": "圆形"
+    },
+    {
+      "in": 4,
+      "out": 5,
+      "effect": "菱形"
+    },
+    {
+      "in": 5,
+      "out": 6,
+      "effect": "横条"
+    },
+    {
+      "in": 6,
+      "out": 7,
+      "effect": "刷边"
+    },
+    {
+      "in": 7,
+      "out": 8,
+      "effect": "百叶"
+    },
+    {
+      "in": 8,
+      "out": 9,
+      "effect": "斜切"
+    },
+    {
+      "in": 9,
+      "out": 10,
+      "effect": "圆形"
+    },
+    {
+      "in": 10,
+      "out": 11,
+      "effect": "菱形"
+    },
+    {
+      "in": 11,
+      "out": 12,
+      "effect": "横条"
+    },
+    {
+      "in": 12,
+      "out": 13,
+      "effect": "刷边"
+    },
+    {
+      "in": 13,
+      "out": 14,
+      "effect": "百叶"
+    },
+    {
+      "in": 14,
+      "out": 15,
+      "effect": "斜切"
+    },
+    {
+      "in": 15,
+      "out": 16,
+      "effect": "圆形"
+    },
+    {
+      "in": 16,
+      "out": 17,
+      "effect": "菱形"
+    },
+    {
+      "in": 17,
+      "out": 18,
+      "effect": "横条"
+    },
+    {
+      "in": 18,
+      "out": 19,
+      "effect": "刷边"
+    },
+    {
+      "in": 19,
+      "out": 20,
+      "effect": "百叶"
+    },
+    {
+      "in": 20,
+      "out": 21,
+      "effect": "斜切"
+    },
+    {
+      "in": 21,
+      "out": 22,
+      "effect": "圆形"
+    },
+    {
+      "in": 22,
+      "out": 23,
+      "effect": "菱形"
+    },
+    {
+      "in": 23,
+      "out": 24,
+      "effect": "横条"
+    }
+  ],
+  "recipe": "按cut_times换镜，循环刷边、八竖条、对角扫入、圆形、菱形、五横条六类蒙版；使用1920×1080完整画面，同源近景不额外放大。新镜头的蒙版在镜头进度前66%完成覆盖。 每个主镜头及照片墙格各用独立素材，只播放一次；片段使用局部时间，不循环。素材不足时缩短时长。",
+  "version": "3.2.0",
+  "sources": [
+    {
+      "file": "clip-01.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 105.25,
+      "duration": 0.7666666666666666,
+      "scene_id": "titan-081",
+      "source_scene": [
+        105.25,
+        106.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 105.625,
+      "dhash": "e098e6e0b66066726661c141e503e982f006f147e121c130c160e060e082e042"
+    },
+    {
+      "file": "clip-02.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 51.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-019",
+      "source_scene": [
+        51.625,
+        52.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 51.875,
+      "dhash": "0022825405eb84c88178851c904d6aa7c41575087424290898d81c68ba943a10"
+    },
+    {
+      "file": "clip-03.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 61.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-031",
+      "source_scene": [
+        61.625,
+        62.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 61.875,
+      "dhash": "549814b17120a184b0a8e14ae130e1a0d048ab1cc22ca316d522c6284258c6b0"
+    },
+    {
+      "file": "clip-04.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 64.25,
+      "duration": 0.43333333333333335,
+      "scene_id": "titan-034",
+      "source_scene": [
+        64.25,
+        64.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 64.5,
+      "dhash": "ce238e266f3aab32df26734c559e5594cdc45d229dbabd8a9989daa4da94def2"
+    },
+    {
+      "file": "clip-05.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 79.75,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-047",
+      "source_scene": [
+        79.75,
+        80.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 80.0,
+      "dhash": "97809f809f80be807ec07ec0fcc0fec0eca0fca0f9a0f8e0e8e0fa60f620faa0"
+    },
+    {
+      "file": "clip-06.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 88.375,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-055",
+      "source_scene": [
+        88.375,
+        88.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 88.625,
+      "dhash": "5bac7aed502c3832b935ac7c6f746d5aad54ae24aa95b26c3a6a9e8c9c889628"
+    },
+    {
+      "file": "clip-07.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 91.5,
+      "duration": 0.43333333333333335,
+      "scene_id": "titan-061",
+      "source_scene": [
+        91.5,
+        92.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 91.75,
+      "dhash": "d7e8e5c0adcca6cc7aec0d4ea58c4788579eeb16ea2ee738fbecdbfcd7f0e7ec"
+    },
+    {
+      "file": "clip-08.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 50.75,
+      "duration": 0.39999999999999997,
+      "scene_id": "titan-018",
+      "source_scene": [
+        50.75,
+        51.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 51.0,
+      "dhash": "efc4fec4bf92df1ecc17a83fe29febab8f026b177b9375a6f5c6fd26f794dd4c"
+    },
+    {
+      "file": "clip-09.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 58.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-028",
+      "source_scene": [
+        58.625,
+        59.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 58.875,
+      "dhash": "bca155717cb058603562f36ce916db62daaaba88aa0dea9ba886b6d40e4d6896"
+    },
+    {
+      "file": "clip-10.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 76.25,
+      "duration": 0.39999999999999997,
+      "scene_id": "titan-042",
+      "source_scene": [
+        76.25,
+        76.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 76.5,
+      "dhash": "00671615019e052a0489854a1292153c01fc02830001000c08080251061316c3"
+    },
+    {
+      "file": "clip-11.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 77.875,
+      "duration": 0.39999999999999997,
+      "scene_id": "titan-044",
+      "source_scene": [
+        77.875,
+        78.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 78.125,
+      "dhash": "d630e685f682f611b604e68c6621a700e6b066b0e638e61ae718c719ae1a070c"
+    },
+    {
+      "file": "clip-12.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 89.125,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-056",
+      "source_scene": [
+        89.125,
+        89.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 89.375,
+      "dhash": "1d231f3b5f3b2e372b07ab39ab2fc2afc72fc6cd46ed8aafa6abe4c9a34872e8"
+    },
+    {
+      "file": "clip-13.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 103.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-078",
+      "source_scene": [
+        103.625,
+        104.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 103.875,
+      "dhash": "5cd46b746ce5a0ea869e44cf9978c8fa54f460ec58f970f9b0dbd8ca4ce05960"
+    },
+    {
+      "file": "clip-14.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 44.125,
+      "duration": 0.39999999999999997,
+      "scene_id": "titan-010",
+      "source_scene": [
+        44.125,
+        44.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 44.5,
+      "dhash": "f8faf87afc7af23ef847dc43de47f847f8d638579ed6cfc4ed78f07c7396aacb"
+    },
+    {
+      "file": "clip-15.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 48.25,
+      "duration": 0.39999999999999997,
+      "scene_id": "titan-016",
+      "source_scene": [
+        48.25,
+        49.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 48.625,
+      "dhash": "280f202d01298e299d291d2c1b2c9d4a97239a240f394d20a9208c222e232f61"
+    },
+    {
+      "file": "clip-16.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 86.625,
+      "duration": 0.39999999999999997,
+      "scene_id": "titan-052",
+      "source_scene": [
+        86.625,
+        87.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 87.0,
+      "dhash": "784df050f1ccf1d060c160c961e168c570c470cc72ccb9d6a9d4a1daf0d8f2f0"
+    },
+    {
+      "file": "clip-17.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 47.0,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-015",
+      "source_scene": [
+        47.0,
+        48.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 47.5,
+      "dhash": "c72d918dd945c8f1cad4e98643b644a5d73597130dc31404fc46f0a6f2a64726"
+    },
+    {
+      "file": "clip-18.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 55.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-023",
+      "source_scene": [
+        55.625,
+        56.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 56.125,
+      "dhash": "fca4c294c0d8c158c3f8c3f8e2b0f0b4f0f0f0f8e23ce63ce23ce23ce17ceab5"
+    },
+    {
+      "file": "clip-19.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 63.0,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-033",
+      "source_scene": [
+        63.0,
+        64.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 63.5,
+      "dhash": "b3c5b5753b9a77e8ac89aba9260d6b536a986b4d6d30794aead2694ca13831ac"
+    },
+    {
+      "file": "clip-20.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 67.125,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-039",
+      "source_scene": [
+        67.125,
+        68.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 67.75,
+      "dhash": "79027db7b951f970d694b0b474f49470a9c0ddf473f0db44d5441f82b0a1d4c4"
+    },
+    {
+      "file": "clip-21.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 53.625,
+      "duration": 0.43333333333333335,
+      "scene_id": "titan-021",
+      "source_scene": [
+        53.625,
+        55.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 54.25,
+      "dhash": "dcc697c69fc69f468f468ee68f628fc28fc28fc28fd29be299a25e52b7724f52"
+    },
+    {
+      "file": "clip-22.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 81.0,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-049",
+      "source_scene": [
+        81.0,
+        82.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 81.75,
+      "dhash": "c8a9ade58dc0cccbeaa9f2aa7eaae6aaea5eea4ae56c42c00101970a7612ca3a"
+    },
+    {
+      "file": "clip-23.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 94.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-067",
+      "source_scene": [
+        94.625,
+        96.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 95.375,
+      "dhash": "65d13cc358ca4eaa288a2dc81bcc2bdeeadce2cc666de26c6566e526c7b4d3b4"
+    },
+    {
+      "file": "clip-24.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 25.25,
+      "duration": 0.39999999999999997,
+      "scene_id": "titan-002",
+      "source_scene": [
+        25.25,
+        27.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 26.125,
+      "dhash": "69f26ac941ac6390d65ae991792acd514b544968da15eb5132d9bd2c6c527c52"
+    },
+    {
+      "file": "clip-25.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 18.125,
+      "duration": 0.5333333333333333,
+      "scene_id": "titan-000",
+      "source_scene": [
+        18.125,
+        20.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 19.375,
+      "dhash": "7315394833aa927493309294d2549215f326cd82d985f5642e74cc501c723ca0"
+    },
+    {
+      "file": "clip-26.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 27.375,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-003",
+      "source_scene": [
+        27.375,
+        31.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 29.375,
+      "dhash": "f120f0bae1bde07001ece74caa94fab3bbc8aae8d894892aab565153e56492e2"
+    },
+    {
+      "file": "clip-27.mp4",
+      "anime": "titan",
+      "source": "https://www.bilibili.com/video/BV18a4y1e7Xg/",
+      "source_in": 31.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "titan-004",
+      "source_scene": [
+        31.625,
+        39.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 35.625,
+      "dhash": "7c01fc128d88bab212e08dd9daba4d75c0aab998654c4ea2db8d2d91a5227714"
+    }
+  ],
+  "focal_points": {},
+  "music": [
+    {
+      "title": "紅蓮の弓矢",
+      "artist": "Linked Horizon",
+      "source": "https://www.bilibili.com/video/BV1DUNye2EyL/",
+      "uploader": "Cc葱头香菜",
+      "source_in": 35,
+      "duration": 9.5,
+      "source_sha256": "5624a83fb34bb73eecf61947dfeb8620840a7a188334167546419876cca7ae0c"
+    }
+  ],
+  "cut_times": [
+    0.0,
+    0.7314,
+    1.0333,
+    1.3351,
+    1.7183,
+    2.0201,
+    2.322,
+    2.7167,
+    3.0534,
+    3.3669,
+    3.7268,
+    4.0635,
+    4.3886,
+    4.6904,
+    5.0387,
+    5.387,
+    5.7353,
+    6.0488,
+    6.3739,
+    6.6757,
+    6.9776,
+    7.3723,
+    7.6974,
+    8.0109,
+    8.3592,
+    8.8584,
+    9.1719
+  ],
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 0.0,
+      "end": 0.7314,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 0.7314,
+      "end": 1.0333,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 1.0333,
+      "end": 1.3351,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 1.3351,
+      "end": 1.7183,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 1.7183,
+      "end": 2.0201,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 2.0201,
+      "end": 2.322,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 2.322,
+      "end": 2.7167,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 2.7167,
+      "end": 3.0534,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 3.0534,
+      "end": 3.3669,
+      "loop": false
+    },
+    {
+      "file": "clip-10.mp4",
+      "start": 3.3669,
+      "end": 3.7268,
+      "loop": false
+    },
+    {
+      "file": "clip-11.mp4",
+      "start": 3.7268,
+      "end": 4.0635,
+      "loop": false
+    },
+    {
+      "file": "clip-12.mp4",
+      "start": 4.0635,
+      "end": 4.3886,
+      "loop": false
+    },
+    {
+      "file": "clip-13.mp4",
+      "start": 4.3886,
+      "end": 4.6904,
+      "loop": false
+    },
+    {
+      "file": "clip-14.mp4",
+      "start": 4.6904,
+      "end": 5.0387,
+      "loop": false
+    },
+    {
+      "file": "clip-15.mp4",
+      "start": 5.0387,
+      "end": 5.387,
+      "loop": false
+    },
+    {
+      "file": "clip-16.mp4",
+      "start": 5.387,
+      "end": 5.7353,
+      "loop": false
+    },
+    {
+      "file": "clip-17.mp4",
+      "start": 5.7353,
+      "end": 6.0488,
+      "loop": false
+    },
+    {
+      "file": "clip-18.mp4",
+      "start": 6.0488,
+      "end": 6.3739,
+      "loop": false
+    },
+    {
+      "file": "clip-19.mp4",
+      "start": 6.3739,
+      "end": 6.6757,
+      "loop": false
+    },
+    {
+      "file": "clip-20.mp4",
+      "start": 6.6757,
+      "end": 6.9776,
+      "loop": false
+    },
+    {
+      "file": "clip-21.mp4",
+      "start": 6.9776,
+      "end": 7.3723,
+      "loop": false
+    },
+    {
+      "file": "clip-22.mp4",
+      "start": 7.3723,
+      "end": 7.6974,
+      "loop": false
+    },
+    {
+      "file": "clip-23.mp4",
+      "start": 7.6974,
+      "end": 8.0109,
+      "loop": false
+    },
+    {
+      "file": "clip-24.mp4",
+      "start": 8.0109,
+      "end": 8.3592,
+      "loop": false
+    },
+    {
+      "file": "clip-25.mp4",
+      "start": 8.3592,
+      "end": 8.8584,
+      "loop": false
+    },
+    {
+      "file": "clip-26.mp4",
+      "start": 8.8584,
+      "end": 9.1719,
+      "loop": false
+    },
+    {
+      "file": "clip-27.mp4",
+      "start": 9.1719,
+      "end": 9.5,
+      "loop": false
+    }
+  ],
+  "no_repeat": true,
+  "wall_images": []
+}

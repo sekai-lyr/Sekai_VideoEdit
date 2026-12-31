@@ -1,0 +1,41 @@
+{
+  "effect": "avatar-spin",
+  "description": "黑底圆角头像卡绕Y轴连续翻转，侧面极薄、正面完整，边缘白色流光掠过并带轻微彩色反射。",
+  "timing": "0–1卡片由小到大；1–10两次完整Y轴旋转并上下浮动；10–12回正缩小收束。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "大王饶命",
+    "season": 1,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "不好惹",
+    "source": "https://www.bilibili.com/video/BV1gi4y1Z7Uo/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "大王饶命",
+    "season": 1
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

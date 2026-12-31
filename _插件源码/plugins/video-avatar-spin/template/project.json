@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 16,
+  "name": "头像立体旋转",
+  "effect": "avatar-spin",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "77961c0cc53f13e39f0cc93bd5a5ffb2f2156b347fe3bc17e7cdd683e08ff057",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "f207b0454b80f74197703b9a556d57daedd3c6012f0773efa296944b3799d51a",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "e52e5a966c50a1bda769696378300d6d68182da984cf12a6c6a6e00fdef489dd",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "908348a07480acb7f15628d9bb43dfd96d9006baabb839d011c20367b40b5312",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "402623d45bf905246e4008feaf3e45ddf872ba557a6688d1045b9711a219afd6",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "3d88a8f1784f48829f5598a14afce4d5b6fcd65a913164b93cdba7f780de4398",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "220c07eceee78005cae07a2562b8849955f44edc4c4a3bb960f2c08ff5d9b2ed",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "7486830944aea267f62e57c1ec124362a3d3ffe520fdcdb287fc967cf46b931e",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "baabba49ada0319d574940f9fa93d16eb7389501a0b103ac1fc3cc759fa33409",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "cb5fd52d6fef661d491d0ce7d1dace6eba5d19247035ef2df140c0a0f93dbbc3",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "f81bb266b58e6f77331b5051f8b914149bac0935299486460906038629ad86b7",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "20164c7069109ed9408357eeaa2b900c3fab3316437e0c8a1ba35b196c5d837e",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "e67226b14073c457209a0bbd43d07409fb192163eda8d726a17de1c8378d63a7",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "1163a1258e72ab95fcf9fa525c1f9ae0b44431cc1760300e8c4eb5f27db90ce0",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "8c80fa22cfdf6e6aa4f2f41778763915845443583deec43db374c4ce7a2447a7",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "347b05d4a72d011106a119b31dd85fc9496366469cde42b2d078d6d4760d8663",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "98edf220ba7e782f28dd6a61c96b6b373e4faa10974ae6e853ec02bf4e5f4d79",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "2842ab33dcb24dcd9b05e6737a6e5a5bd717c892d9a54461aacb8824e4b9610f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "3d5cc10305355632fa57324349b2fb9deebedeb961ef96bf27dd6a31b852d3d2",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "10d3fc3c61d2db60a6e32fd56286c7efbef7001e3e51e1459b4fc7d3c627719d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "2819a5361d51c492b89c77c80505bfe2cad0413976370985b33bf019efe71436",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "35382b58306ba9f36e670ba3565d34a589116d65595d24daf676b3bf9ba0dae4",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "4d74539e6480b67a8c51c5dd5a2f136cb8865641f10dd32301c4539c37c4c5ec",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "5159720be3412fc5e293dcc285105ecaa7f2e3b2d347b523eee0ac773ecaeccb",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      110
+    ],
+    [
+      325,
+      110
+    ],
+    [
+      535,
+      110
+    ],
+    [
+      640,
+      110
+    ],
+    [
+      115,
+      205
+    ],
+    [
+      220,
+      205
+    ],
+    [
+      325,
+      205
+    ],
+    [
+      430,
+      205
+    ],
+    [
+      535,
+      205
+    ],
+    [
+      640,
+      205
+    ],
+    [
+      745,
+      205
+    ],
+    [
+      220,
+      300
+    ],
+    [
+      325,
+      300
+    ],
+    [
+      430,
+      300
+    ],
+    [
+      535,
+      300
+    ],
+    [
+      640,
+      300
+    ],
+    [
+      325,
+      395
+    ],
+    [
+      430,
+      395
+    ],
+    [
+      535,
+      395
+    ],
+    [
+      430,
+      490
+    ]
+  ],
+  "reference": {
+    "id": 16,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399852255 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399852255.mp4"
+    ],
+    "duration": 12.333333333333334,
+    "sha256": "f427f0f5c8b6afca587b8d7bed31c53e7fdf98fc13b92964826f6e98296a4e20"
+  },
+  "visual": "黑底圆角头像卡绕Y轴连续翻转，侧面极薄、正面完整，边缘白色流光掠过并带轻微彩色反射。",
+  "timing": "0–1卡片由小到大；1–10两次完整Y轴旋转并上下浮动；10–12回正缩小收束。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "大王饶命",
+  "season": 1,
+  "anime_short": "饶命",
+  "anime_roman": "DAWANG",
+  "music": {
+    "title": "不好惹",
+    "source": "https://www.bilibili.com/video/BV1gi4y1Z7Uo/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "大王饶命",
+    "season": 1
+  },
+  "material_key": "dawang-s1"
+}

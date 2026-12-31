@@ -1,0 +1,17 @@
+{
+  "reference": {
+    "name": "01-travel",
+    "source_url": "https://v.douyin.com/COoDxZ7YPgk/",
+    "id": "7700128105758765989",
+    "status": "id_resolved"
+  },
+  "anime": "天气之子",
+  "sekai_evidence": [
+    {
+      "title": "天气之子",
+      "source_file": "sekai-20260512-screenshot-anime-seed.sql",
+      "user": "sekai"
+    }
+  ],
+  "material_origin": "Previously downloaded online anime clips; real source URL and ranges in assets/sources.json"
+}

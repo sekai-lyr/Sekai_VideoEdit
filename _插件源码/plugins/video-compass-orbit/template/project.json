@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 12,
+  "name": "罗盘圆球穿梭",
+  "effect": "compass-orbit",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "233f8c894b1a4f3dd3a2bcfd03643fcc1ba49b658fd2e465e6eeb17285ec01ce",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "c26d92f6e42887ce1006a76cbba97d553a40e0df779dcc7bfc15fb91d72ff9fa",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "22c028a09a207c2e771c9ba0a0aff1b5fe05e671ce017fab4b694338408965f6",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "cf23501f46d8b633773b6ad2df07a478fce04ec1d9cfc3c121808ef505e8e0b4",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "88ba822d555b36a065b0e4e5fc540614a0cf4f126be8fff0f13fda599f019d76",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "02064167d7cc4c1104c606edc96f53cec9e60b83ee5e0fdec8da0038f3adf65a",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "e9c84a714dfa08a991a14e335c116c2f81badb55213726b6b70cda98df8ef635",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "a4c3a3bef707db14bed4ecb1bca0089b45030c6a83674a146ef649dbc99a7964",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "dc3386b0efaae0bfc950f3129434e0b4da59e117ae55f5a49a5932671f04b665",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "590516d1c6e6afceda953cea869052a4a154a280dee097e5b93216c40eba989b",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "af7982f9e9ab8905955197a2414b12d7565699da148c64bcd988d516c25eef05",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "1d75cffb5a207c72349b75094ccfd40deb80a5f7025660a4aac1add90e1e5c7b",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "b2c8a7ffe20de0ceff5765e46d45bf274efad8006f9967e99a2dece0ebddaf86",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "ec1933395e11b5d0c66137383cd30a4d5b9e850fc5ecc97fa4510393168a7212",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "7a123947df606d3a567ba244db789de8284cc430a8ec17276abd1693d5ae68f5",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "eec7d4a17f52681bf7cc09de1c5ac025dd9c73a87e714d18a529d7e3f3e3ebb5",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "6596a3d5918912d8490e23b5dea9c2681198fae05694a0f5652765c53c2220c9",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "b92b01b088561d6d41462167a861bf26eee003665622ca1c135bdecb159e1850",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "51a51e93fa76f9dc22211132d81436189f4a42c6960e48020ee46bd3530047dc",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "7f77141f5ebcf1db6aa6830797e28e08bd43867361484b138754a700d31fc2e6",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "e9137b8be98f1fcc76d29d1f8c6c4ad1df435644949bee62ccb8efc7deea7515",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "6ace672c21085127fcf6863e8c7f5bbd0a0042562c716a78590c604cbcf822de",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "43485f9d940ca7f543231539ed6b611f80bd1ebc3db3e15c354b0863a99f48da",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "47a5450d5a31737aad6659e75c224e39fbfb6c4e985613633e67ae970e933429",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      100.0
+    ],
+    [
+      325,
+      100.0
+    ],
+    [
+      535,
+      100.0
+    ],
+    [
+      640,
+      100.0
+    ],
+    [
+      115,
+      180.0
+    ],
+    [
+      220,
+      180.0
+    ],
+    [
+      325,
+      180.0
+    ],
+    [
+      430,
+      180.0
+    ],
+    [
+      535,
+      180.0
+    ],
+    [
+      640,
+      180.0
+    ],
+    [
+      745,
+      180.0
+    ],
+    [
+      220,
+      260.0
+    ],
+    [
+      325,
+      260.0
+    ],
+    [
+      430,
+      260.0
+    ],
+    [
+      535,
+      260.0
+    ],
+    [
+      640,
+      260.0
+    ],
+    [
+      325,
+      340.0
+    ],
+    [
+      430,
+      340.0
+    ],
+    [
+      535,
+      340.0
+    ],
+    [
+      430,
+      420.0
+    ]
+  ],
+  "reference": {
+    "id": 12,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399593565 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399593565.mp4"
+    ],
+    "duration": 12.4,
+    "sha256": "89703d3b1295ca8c0f85fcc4da9730356d4864ef093fbee3a35ef466a1464699"
+  },
+  "visual": "黑底中心白色四向罗盘持续旋转，周围彩色数字圆球按圆轨道移动，镜头冲进选中的圆球变成全屏色卡。",
+  "timing": "0–3罗盘和4球环绕；3–10每1.75秒冲进一个球再退回；10–12回到轨道。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "声之形",
+  "season": 0,
+  "anime_short": "硝子",
+  "anime_roman": "SHOKO",
+  "music": {
+    "title": "恋をしたのは",
+    "source": "https://www.bilibili.com/video/BV1Sx41147VQ/?p=16",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "声之形",
+    "season": 0
+  },
+  "material_key": "silent-music"
+}

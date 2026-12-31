@@ -1,0 +1,279 @@
+{
+  "version": "0.2.0",
+  "reference_id": 23,
+  "name": "动漫分屏眼眸闪切",
+  "effect": "anime-window",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "00c650b5bdfd0b77fcef0975a93f9f3ca76c13be6435ef0a33de459ed6e65d0c",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "f745aa1bc9edd94b326b7c123463fb82f2b4a3dd99b2b5ceba1da85f7b4de7ac",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "934b293d475ef9fc3911b36a1e028b4bbeff42bc14c838d3aa655d6f5f71c1bd",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "d96ed6330249148501bd78601490be6a455a9235fb766c88ffb52ef38e0023be",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "1c30facec0a7608cb7335160016a425db8735b497f966386a507c43df2da8214",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "9886e45b588aea89274dc2a3a98db5041047be08639197ef4fea56ac07636b14",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "8bd72266d62fc407202c027c67ada87e76ccb60d4e82fd4272b4c9334533014d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "67ee6c0310183f75b6b7f8ab3918a813cc3612761278bcf8ff9f208db56dcc28",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "3c59c7697faee01a717852df2b6e7f4f0e57de85339f79d870424d0263528a02",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "61144b92396444b258ab905f5e8b1cb2df5fce44955fdebe086042f5508bf45f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "404b2dcf76e4d41b05e049ca9a24f543b1a82a1d571a4ddb45dc89e2effa6e43",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "566bbe764520c3657f731f81eb7ae2d10fdd547b0c48868a4b1dba12ba6a45ed",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "6b4ee00182397dec79dc1f7eb137a3e04d080e039b315d6455899299db0c5e86",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "8e4f9300c5a3c6d74a19db3fcaf53f0473852a8ed30a4f97ed6388e5f7d74aa3",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "2d7a76270f42520f9cb3c4fc95a559c51cfa001f1bd1d4995630d47e94938afe",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "0633fb1dd503273062dec1a5ec09741482ec437f1a7c3d486278812b6b26fcdd",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "0b728de886e6afbcfc9cc461a83d89c34b8a4b70f345885a5a7019d9b5530be6",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "d7e436c61e3c0bb7eae0a9c78fc779393812e1e4931f4c8fec48c82b8c53d7fb",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "7735d0788258aa4d010ff769dd0a596d96a09d96f53fcb589210b8cf1fa2705a",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "f490df64ae0d0cc23677469588e05897609f1e00f30024a700a49320294047c2",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "8158f0c26bdb7201e1c138e92a9ca060484076b1d8cc7b603feec17e1f5df1a5",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "4ec282b794e9c91ec8efe3349fa1d434f3f71b256869a4aa34a704962f8f1408",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "e09894fe73be5f8985dd4840178b5c93120abe0a35c1cfc094271e8a6626c829",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "c60340271093b6f4fd2e8bf1c6c162f791d2979e5979891f314bdc8e00ec2851",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      110
+    ],
+    [
+      325,
+      110
+    ],
+    [
+      535,
+      110
+    ],
+    [
+      640,
+      110
+    ],
+    [
+      115,
+      205
+    ],
+    [
+      220,
+      205
+    ],
+    [
+      325,
+      205
+    ],
+    [
+      430,
+      205
+    ],
+    [
+      535,
+      205
+    ],
+    [
+      640,
+      205
+    ],
+    [
+      745,
+      205
+    ],
+    [
+      220,
+      300
+    ],
+    [
+      325,
+      300
+    ],
+    [
+      430,
+      300
+    ],
+    [
+      535,
+      300
+    ],
+    [
+      640,
+      300
+    ],
+    [
+      325,
+      395
+    ],
+    [
+      430,
+      395
+    ],
+    [
+      535,
+      395
+    ],
+    [
+      430,
+      490
+    ]
+  ],
+  "reference": {
+    "id": 23,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794400135657 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794400135657.mp4"
+    ],
+    "duration": 75.56666666666666,
+    "sha256": "a897f1762d1be7fd202b6985f3285e4cbfaf26e0b4ac668f82e1077cf23815ff"
+  },
+  "visual": "动漫主画面内眼睛位置出现两个小白圆短闪，再切成多窗口黑底白框拼贴，主框缩放、侧框沿边滑入。",
+  "timing": "0–3完整镜头；3–3.25双圆闪光；3.25–6主框缩小且四个侧框入场；6–9镜头和窗口重新排布；9–12主框回到全屏。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "我想吃掉你的胰脏",
+  "season": 0,
+  "anime_short": "樱良",
+  "anime_roman": "SAKURA",
+  "music": {
+    "title": "春夏秋冬",
+    "source": "https://www.bilibili.com/video/BV1Nt411s7K8/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "我想吃掉你的胰脏",
+    "season": 0
+  },
+  "material_key": "pancreas-music",
+  "eye_positions": [
+    [
+      453,
+      157
+    ],
+    [
+      574,
+      156
+    ]
+  ]
+}

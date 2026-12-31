@@ -1,0 +1,41 @@
+{
+  "effect": "electric-cards",
+  "description": "黑金牌背在暗场旋转散开，中心卡翻出紫色牌面；后半使用倾斜横幅与抖动白色电光矩形框。",
+  "timing": "0–3多张黑金牌散开；3–6主卡绕Y轴翻面；6–12彩色横幅配电光边框滑过。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "我的青春恋爱物语果然有问题",
+    "season": 0,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "ユキトキ",
+    "source": "https://www.bilibili.com/video/BV1V54y1q7iJ/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "我的青春恋爱物语果然有问题",
+    "season": 0
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

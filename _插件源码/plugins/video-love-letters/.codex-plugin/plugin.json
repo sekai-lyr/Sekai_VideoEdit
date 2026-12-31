@@ -1,0 +1,20 @@
+{
+  "name": "video-love-letters",
+  "version": "0.2.1",
+  "description": "L O V E四个大衬线字横排",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 LOVE字母逐个开场",
+    "shortDescription": "L O V E四个大衬线字横排",
+    "longDescription": "L O V E四个大衬线字横排，各自附英文释义和中文；镜头依次靠近单字，背景色同步切换，最后回到四字全景。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用LOVE字母逐个开场插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

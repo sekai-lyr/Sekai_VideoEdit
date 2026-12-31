@@ -1,0 +1,41 @@
+{
+  "effect": "sixteen-panels",
+  "description": "彩色矩形在三维透视中交错飞入，部分作中央竖幅，部分斜向翻转，最终多层矩形相框套叠。",
+  "timing": "16卡片按0.75秒错位；前半左右交替飞入，后半前后层叠；最后1.5秒构成套框。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "玉子爱情故事",
+    "season": 0,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "プリンシプル",
+    "source": "https://www.bilibili.com/video/BV1yQdPBbEyY/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "玉子爱情故事",
+    "season": 0
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

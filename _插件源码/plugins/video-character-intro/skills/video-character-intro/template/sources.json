@@ -1,0 +1,22 @@
+{
+  "reference": {
+    "name": "06-intro",
+    "source_url": "https://v.douyin.com/wHI-EDhGDTk/",
+    "id": "7696119592774816762",
+    "status": "id_resolved"
+  },
+  "anime": "可塑性记忆",
+  "sekai_evidence": [
+    {
+      "title": "可塑性记忆",
+      "source_file": "sekai-20260512-screenshot-anime-seed.sql",
+      "user": "sekai"
+    },
+    {
+      "title": "可塑性记忆",
+      "source_file": "sekai-20260625-favorites-screenshot-seed.sql",
+      "user": "sekai"
+    }
+  ],
+  "material_origin": "Previously downloaded online anime clips; real source URL and ranges in assets/sources.json"
+}

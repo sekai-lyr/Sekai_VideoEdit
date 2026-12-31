@@ -1,0 +1,20 @@
+{
+  "name": "video-x-opening",
+  "version": "0.2.1",
+  "description": "黑底中两条斜向画面带形成X",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 X形交叉开幕",
+    "shortDescription": "黑底中两条斜向画面带形成X",
+    "longDescription": "黑底中两条斜向画面带形成X，交叉中心向外扩展到完整动画画面；不是整画面淡入。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用X形交叉开幕插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

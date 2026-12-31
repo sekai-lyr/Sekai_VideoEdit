@@ -1,0 +1,41 @@
+{
+  "effect": "head-bounce",
+  "description": "连续动画作背景，独立椭圆头像贴纸沿弹跳路径运动，白边和投影随贴纸移动。",
+  "timing": "0–1背景进入；1–11三个不同头像错峰弹跳、旋转和缩放；11–12贴纸离场。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "无职转生",
+    "season": 2,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "spiral",
+    "source": "https://www.bilibili.com/video/BV11a4y1q7mn/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "无职转生",
+    "season": 2
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

@@ -1,0 +1,108 @@
+{
+  "sources": [
+    {
+      "source": "https://www.bilibili.com/video/BV1CE411h7Pu/",
+      "source_in": 14.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1CE411h7Pu@14.00-17.00",
+      "title": "【官方】《天气之子》终极预告",
+      "uploader": "不动的ACG大图书馆",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-00.mp4",
+      "role": "main",
+      "sha256": "efa5bc42b25793a9c039358d6cf83b2519a31537ad9ee25eabd349b2cc81fb2e"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep500966?theme=movie",
+      "source_in": 7.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1PB4y1m71W__official@7.00-10.00",
+      "title": "天气之子 精彩看点 6",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-01.mp4",
+      "role": "main",
+      "sha256": "d06d31d779dbf3189e423fcfcdb316943845cb4f53c2c4388040d6b3530d9c83"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep328248?theme=movie",
+      "source_in": 30.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV17z411i7sw@30.00-33.00",
+      "title": "MV3 Grand Escape",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-02.mp4",
+      "role": "main",
+      "sha256": "531476622641f449080a31bfdd67c268974ef8d471f32f7e5f3c5d258b20614a"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep743890?theme=movie",
+      "source_in": 19.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1dm4y1r7nY__official@19.00-22.00",
+      "title": "精彩看点21 那顿晚饭是最美味的 孤身一人来到东京",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-03.mp4",
+      "role": "main",
+      "sha256": "739b4722f01e10bd9aee46030dd69fe4b3912259ad64bc3ecd857227565196ad"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep743888?theme=movie",
+      "source_in": 58.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1F24y1J7YN__official@58.00-61.00",
+      "title": "精彩看点19 终于明白了自己的使命 天气真的很不可思议",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-04.mp4",
+      "role": "main",
+      "sha256": "a5405ef463a95ba705ee2d619d5976ba7e896e0b9533f0342354f0e3aa50aa51"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep743888?theme=movie",
+      "source_in": 61.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1F24y1J7YN__official@61.00-64.00",
+      "title": "精彩看点19 终于明白了自己的使命 天气真的很不可思议",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-05.mp4",
+      "role": "main",
+      "sha256": "8f5d8dc27859615ad50baf5c8d6b77a81c79c7f4fe30a83116d49706dc09a2a5"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep328248?theme=movie",
+      "source_in": 63.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV17z411i7sw@63.00-66.00",
+      "title": "MV3 Grand Escape",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-06.mp4",
+      "role": "main",
+      "sha256": "dbf56c52065d5b1d68b3164594ce28caefa5badcb54a8b5d0b4cc3b01761131e"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep500858?theme=movie",
+      "source_in": 25.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1HA4y1D78N__official@25.00-28.00",
+      "title": "天气之子 精彩看点 1",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-07.mp4",
+      "role": "main",
+      "sha256": "23a6bb18aa7d86f4b474e7c6bf27c436b5969ad8879e82e034a2059f1770b535"
+    }
+  ]
+}

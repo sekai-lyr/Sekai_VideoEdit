@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "media_checks_pass": true,
+  "decoded_frames": 360,
+  "fps": 30.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "duration": 12.0,
+  "unique_source_files": 24,
+  "source_interval_overlaps": 0,
+  "looping_main_shots": 0,
+  "motion_changed_pixels": [
+    3331,
+    7483,
+    2780,
+    57175,
+    35613,
+    37774
+  ],
+  "audio_source_correlation": 0.9999567989658947,
+  "anime": "我的青春恋爱物语果然有问题",
+  "music": {
+    "title": "ユキトキ",
+    "source": "https://www.bilibili.com/video/BV1V54y1q7iJ/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "我的青春恋爱物语果然有问题",
+    "season": 0
+  },
+  "sha256": "5184574bb03f7bf88ce2c2d2ac867d7e34edce4c776ab11449cbd2363558639b",
+  "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+}

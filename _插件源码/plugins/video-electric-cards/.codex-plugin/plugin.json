@@ -1,0 +1,20 @@
+{
+  "name": "video-electric-cards",
+  "version": "0.2.1",
+  "description": "黑金牌背在暗场旋转散开",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 黑金翻牌电光",
+    "shortDescription": "黑金牌背在暗场旋转散开",
+    "longDescription": "黑金牌背在暗场旋转散开，中心卡翻出紫色牌面；后半使用倾斜横幅与抖动白色电光矩形框。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用黑金翻牌电光插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

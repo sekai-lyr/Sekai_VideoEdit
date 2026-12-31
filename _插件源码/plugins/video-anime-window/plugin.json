@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-anime-window",
+  "version": "0.2.1",
+  "description": "动漫主画面内眼睛位置出现两个小白圆短闪",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 动漫分屏眼眸闪切",
+        "shortDescription": "动漫主画面内眼睛位置出现两个小白圆短闪",
+        "longDescription": "动漫主画面内眼睛位置出现两个小白圆短闪，再切成多窗口黑底白框拼贴，主框缩放、侧框沿边滑入。，附可运行工程、素材与精确复现提示词。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "用动漫分屏眼眸闪切插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

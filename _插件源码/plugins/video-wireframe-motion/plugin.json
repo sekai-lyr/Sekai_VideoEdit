@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-wireframe-motion",
+  "version": "0.2.1",
+  "description": "黑白与蓝白交替",
+  "author": {
+    "name": "Sekai local"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "视频 线框球体动态图形",
+        "shortDescription": "黑白与蓝白交替",
+        "longDescription": "黑白与蓝白交替，细线经纬球和弯曲网格在三维中旋转变形，星形、细标线和排版组成抽象运动海报。，附可运行工程、素材与精确复现提示词。",
+        "developerName": "Sekai local",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "用线框球体动态图形插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+        "logo": "./assets/category-icon.png",
+        "composerIcon": "./assets/category-icon.png"
+      }
+    }
+  }
+}

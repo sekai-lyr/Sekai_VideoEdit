@@ -1,0 +1,20 @@
+{
+  "name": "video-signature-trace",
+  "version": "0.2.1",
+  "description": "黑底或粉色背景",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 签名流光描边",
+    "shortDescription": "黑底或粉色背景",
+    "longDescription": "黑底或粉色背景，白色连笔签名按笔顺逐段书写，亮点沿实际曲线前进，最后长下划线回勾；不是整行擦除。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用签名流光描边插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

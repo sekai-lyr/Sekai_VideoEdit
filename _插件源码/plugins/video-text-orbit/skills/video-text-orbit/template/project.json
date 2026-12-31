@@ -1,0 +1,128 @@
+{
+  "number": 4,
+  "title": "动漫文字环绕",
+  "mode": "orbit",
+  "duration": 18,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "seed": 20261027,
+  "headline": "心动 有迹可循",
+  "subtitle": "五等分花嫁",
+  "images": [
+    "clip-01.mp4",
+    "clip-02.mp4",
+    "clip-03.mp4",
+    "clip-04.mp4",
+    "clip-05.mp4",
+    "clip-06.mp4",
+    "clip-07.mp4",
+    "clip-08.mp4",
+    "clip-09.mp4"
+  ],
+  "character": "character.png",
+  "orbit_text": "心动有迹可循 · MIKU · ",
+  "assets": "assets",
+  "review_times": [
+    0.9,
+    4.2,
+    7.5,
+    10.8,
+    14.1,
+    17.4
+  ],
+  "reference_url": "https://v.douyin.com/afi_zPot-CY/",
+  "orbit_caption": "五等分花嫁 · 中野三玖",
+  "footer": "五等分花嫁",
+  "asset_origin": "用户指定日本动漫预告；见assets/sources.json",
+  "version": "3.2.0",
+  "focal_points": {},
+  "anime": "五等分花嫁",
+  "source_trim": [
+    0,
+    1
+  ],
+  "fit": "contain",
+  "music": "music.wav",
+  "music_tracks": [
+    {
+      "title": "五等分の気持ち",
+      "artist": "中野家の五つ子",
+      "source": "https://www.bilibili.com/video/BV1ySmUBFE6z/",
+      "uploader": "新海__天",
+      "source_in": 53,
+      "duration": 18,
+      "source_sha256": "05e5efdb857a98dccc6e1aeafc9f6d1ae76e4e02700861287fe081ed46973141"
+    }
+  ],
+  "cut_times": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0
+  ],
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 0.0,
+      "end": 2.0,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 2.0,
+      "end": 4.0,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 4.0,
+      "end": 6.0,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 6.0,
+      "end": 8.0,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 8.0,
+      "end": 10.0,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 10.0,
+      "end": 12.0,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 12.0,
+      "end": 14.0,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 14.0,
+      "end": 16.0,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 16.0,
+      "end": 18.0,
+      "loop": false
+    }
+  ],
+  "wall_images": [],
+  "wall_columns": 0,
+  "no_repeat": true
+}

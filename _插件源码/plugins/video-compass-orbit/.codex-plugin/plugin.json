@@ -1,0 +1,20 @@
+{
+  "name": "video-compass-orbit",
+  "version": "0.2.1",
+  "description": "黑底中心白色四向罗盘持续旋转",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 罗盘圆球穿梭",
+    "shortDescription": "黑底中心白色四向罗盘持续旋转",
+    "longDescription": "黑底中心白色四向罗盘持续旋转，周围彩色数字圆球按圆轨道移动，镜头冲进选中的圆球变成全屏色卡。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用罗盘圆球穿梭插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "effect": "editorial-depth",
+  "description": "白色编辑排版、巨型英文和中文、前景人物与后景文字反向视差，三维镜头拉近；不是整张截图缩放。",
+  "timing": "0–2.1漂浮照片与人物进入；2.1–3.6大字与圆形头像；3.6–5中缝展开；5–9.8动漫横幅、后景巨字和前景玉子视差；9.8–11.2双栏人物卡；11.2–12线条收尾。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "玉子爱情故事",
+    "season": 0,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "プリンシプル",
+    "source": "https://www.bilibili.com/video/BV1yQdPBbEyY/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "玉子爱情故事",
+    "season": 0
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "unique_assets": 4,
+  "unique_main_shots": 4,
+  "unique_wall_slots": 0,
+  "duplicate_file_hashes": 0,
+  "reused_scene_ids": 0,
+  "overlapping_source_intervals": 0,
+  "looping_shots": 0,
+  "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+}

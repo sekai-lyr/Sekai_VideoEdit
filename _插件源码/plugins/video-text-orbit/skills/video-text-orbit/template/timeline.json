@@ -1,0 +1,296 @@
+{
+  "fps": 30,
+  "duration": 18,
+  "phases": [
+    {
+      "in": 0,
+      "out": 18,
+      "effect": "背景拼贴 + 人物浮动 + 文字深度环绕"
+    }
+  ],
+  "recipe": "人物高790像素居中，横屏连续动画背景轻度模糊、亮度65%；字符以水平半径720、纵向半径145像素的轨道每秒0.65弧度环绕，后侧先画、人物居中、前侧最后画并添加辉光。 每个主镜头及照片墙格各用独立素材，只播放一次；片段使用局部时间，不循环。素材不足时缩短时长。",
+  "version": "3.2.0",
+  "sources": [
+    {
+      "file": "clip-01.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 12,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-01",
+      "source_scene": [
+        12,
+        14.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 13.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-02.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 17,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-02",
+      "source_scene": [
+        17,
+        19.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 18.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-03.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 22,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-03",
+      "source_scene": [
+        22,
+        24.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 23.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-04.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 27,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-04",
+      "source_scene": [
+        27,
+        29.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 28.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-05.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 32,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-05",
+      "source_scene": [
+        32,
+        34.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 33.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-06.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 39,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-06",
+      "source_scene": [
+        39,
+        41.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 40.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-07.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 45,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-07",
+      "source_scene": [
+        45,
+        47.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 46.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-08.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 53,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-08",
+      "source_scene": [
+        53,
+        55.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 54.0,
+      "dhash": ""
+    },
+    {
+      "file": "clip-09.mp4",
+      "anime": "quintuplets-hd",
+      "source": "https://www.bilibili.com/video/BV1dk4y1K7KW/",
+      "source_in": 65,
+      "duration": 2.033333333333333,
+      "scene_id": "quintuplets-hd-window-09",
+      "source_scene": [
+        65,
+        67.1
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 66.0,
+      "dhash": ""
+    }
+  ],
+  "focal_points": {},
+  "music": [
+    {
+      "title": "五等分の気持ち",
+      "artist": "中野家の五つ子",
+      "source": "https://www.bilibili.com/video/BV1ySmUBFE6z/",
+      "uploader": "新海__天",
+      "source_in": 53,
+      "duration": 18,
+      "source_sha256": "05e5efdb857a98dccc6e1aeafc9f6d1ae76e4e02700861287fe081ed46973141"
+    }
+  ],
+  "cut_times": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0
+  ],
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 0.0,
+      "end": 2.0,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 2.0,
+      "end": 4.0,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 4.0,
+      "end": 6.0,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 6.0,
+      "end": 8.0,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 8.0,
+      "end": 10.0,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 10.0,
+      "end": 12.0,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 12.0,
+      "end": 14.0,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 14.0,
+      "end": 16.0,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 16.0,
+      "end": 18.0,
+      "loop": false
+    }
+  ],
+  "no_repeat": true,
+  "wall_images": []
+}

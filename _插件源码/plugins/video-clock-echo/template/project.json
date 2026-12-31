@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 15,
+  "name": "时钟隧道残影",
+  "effect": "clock-echo",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "511dff0b24699775cf504082c36f96e407bb0c79e2d1de332eae0a879211ff11",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "c5534e5daf0b37923666708e231d98b68a644ab5f9ec05e70965364f066d68d5",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "40e18fa1024a15f58a9134d9a6b46a56ff5fdc3362351b32e4ca6ab98b5f26f6",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "00f53c7ec6ac7158cc7a335762168c6ab16f074533a48e2dbe0fb94265609640",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "6867f6770182836915ce96a5f6fb579635a16d89893f99b0ba99594fd372a7db",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "8e10fd57939714a105fcff8d82f851c30ae414038612611f1b2eb1b3809962af",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "516754dd5e66df960a79ab2e883a02100f3672ea486dc2ae0b2e0cf0bcbd010c",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "8bc637e18ceccb7e2c93c3d786b0910b7a9ff276881b3768f7eda076400e3a7a",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "fbe1de3cb33b5decbd6190ffe0b4515d7b32ea6c2ecca7662d753fe7e7c7e9b1",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "238899e645abd1bc3af36f165e0bcd1e2756a551afaf299d7414df39f663693f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "d7bfff0cc67e20a7afccbf664e890d7175ac5135619c8bd24691ce400a367871",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "4ea0e9ab1e539c14054bb6aad0604b0202ab28a824c8bf07e30fe778892c7404",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "2f88dadd6885e0b862ccf9237252ec92f7f001675ce636624976a5fa01f27e1f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "49ca083f35673c9d75e1a82c16d753e400f800c216196ecdd1dc0b74e6a2494b",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "91102dfde26535932a6d4d543fcd6130007c0a5caf6562f9b8e6ad09314d4bb2",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "a41c9b05f39e753a02c1152901aecc6d1626270b1481da3a4c29409fadbf2cfe",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "bbe79bf48fd3c53dd30f91c70268e3dc086b8d342cdfddef8a47a08592e5ae6b",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "e3cf801a80ddfe5f0278fdad3a4f5c5ccc32971e839201c3341673cb033dbd6d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "6507a0dd3c91a72e5c40c2fa64e26c134e9b0390ac9b20f62d2f60f82192a489",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "cf25d01e504389b5f08b32b425d676bbcadced5e640622b7f18dbd6af854c6ae",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "e91b90047ab1469d73f1937825d85047c1c2a5866f0e10fb0921412ad6fbd321",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "b3259ac3e639b85b3c8f11db4567b6b789ba8de8d8353b6b55ac07624ff783b2",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "ff7b15fdf3055e0a1a3505956b530718372c53e0c4cb0dad3b134f72a7b2ad25",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "d6a756f864bc9294c1c37533418d57f132dc7a8a820474a4f7f0a8dca593a837",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      110
+    ],
+    [
+      325,
+      110
+    ],
+    [
+      535,
+      110
+    ],
+    [
+      640,
+      110
+    ],
+    [
+      115,
+      205
+    ],
+    [
+      220,
+      205
+    ],
+    [
+      325,
+      205
+    ],
+    [
+      430,
+      205
+    ],
+    [
+      535,
+      205
+    ],
+    [
+      640,
+      205
+    ],
+    [
+      745,
+      205
+    ],
+    [
+      220,
+      300
+    ],
+    [
+      325,
+      300
+    ],
+    [
+      430,
+      300
+    ],
+    [
+      535,
+      300
+    ],
+    [
+      640,
+      300
+    ],
+    [
+      325,
+      395
+    ],
+    [
+      430,
+      395
+    ],
+    [
+      535,
+      395
+    ],
+    [
+      430,
+      490
+    ]
+  ],
+  "reference": {
+    "id": 15,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399827267 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399827267.mp4"
+    ],
+    "duration": 18.233333333333334,
+    "sha256": "d435d4b7fa485b50d6893f19730ad054e92754378689c782c25319b28f1091a1"
+  },
+  "visual": "动画背景上多层同心钟盘旋转和向内推进，歌词短句在右侧重复错位，分离少量红蓝色差。",
+  "timing": "0–1白底短标题；1–10旋转同心钟盘+独立连续镜头+右侧五行短句；10–12白底结束。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "凹凸世界",
+  "season": 1,
+  "anime_short": "凹凸",
+  "anime_roman": "AOTU",
+  "music": {
+    "title": "无礼之徒",
+    "source": "https://www.bilibili.com/video/BV1NV4y1A7a9/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "凹凸世界",
+    "season": 1
+  },
+  "material_key": "aotu"
+}

@@ -1,0 +1,41 @@
+{
+  "effect": "travel-slices",
+  "description": "连续风景或动漫横屏镜头，通过上下三条不同偏移的画面切片滑动对齐，保持胶片暗角与轻颗粒。",
+  "timing": "四段唯一连续镜头，每段3秒；首0.8秒三横条由左右错位收齐，随后自然播放。",
+  "main_shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "materials": {
+    "anime": "欢迎来到实力至上主义教室",
+    "season": 2,
+    "source_manifest": "sources.json"
+  },
+  "audio": {
+    "title": "Dance In The Game",
+    "source": "https://www.bilibili.com/video/BV16N4y1T7tx/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "欢迎来到实力至上主义教室",
+    "season": 2
+  },
+  "layers": "效果分支内逐层绘制；真实动漫替换数字色块或照片占位；几何结构与运动沿用参考。"
+}

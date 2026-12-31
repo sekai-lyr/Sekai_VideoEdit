@@ -1,0 +1,22 @@
+{
+  "tracks": [
+    {
+      "title": "Grand Escape",
+      "artist": "RADWIMPS feat.三浦透子",
+      "source": "https://www.bilibili.com/video/av73504771/",
+      "uploader": "羊小星",
+      "source_in": 166,
+      "duration": 16,
+      "source_sha256": "27a3dde32488c85b6105f81b0066a6e3242f97beb655520747b65a476061b826"
+    }
+  ],
+  "mix": "48kHz stereo; loudness target -16 LUFS, true peak -1.5dBTP",
+  "cut_detection": "positive log-spectral flux local peaks; not a certified musical beat transcription",
+  "cut_times": [
+    0.0,
+    4.0,
+    8.0,
+    12.0
+  ],
+  "no_repeat_edit": "Shot cues may be pruned or shortened to fit unique source footage; do not loop."
+}

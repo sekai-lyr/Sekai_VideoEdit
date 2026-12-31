@@ -1,0 +1,239 @@
+{
+  "number": 1,
+  "title": "高级蒙版卡点",
+  "mode": "maskbeat",
+  "duration": 10.066666666666666,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "seed": 20261024,
+  "headline": "斩开命运",
+  "subtitle": "黑色五叶草",
+  "images": [
+    "clip-01.mp4",
+    "clip-02.mp4",
+    "clip-03.mp4",
+    "clip-04.mp4",
+    "clip-05.mp4",
+    "clip-06.mp4",
+    "clip-07.mp4",
+    "clip-08.mp4",
+    "clip-09.mp4",
+    "clip-10.mp4",
+    "clip-11.mp4",
+    "clip-12.mp4",
+    "clip-13.mp4",
+    "clip-14.mp4",
+    "clip-15.mp4",
+    "clip-16.mp4",
+    "clip-17.mp4",
+    "clip-18.mp4",
+    "clip-19.mp4",
+    "clip-20.mp4",
+    "clip-21.mp4",
+    "clip-22.mp4",
+    "clip-23.mp4"
+  ],
+  "character": "character.png",
+  "orbit_text": "与你同轨 · EVERY MEMORY HAS AN ORBIT · ",
+  "assets": "assets",
+  "review_times": [
+    0.9,
+    2.613,
+    4.327,
+    6.04,
+    7.753,
+    9.467
+  ],
+  "reference_url": "https://v.douyin.com/skJsgIBUnP0/",
+  "footer": "黑色五叶草",
+  "asset_origin": "用户指定日本动漫预告；见assets/sources.json",
+  "version": "3.2.0",
+  "focal_points": {},
+  "anime": "黑色五叶草",
+  "source_trim": [
+    0,
+    1
+  ],
+  "fit": "contain",
+  "music": "music.wav",
+  "music_tracks": [
+    {
+      "title": "ハルカミライ",
+      "artist": "感覚ピエロ",
+      "source": "https://www.bilibili.com/video/BV1WyswztEN3/",
+      "uploader": "你不是说你在沈阳吗",
+      "source_in": 53,
+      "duration": 10.066666666666666,
+      "source_sha256": "974fa62b63728ff12362f8690ffb4d33ac676515776fedb12e5f24430dfcdd5c"
+    }
+  ],
+  "cut_times": [
+    0.0,
+    0.5333333333333333,
+    1.2,
+    2.1,
+    2.4,
+    2.6999999999999997,
+    3.233333333333333,
+    3.8999999999999995,
+    4.333333333333333,
+    4.866666666666666,
+    5.166666666666666,
+    5.466666666666666,
+    5.8999999999999995,
+    6.199999999999999,
+    6.499999999999999,
+    6.799999999999999,
+    7.099999999999999,
+    7.766666666666666,
+    8.066666666666666,
+    8.6,
+    9.033333333333333,
+    9.466666666666667,
+    9.766666666666667
+  ],
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 0.0,
+      "end": 0.5333333333333333,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 0.5333333333333333,
+      "end": 1.2,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 1.2,
+      "end": 2.1,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 2.1,
+      "end": 2.4,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 2.4,
+      "end": 2.6999999999999997,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 2.6999999999999997,
+      "end": 3.233333333333333,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 3.233333333333333,
+      "end": 3.8999999999999995,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 3.8999999999999995,
+      "end": 4.333333333333333,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 4.333333333333333,
+      "end": 4.866666666666666,
+      "loop": false
+    },
+    {
+      "file": "clip-10.mp4",
+      "start": 4.866666666666666,
+      "end": 5.166666666666666,
+      "loop": false
+    },
+    {
+      "file": "clip-11.mp4",
+      "start": 5.166666666666666,
+      "end": 5.466666666666666,
+      "loop": false
+    },
+    {
+      "file": "clip-12.mp4",
+      "start": 5.466666666666666,
+      "end": 5.8999999999999995,
+      "loop": false
+    },
+    {
+      "file": "clip-13.mp4",
+      "start": 5.8999999999999995,
+      "end": 6.199999999999999,
+      "loop": false
+    },
+    {
+      "file": "clip-14.mp4",
+      "start": 6.199999999999999,
+      "end": 6.499999999999999,
+      "loop": false
+    },
+    {
+      "file": "clip-15.mp4",
+      "start": 6.499999999999999,
+      "end": 6.799999999999999,
+      "loop": false
+    },
+    {
+      "file": "clip-16.mp4",
+      "start": 6.799999999999999,
+      "end": 7.099999999999999,
+      "loop": false
+    },
+    {
+      "file": "clip-17.mp4",
+      "start": 7.099999999999999,
+      "end": 7.766666666666666,
+      "loop": false
+    },
+    {
+      "file": "clip-18.mp4",
+      "start": 7.766666666666666,
+      "end": 8.066666666666666,
+      "loop": false
+    },
+    {
+      "file": "clip-19.mp4",
+      "start": 8.066666666666666,
+      "end": 8.6,
+      "loop": false
+    },
+    {
+      "file": "clip-20.mp4",
+      "start": 8.6,
+      "end": 9.033333333333333,
+      "loop": false
+    },
+    {
+      "file": "clip-21.mp4",
+      "start": 9.033333333333333,
+      "end": 9.466666666666667,
+      "loop": false
+    },
+    {
+      "file": "clip-22.mp4",
+      "start": 9.466666666666667,
+      "end": 9.766666666666667,
+      "loop": false
+    },
+    {
+      "file": "clip-23.mp4",
+      "start": 9.766666666666667,
+      "end": 10.066666666666668,
+      "loop": false
+    }
+  ],
+  "wall_images": [],
+  "wall_columns": 0,
+  "no_repeat": true
+}

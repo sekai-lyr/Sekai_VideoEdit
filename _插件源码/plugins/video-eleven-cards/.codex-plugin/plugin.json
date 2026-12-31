@@ -1,0 +1,20 @@
+{
+  "name": "video-eleven-cards",
+  "version": "0.2.1",
+  "description": "彩色渐变数字卡从画外飞入、绕Y轴翻转、交叠并展开成全屏；卡",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 十一张立体卡片",
+    "shortDescription": "彩色渐变数字卡从画外飞入、绕Y轴翻转、交叠并展开成全屏；卡",
+    "longDescription": "彩色渐变数字卡从画外飞入、绕Y轴翻转、交叠并展开成全屏；卡片保持透视。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用十一张立体卡片插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

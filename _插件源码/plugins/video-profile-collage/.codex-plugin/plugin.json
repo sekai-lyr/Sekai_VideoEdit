@@ -1,0 +1,20 @@
+{
+  "name": "video-profile-collage",
+  "version": "0.2.1",
+  "description": "横屏灰阶人物近景作背景",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 灰阶人物信息拼贴",
+    "shortDescription": "横屏灰阶人物近景作背景",
+    "longDescription": "横屏灰阶人物近景作背景，左侧三层圆形头像、右侧姓名和多行短句，细红点与编号组成信息海报。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用灰阶人物信息拼贴插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

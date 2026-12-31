@@ -1,0 +1,20 @@
+{
+  "name": "video-sixteen-panels",
+  "version": "0.2.1",
+  "description": "彩色矩形在三维透视中交错飞入",
+  "author": {
+    "name": "Sekai local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 十六张透视叠幕",
+    "shortDescription": "彩色矩形在三维透视中交错飞入",
+    "longDescription": "彩色矩形在三维透视中交错飞入，部分作中央竖幅，部分斜向翻转，最终多层矩形相框套叠。，附可运行工程、素材与精确复现提示词。",
+    "developerName": "Sekai local",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用十六张透视叠幕插件制作动态效果，复用完整template工程，按我的素材与文字调整，渲染并核对结果。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

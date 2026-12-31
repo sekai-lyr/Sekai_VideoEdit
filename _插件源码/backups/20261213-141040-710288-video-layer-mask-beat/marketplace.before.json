@@ -1,0 +1,428 @@
+{
+  "name": "video-tutorials",
+  "interface": {
+    "displayName": "视频剪辑特效"
+  },
+  "plugins": [
+    {
+      "name": "video-mask-beat",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-mask-beat"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-youth-flash",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-youth-flash"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-folding-screen",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-folding-screen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-text-orbit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-text-orbit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-mask-montage",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-mask-montage"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-memory-travel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-memory-travel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-dreamcore",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-dreamcore"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-lyric-pv",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-lyric-pv"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-signature-trace",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-signature-trace"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-editorial-depth",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-editorial-depth"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-geometry-mask",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-geometry-mask"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-eleven-cards",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-eleven-cards"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-seventeen-wipes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-seventeen-wipes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-wireframe-motion",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-wireframe-motion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-chrome-type",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-chrome-type"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-profile-collage",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-profile-collage"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-travel-slices",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-travel-slices"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-rotating-square",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-rotating-square"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-love-letters",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-love-letters"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-compass-orbit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-compass-orbit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-sixteen-panels",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-sixteen-panels"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-electric-cards",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-electric-cards"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-clock-echo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-clock-echo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-avatar-spin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-avatar-spin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-pastel-frame",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-pastel-frame"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-head-bounce",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-head-bounce"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-polaroid-stack",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-polaroid-stack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-vinyl-quadrants",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-vinyl-quadrants"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-x-opening",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-x-opening"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-album-heart",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-album-heart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-anime-window",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-anime-window"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "video-travel-fragments",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-travel-fragments"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "video-freeze-slide",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-freeze-slide"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "video-mirror-opening",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-mirror-opening"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "video-water-flow-text",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-water-flow-text"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 6,
+  "name": "线框球体动态图形",
+  "effect": "wireframe-motion",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "6f62eee1e35b97c10e596deaec5c80a6d9ab28499249b347032fb10c8a5dc3ea",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "191215d13b014658067acc25963698fdb0b4cad5c057d46b214fddc864bcb8b8",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "f72087346c1d70d746de7191c21dac22574869c104db79c78b1d57b025e9567e",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "006ad36893c8ff8b8bce16251d97bbb0cf8f2ec18fa12a25236da6219406eb44",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "fb64e2d399cc12a137405bf33341fffd56092c3615e039195bc375dc6155d748",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "59fbf7af8d4528459d61f3040e56802026451bc82b8028288e57b3d7c2ad8692",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "d76cd9ba27d682718ca9d0c1208c063991348d22a532de2e9da678d99015f053",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "c5d84a97a3d4b3c3a525575139e81f6a129ab8fc8723f7f1bae9c7eb8fd1a1f9",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "2fb87ad21074189c86b1ab62fc12c16ad830394d654049e9be19b7a7a24facb8",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "c8ad31b648529ab4cfca48178e42ab579bf17314fa6881072db667d20eb1c4c9",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "774a87e9c3e348c9f423d6ff2c809cd8bce8fe757b599162eaf531fba3250a79",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "b1fe9b47e4d536eddc7b73fccdb73d6bdee01394c45274be661a2fc92751cc7f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "232020b1e51f9b038985f0b2fdce78914a9b08c98430ae49921f4f3d77dbb004",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "558334b6ee90cb34438da9197264f678cd0f324e9e6a5efb07c0e53dadb82e6f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "e8098d0cc0d2c0b612fe6823417c2bc0ad929e48ec45f157ccea4b2913cdd93a",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "d262738e296fe7ebd0b9742383f6a8039d4d9bcc68bdd3a9b0839c82cff9290f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "7c31545f29adb4df7cbe65cb930511842758a947c6ef54389661f81e0fac6392",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "9da362c8ece688103a2095b8d2060e8812018ef9a44e9986e504921a9b9df13b",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "f1d3fec6feb6493872fee56f7178d3d1adb8335fb16b20f6a26bc387f6aa8efb",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "393ab9abd6dde49375b15d4a96b0c5fb77e2491bd0eea462a6d9f7c9ac524cbe",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "4bd2512b3721b0a07c558669d6f66b8388eab635f9f5f161ba63bd38c4108238",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "904b31433909a2fbf3a722f86153b7b413153d91de3514cbcaf6e316f078ec27",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "a0fe751e5b23c7cb9c98722ea0e1894ea461d05ba0049c18b1ad7f82ffd5e5b8",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "df0dc27800cf60b5e089557f76fe5bf7da49923f6c03319d5482caad03f70b90",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      100.0
+    ],
+    [
+      325,
+      100.0
+    ],
+    [
+      535,
+      100.0
+    ],
+    [
+      640,
+      100.0
+    ],
+    [
+      115,
+      180.0
+    ],
+    [
+      220,
+      180.0
+    ],
+    [
+      325,
+      180.0
+    ],
+    [
+      430,
+      180.0
+    ],
+    [
+      535,
+      180.0
+    ],
+    [
+      640,
+      180.0
+    ],
+    [
+      745,
+      180.0
+    ],
+    [
+      220,
+      260.0
+    ],
+    [
+      325,
+      260.0
+    ],
+    [
+      430,
+      260.0
+    ],
+    [
+      535,
+      260.0
+    ],
+    [
+      640,
+      260.0
+    ],
+    [
+      325,
+      340.0
+    ],
+    [
+      430,
+      340.0
+    ],
+    [
+      535,
+      340.0
+    ],
+    [
+      430,
+      420.0
+    ]
+  ],
+  "reference": {
+    "id": 6,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794398678016 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794398678016.mp4"
+    ],
+    "duration": 119.66666666666667,
+    "sha256": "a01e104d8003d769d39f376028b6ff1c056b9335dddccad4097f7f0f6e3373d9"
+  },
+  "visual": "黑白与蓝白交替，细线经纬球和弯曲网格在三维中旋转变形，星形、细标线和排版组成抽象运动海报。",
+  "timing": "0–3线网变形；3–6球体经线旋转；6–9曲面网格掠过；9–12星形与蓝色版式收束。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "无职转生",
+  "season": 2,
+  "anime_short": "转生",
+  "anime_roman": "MUSHOKU",
+  "music": {
+    "title": "spiral",
+    "source": "https://www.bilibili.com/video/BV11a4y1q7mn/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "无职转生",
+    "season": 2
+  },
+  "material_key": "mushoku-s2"
+}

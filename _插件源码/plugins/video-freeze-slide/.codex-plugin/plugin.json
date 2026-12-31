@@ -1,0 +1,20 @@
+{
+  "name": "video-freeze-slide",
+  "version": "1.0.0",
+  "description": "使用真实动漫素材制作定格滑动卡点",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频 · 定格滑动卡点",
+    "shortDescription": "定格滑动卡点",
+    "longDescription": "使用真实动漫素材制作定格滑动卡点",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用这个效果，按我的简短需求制作完整动漫剪辑，先检查素材和镜头表，再渲染成片。",
+    "logo": "./assets/category-icon.png",
+    "composerIcon": "./assets/category-icon.png"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "file": "film.mp4",
+  "sha256": "bcb341c222555983dd59d3dfa40d757e5e11dd8c69920e6089691699d93b4b7e",
+  "bytes": 11635343,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration": 20.0,
+  "decoded_frames": 600,
+  "decode_exit_code": 0,
+  "audio_stereo_48khz": true,
+  "audio_peak_dbfs": -4.0,
+  "audio_mean_dbfs": -18.2,
+  "expected_duration": 20.0,
+  "expected_frames": 600,
+  "audio_source_correlation": 0.9988682516136191,
+  "audio_matches_declared_music": true,
+  "music_tracks": [
+    {
+      "title": "Ring of Fortune",
+      "artist": "佐々木恵梨",
+      "source": "https://www.bilibili.com/video/BV17b411Y7Si/",
+      "uploader": "别利亚科夫",
+      "source_in": 45,
+      "duration": 20.0,
+      "source_sha256": "416f20336c0f6939cb0477d6f80cc7bde201a27fd918b487d58acba587756fd5"
+    }
+  ],
+  "uniqueness": {
+    "passed": true,
+    "unique_assets": 33,
+    "unique_main_shots": 33,
+    "unique_wall_slots": 0,
+    "duplicate_file_hashes": 0,
+    "reused_scene_ids": 0,
+    "overlapping_source_intervals": 0,
+    "looping_shots": 0,
+    "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+  },
+  "media_checks_pass": true,
+  "review_frames_from_encoded_video": [
+    0.9,
+    4.6,
+    8.3,
+    12.0,
+    15.7,
+    19.4
+  ],
+  "visual_review": "See storyboard and actual playback; structural checks do not grade aesthetics."
+}

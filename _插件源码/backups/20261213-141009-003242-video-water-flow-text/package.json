@@ -1,0 +1,10 @@
+{
+  "plugin": "F:\\Sekai_Data\\Sekai_视频剪辑\\_插件源码\\plugins\\video-water-flow-text",
+  "dsh": "F:\\Sekai_Data\\Deepseek\\skills\\084-video-water-flow-text",
+  "display_name": "视频 · 水面流动歌词",
+  "core_resources_identical": true,
+  "file_count": 34,
+  "installation": "cli_success",
+  "visual_effect_verified": false,
+  "unrelated_config_preserved": true
+}

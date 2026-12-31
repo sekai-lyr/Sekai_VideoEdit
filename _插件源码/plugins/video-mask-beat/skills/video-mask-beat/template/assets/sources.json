@@ -1,0 +1,511 @@
+{
+  "sources": [
+    {
+      "file": "clip-01.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 3.125,
+      "duration": 0.5666666666666667,
+      "scene_id": "black-clover-full-000",
+      "source_scene": [
+        3.125,
+        3.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 3.375,
+      "dhash": "2ff43d9cd87eb06f904739a078e060e0e4c0c0c07141594d9e18d4d07900bd00"
+    },
+    {
+      "file": "clip-02.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 4.0,
+      "duration": 0.7,
+      "scene_id": "black-clover-full-001",
+      "source_scene": [
+        4.0,
+        4.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 4.375,
+      "dhash": "ba449eb09fc2df97d581ddc1dd28dd2afdcafd48fd4a7d507d5076906e242b40"
+    },
+    {
+      "file": "clip-03.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 5.375,
+      "duration": 0.9333333333333333,
+      "scene_id": "black-clover-full-003",
+      "source_scene": [
+        5.375,
+        6.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 5.875,
+      "dhash": "b070307b305b317331693179361935d9358915c913c8925953505358fad80158"
+    },
+    {
+      "file": "clip-04.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 8.25,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-006",
+      "source_scene": [
+        8.25,
+        8.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 8.375,
+      "dhash": "7c562d425c43ec51fc44fc41f441ec80fa00fe00de10bf80ff80bfb0ffd0dfd0"
+    },
+    {
+      "file": "clip-05.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 8.875,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-007",
+      "source_scene": [
+        8.875,
+        9.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 9.0,
+      "dhash": "3f84cf012f057f865f805f806f003f04bf8a3e02ab044b044b146b114b114b11"
+    },
+    {
+      "file": "clip-06.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 10.375,
+      "duration": 0.5666666666666667,
+      "scene_id": "black-clover-full-009",
+      "source_scene": [
+        10.375,
+        11.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 10.625,
+      "dhash": "af12df04bf00ff00ff01ff00ff417f92ff4aa532a732a6b2d5326d112e31af10"
+    },
+    {
+      "file": "clip-07.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 11.25,
+      "duration": 0.7,
+      "scene_id": "black-clover-full-010",
+      "source_scene": [
+        11.25,
+        12.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 11.625,
+      "dhash": "81166006848e103a904e410f411d44d15035a4512a25aa2fcc07945ce232e211"
+    },
+    {
+      "file": "clip-08.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 16.0,
+      "duration": 0.4666666666666667,
+      "scene_id": "black-clover-full-020",
+      "source_scene": [
+        16.0,
+        16.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 16.25,
+      "dhash": "b52bcc61c8d1cea4c2a9c08baaaaaaaae004baa16aa55aa71e1c67454e053a84"
+    },
+    {
+      "file": "clip-09.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 17.25,
+      "duration": 0.5666666666666667,
+      "scene_id": "black-clover-full-022",
+      "source_scene": [
+        17.25,
+        17.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 17.5,
+      "dhash": "d226e017e2c7a243c14bc34bc2a3c6c3cf8fc7aecacbdeaacc9858bc48dc59b1"
+    },
+    {
+      "file": "clip-10.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 18.125,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-023",
+      "source_scene": [
+        18.125,
+        18.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 18.25,
+      "dhash": "5c659943db43dda12f812b003e001a211823948c1acc0e182d302d312c532651"
+    },
+    {
+      "file": "clip-11.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 18.75,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-024",
+      "source_scene": [
+        18.75,
+        19.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 18.875,
+      "dhash": "88ccd2db1b8b0b5692d6b515af17cd038bc389986dd825ab2f2a313d33301274"
+    },
+    {
+      "file": "clip-12.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 20.375,
+      "duration": 0.4666666666666667,
+      "scene_id": "black-clover-full-026",
+      "source_scene": [
+        20.375,
+        20.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 20.625,
+      "dhash": "b924f124f924ec2cee34c63c946094d01a803982314031316aa84aa552965434"
+    },
+    {
+      "file": "clip-13.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 27.5,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-037",
+      "source_scene": [
+        27.5,
+        27.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 27.625,
+      "dhash": "7f1c7bdc7a5c7f5e7e9d5f0d5caf5e8f6e8c650c748f6c8e7c8c368c1a8d5acf"
+    },
+    {
+      "file": "clip-14.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 28.5,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-039",
+      "source_scene": [
+        28.5,
+        28.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 28.625,
+      "dhash": "2624834c8a5c8b6ccf58ee6862686a687a647b41a12cd8aef8eae5a6e4a2c6e3"
+    },
+    {
+      "file": "clip-15.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 30.625,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-044",
+      "source_scene": [
+        30.625,
+        31.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 30.75,
+      "dhash": "19fc197cbaf5dfab9ffb15fb2ffb5ff25ffa77cf37dd37adb724b737563e7624"
+    },
+    {
+      "file": "clip-16.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 34.625,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-052",
+      "source_scene": [
+        34.625,
+        35.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 34.75,
+      "dhash": "67fe67d667ee73aef3bed3bef33cf1bef1bcf1bce1bcb118f199f199c19bc11f"
+    },
+    {
+      "file": "clip-17.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 36.375,
+      "duration": 0.7,
+      "scene_id": "black-clover-full-056",
+      "source_scene": [
+        36.375,
+        37.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 36.75,
+      "dhash": "539ed292f942e8e4ecc5b6e1b2a13693a291a20d568cd106e1046904eb1ca904"
+    },
+    {
+      "file": "clip-18.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 37.375,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-057",
+      "source_scene": [
+        37.375,
+        37.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 37.5,
+      "dhash": "8bc52bc54f7535da5b5a5f6255c23d32b933ad25e625a927e325e33ce13da35d"
+    },
+    {
+      "file": "clip-19.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 38.0,
+      "duration": 0.5666666666666667,
+      "scene_id": "black-clover-full-058",
+      "source_scene": [
+        38.0,
+        38.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 38.25,
+      "dhash": "22d034a22dc54996193532c8631a41b041b013a01b6002d002ca0e640f308d31"
+    },
+    {
+      "file": "clip-20.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 43.25,
+      "duration": 0.4666666666666667,
+      "scene_id": "black-clover-full-070",
+      "source_scene": [
+        43.25,
+        43.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 43.5,
+      "dhash": "2bad81d421c436ae12c411d411b413e5094509490f5a150b09730a46094a095b"
+    },
+    {
+      "file": "clip-21.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 46.0,
+      "duration": 0.4666666666666667,
+      "scene_id": "black-clover-full-074",
+      "source_scene": [
+        46.0,
+        46.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 46.25,
+      "dhash": "407541b969b351a763ac4b6f0212035700b55c38036840f5216501ed093d00fd"
+    },
+    {
+      "file": "clip-22.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 52.625,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-086",
+      "source_scene": [
+        52.625,
+        53.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 52.75,
+      "dhash": "e09fe0aee8bcc9b8cdb08fe29f869f0c9e289ea8bcc8b4d02e5bceb28ca606b0"
+    },
+    {
+      "file": "clip-23.mp4",
+      "anime": "black-clover-full",
+      "source": "https://www.bilibili.com/video/BV1Nk4y1H73C/",
+      "source_in": 53.25,
+      "duration": 0.3333333333333333,
+      "scene_id": "black-clover-full-087",
+      "source_scene": [
+        53.25,
+        53.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 53.375,
+      "dhash": "10464a64c091405a31942588738c6a94ba90bcc1e8a112c13ae9157139709d0c"
+    }
+  ],
+  "rights": "原动漫画面及歌曲版权归原权利人；不代表公开发布授权。"
+}
