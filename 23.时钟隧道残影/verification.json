@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "media_checks_pass": true,
+  "decoded_frames": 360,
+  "fps": 30.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "duration": 12.0,
+  "unique_source_files": 24,
+  "source_interval_overlaps": 0,
+  "looping_main_shots": 0,
+  "motion_changed_pixels": [
+    57263,
+    41194,
+    41063,
+    41194,
+    42106,
+    57365
+  ],
+  "audio_source_correlation": 0.9999177980814412,
+  "anime": "凹凸世界",
+  "music": {
+    "title": "无礼之徒",
+    "source": "https://www.bilibili.com/video/BV1NV4y1A7a9/?p=1",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "凹凸世界",
+    "season": 1
+  },
+  "sha256": "82d7a5b52a957c883b249c94f1c7272000df7df44bb5ed983a84fe7f58c1cf9d",
+  "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+}
