@@ -1,0 +1,29 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+build/
+*.log
+
+# Large raw footage library & local toolchains
+_素材库/
+_制作工具/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.flac
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.exe
+*.dll

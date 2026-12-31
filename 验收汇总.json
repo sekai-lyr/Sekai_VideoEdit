@@ -1,0 +1,968 @@
+[
+  {
+    "project": "1.高级蒙版卡点",
+    "version": "3.2.0",
+    "duration": 10.07,
+    "frames": 302,
+    "width": 1920,
+    "height": 1080,
+    "media_checks_pass": true,
+    "sha256": "20ba4a44aafe5fe3318da96974abc1aafbe71f86a71effafc614a786579252cc",
+    "uniqueness": {
+      "passed": true,
+      "unique_assets": 23,
+      "unique_main_shots": 23,
+      "unique_wall_slots": 0,
+      "duplicate_file_hashes": 0,
+      "reused_scene_ids": 0,
+      "overlapping_source_intervals": 0,
+      "looping_shots": 0,
+      "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+    },
+    "audio_source_correlation": 0.998190796240814,
+    "prompt_consistent": true
+  },
+  {
+    "project": "2.青春频率快闪",
+    "version": "3.2.0",
+    "duration": 13.03,
+    "frames": 391,
+    "width": 1920,
+    "height": 1080,
+    "media_checks_pass": true,
+    "sha256": "0e76191f0b6775155c2114fcb9d78ab88e3636d3ef85b4e8e95e8f4a35a7331f",
+    "uniqueness": {
+      "passed": true,
+      "unique_assets": 37,
+      "unique_main_shots": 37,
+      "unique_wall_slots": 0,
+      "duplicate_file_hashes": 0,
+      "reused_scene_ids": 0,
+      "overlapping_source_intervals": 0,
+      "looping_shots": 0,
+      "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+    },
+    "audio_source_correlation": 0.9983238187951031,
+    "prompt_consistent": true
+  },
+  {
+    "project": "3.立体屏风开场",
+    "version": "3.2.0",
+    "duration": 16.0,
+    "frames": 480,
+    "width": 1920,
+    "height": 1080,
+    "media_checks_pass": true,
+    "sha256": "a650b635ccca9d0961d7c87d20a65125e44f29bb6d194bec516237e4aeadad39",
+    "uniqueness": {
+      "passed": true,
+      "unique_assets": 4,
+      "unique_main_shots": 4,
+      "unique_wall_slots": 0,
+      "duplicate_file_hashes": 0,
+      "reused_scene_ids": 0,
+      "overlapping_source_intervals": 0,
+      "looping_shots": 0,
+      "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+    },
+    "audio_source_correlation": 0.9995601919634157,
+    "prompt_consistent": true
+  },
+  {
+    "project": "4.动漫文字环绕",
+    "version": "3.2.0",
+    "duration": 18.0,
+    "frames": 540,
+    "width": 1920,
+    "height": 1080,
+    "media_checks_pass": true,
+    "sha256": "9b04737ca8b40acf67a3244b11a30c47c5e620074c3b4bd6a27ba164f2ff7140",
+    "uniqueness": {
+      "passed": true,
+      "unique_assets": 9,
+      "unique_main_shots": 9,
+      "unique_wall_slots": 0,
+      "duplicate_file_hashes": 0,
+      "reused_scene_ids": 0,
+      "overlapping_source_intervals": 0,
+      "looping_shots": 0,
+      "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+    },
+    "audio_source_correlation": 0.9987493940799368,
+    "prompt_consistent": true
+  },
+  {
+    "project": "5.蒙版卡点大片",
+    "version": "3.2.0",
+    "duration": 9.5,
+    "frames": 285,
+    "width": 1920,
+    "height": 1080,
+    "media_checks_pass": true,
+    "sha256": "fccf155d124a09c8ff2632b986a8b34b1e3cf74163aa58d9947f0798419ac0bc",
+    "uniqueness": {
+      "passed": true,
+      "unique_assets": 27,
+      "unique_main_shots": 27,
+      "unique_wall_slots": 0,
+      "duplicate_file_hashes": 0,
+      "reused_scene_ids": 0,
+      "overlapping_source_intervals": 0,
+      "looping_shots": 0,
+      "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+    },
+    "audio_source_correlation": 0.9988915401823975,
+    "prompt_consistent": true
+  },
+  {
+    "project": "6.岁月回忆旅行",
+    "version": "3.2.0",
+    "duration": 16.0,
+    "frames": 480,
+    "width": 1920,
+    "height": 1080,
+    "media_checks_pass": true,
+    "sha256": "9ec86309b17d800bd99da94ae15512db76b833b6e9c042354f38653ee7fde5e0",
+    "uniqueness": {
+      "passed": true,
+      "unique_assets": 51,
+      "unique_main_shots": 15,
+      "unique_wall_slots": 36,
+      "duplicate_file_hashes": 0,
+      "reused_scene_ids": 0,
+      "overlapping_source_intervals": 0,
+      "looping_shots": 0,
+      "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+    },
+    "audio_source_correlation": 0.9979015978427558,
+    "prompt_consistent": true
+  },
+  {
+    "project": "7.梦核回忆卡点",
+    "version": "3.2.0",
+    "duration": 20.0,
+    "frames": 600,
+    "width": 1920,
+    "height": 1080,
+    "media_checks_pass": true,
+    "sha256": "bcb341c222555983dd59d3dfa40d757e5e11dd8c69920e6089691699d93b4b7e",
+    "uniqueness": {
+      "passed": true,
+      "unique_assets": 33,
+      "unique_main_shots": 33,
+      "unique_wall_slots": 0,
+      "duplicate_file_hashes": 0,
+      "reused_scene_ids": 0,
+      "overlapping_source_intervals": 0,
+      "looping_shots": 0,
+      "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+    },
+    "audio_source_correlation": 0.9988682516136191,
+    "prompt_consistent": true
+  },
+  {
+    "project": "9.签名流光描边",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      45081,
+      48158,
+      27593,
+      49482,
+      43762,
+      50213
+    ],
+    "audio_source_correlation": 0.9997983607293919,
+    "anime": "大王饶命",
+    "music": {
+      "title": "不好惹",
+      "source": "https://www.bilibili.com/video/BV1gi4y1Z7Uo/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "大王饶命",
+      "season": 1
+    },
+    "sha256": "3ebd6be5f336f8c6f305f228b810ec49b306583b8df78dbe07eec93e18fd45c3",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "10.人物文字三维空间",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      11175,
+      15215,
+      22861,
+      21475,
+      22280,
+      24038
+    ],
+    "audio_source_correlation": 0.9997590904160506,
+    "anime": "玉子爱情故事",
+    "music": {
+      "title": "プリンシプル",
+      "source": "https://www.bilibili.com/video/BV1yQdPBbEyY/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "玉子爱情故事",
+      "season": 0
+    },
+    "sha256": "8bb94fc17dd7d2198b64d535648ec68b031aabec7c7a589b1ad7954136b730db",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "11.几何蒙版连切",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      57119,
+      57294,
+      56951,
+      50082,
+      57573,
+      57404
+    ],
+    "audio_source_correlation": 0.999397805421806,
+    "anime": "大王饶命",
+    "music": {
+      "title": "对对对",
+      "source": "https://www.bilibili.com/video/BV19G411v72N/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "大王饶命",
+      "season": 2
+    },
+    "sha256": "46f01d1e9e4845355fce791762ad5495c5ee1f002371d0a1bf90aa18244bf1c7",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "12.十一张立体卡片",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      25621,
+      54738,
+      47939,
+      56328,
+      56672,
+      55509
+    ],
+    "audio_source_correlation": 0.9997729502291923,
+    "anime": "大王饶命",
+    "music": {
+      "title": "我要生存下去",
+      "source": "https://www.bilibili.com/video/BV15TaZ6iEYV/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "大王饶命",
+      "season": 3
+    },
+    "sha256": "55c5cf79b3b717fa2a70bff4620e4ae2e16d8047050229a42c1ee93639f1ea82",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "13.十七层色块擦除",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      41827,
+      38795,
+      41139,
+      43813,
+      41722,
+      41609
+    ],
+    "audio_source_correlation": 0.9998826093889543,
+    "anime": "无职转生",
+    "music": {
+      "title": "旅人の唄",
+      "source": "https://www.bilibili.com/video/BV1LN4y1U7eB/?p=1",
+      "source_in": 45,
+      "duration": 12,
+      "anime": "无职转生",
+      "season": 1
+    },
+    "sha256": "594f3e2df08770175a664c3f3a766f4cf78e90263c3c574a7b8779f7eeb37a95",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "14.线框球体动态图形",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      39267,
+      57577,
+      19231,
+      57173,
+      57185,
+      44610
+    ],
+    "audio_source_correlation": 0.9999261251054877,
+    "anime": "无职转生",
+    "music": {
+      "title": "spiral",
+      "source": "https://www.bilibili.com/video/BV11a4y1q7mn/?p=1",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "无职转生",
+      "season": 2
+    },
+    "sha256": "1dd109f18559dc050a014ac993f7e907c07dcb195eedad157056e512e18ce5c6",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "15.镭射流光倒影字",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      3570,
+      3584,
+      3588,
+      4480,
+      3626,
+      3986
+    ],
+    "audio_source_correlation": 0.9999459573543986,
+    "anime": "无职转生",
+    "music": {
+      "title": "決意の唄",
+      "source": "https://www.bilibili.com/video/BV1EDMP6PEBf/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "无职转生",
+      "season": 3
+    },
+    "sha256": "6831dc15a7d631d3e90112127df9646ff694861171a342002986e6a5a496567a",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "16.灰阶人物信息拼贴",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      23432,
+      22743,
+      22035,
+      34778,
+      25384,
+      3574
+    ],
+    "audio_source_correlation": 0.9999051368365747,
+    "anime": "欢迎来到实力至上主义教室",
+    "music": {
+      "title": "カーストルーム",
+      "source": "https://www.bilibili.com/video/BV1KWRLBsEBb/?p=1",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "欢迎来到实力至上主义教室",
+      "season": 1
+    },
+    "sha256": "207575e8a9045d947a981d9e67e02a1c3d9db9b6d18c0b604fc6568b330bc187",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "17.旅行横条错位",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      27470,
+      50234,
+      15752,
+      51379,
+      51433,
+      20208
+    ],
+    "audio_source_correlation": 0.9999275018394347,
+    "anime": "欢迎来到实力至上主义教室",
+    "music": {
+      "title": "Dance In The Game",
+      "source": "https://www.bilibili.com/video/BV16N4y1T7tx/?p=1",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "欢迎来到实力至上主义教室",
+      "season": 2
+    },
+    "sha256": "ea8c0bf8a1cecc0d71629d17a3953279223496ebb719d3f1250c6533ea4edefc",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "18.旋框数字卡点",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      52417,
+      56190,
+      54958,
+      35607,
+      55490,
+      57585
+    ],
+    "audio_source_correlation": 0.9999376249169795,
+    "anime": "欢迎来到实力至上主义教室",
+    "music": {
+      "title": "Minor Piece",
+      "source": "https://www.bilibili.com/video/BV1KWRLBsEBb/?p=5",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "欢迎来到实力至上主义教室",
+      "season": 3
+    },
+    "sha256": "e460967c541f6d8d6cf8f003bd556ddbabffe32c1cf37e205880f450f94a4004",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "19.LOVE字母逐个开场",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      37095,
+      38104,
+      54777,
+      52401,
+      57504,
+      57577
+    ],
+    "audio_source_correlation": 0.9999868521550679,
+    "anime": "我想吃掉你的胰脏",
+    "music": {
+      "title": "春夏秋冬",
+      "source": "https://www.bilibili.com/video/BV1Nt411s7K8/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "我想吃掉你的胰脏",
+      "season": 0
+    },
+    "sha256": "e8ef979488b533a7d69747b2aecc41a9ba6d12a2a1e41c5463e88958413d5072",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "20.罗盘圆球穿梭",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      7067,
+      13715,
+      56047,
+      28800,
+      57126,
+      13034
+    ],
+    "audio_source_correlation": 0.9999203582568736,
+    "anime": "声之形",
+    "music": {
+      "title": "恋をしたのは",
+      "source": "https://www.bilibili.com/video/BV1Sx41147VQ/?p=16",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "声之形",
+      "season": 0
+    },
+    "sha256": "b16f0a2b7b278990bc978d33ec05514bf63aaeed0c471c8f075c6dc7aca448c7",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "21.十六张透视叠幕",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      54269,
+      56278,
+      56210,
+      56086,
+      55710,
+      55758
+    ],
+    "audio_source_correlation": 0.9997590904160506,
+    "anime": "玉子爱情故事",
+    "music": {
+      "title": "プリンシプル",
+      "source": "https://www.bilibili.com/video/BV1yQdPBbEyY/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "玉子爱情故事",
+      "season": 0
+    },
+    "sha256": "18d2b15cd707ed420cca81856bd551284ff424b91cb4b210d4497dd9450032d1",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "22.黑金翻牌电光",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      3331,
+      7483,
+      2780,
+      57175,
+      35613,
+      37774
+    ],
+    "audio_source_correlation": 0.9999567989658947,
+    "anime": "我的青春恋爱物语果然有问题",
+    "music": {
+      "title": "ユキトキ",
+      "source": "https://www.bilibili.com/video/BV1V54y1q7iJ/?p=1",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "我的青春恋爱物语果然有问题",
+      "season": 0
+    },
+    "sha256": "5184574bb03f7bf88ce2c2d2ac867d7e34edce4c776ab11449cbd2363558639b",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "23.时钟隧道残影",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      57263,
+      41194,
+      41063,
+      41194,
+      42106,
+      57365
+    ],
+    "audio_source_correlation": 0.9999177980814412,
+    "anime": "凹凸世界",
+    "music": {
+      "title": "无礼之徒",
+      "source": "https://www.bilibili.com/video/BV1NV4y1A7a9/?p=1",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "凹凸世界",
+      "season": 1
+    },
+    "sha256": "82d7a5b52a957c883b249c94f1c7272000df7df44bb5ed983a84fe7f58c1cf9d",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "24.头像立体旋转",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      3947,
+      4145,
+      4746,
+      5637,
+      4644,
+      3959
+    ],
+    "audio_source_correlation": 0.9997983607293919,
+    "anime": "大王饶命",
+    "music": {
+      "title": "不好惹",
+      "source": "https://www.bilibili.com/video/BV1gi4y1Z7Uo/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "大王饶命",
+      "season": 1
+    },
+    "sha256": "b8fe5404f6cb14602ea3bbaa3c6a8e04fb58097c9b84b862c31b83412f78aa64",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "25.糖果菱格边框",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      37486,
+      23816,
+      40029,
+      39705,
+      36798,
+      40707
+    ],
+    "audio_source_correlation": 0.999397805421806,
+    "anime": "大王饶命",
+    "music": {
+      "title": "对对对",
+      "source": "https://www.bilibili.com/video/BV19G411v72N/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "大王饶命",
+      "season": 2
+    },
+    "sha256": "c69eb118593cb0c636984bfe4ea91136cb4fc06f5ac39220b92c5c99d3847598",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "26.人物头像弹跳",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      54212,
+      45773,
+      53539,
+      56354,
+      52430,
+      51517
+    ],
+    "audio_source_correlation": 0.9999261251054877,
+    "anime": "无职转生",
+    "music": {
+      "title": "spiral",
+      "source": "https://www.bilibili.com/video/BV11a4y1q7mn/?p=1",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "无职转生",
+      "season": 2
+    },
+    "sha256": "ec851cd8315fe2aa2b669e06d63e4bcf0e684c0fafbd73364f029ef327d4de8c",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "27.拍立得连拍叠放",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      55208,
+      53686,
+      31784,
+      42807,
+      47196,
+      32698
+    ],
+    "audio_source_correlation": 0.9999459573543986,
+    "anime": "无职转生",
+    "music": {
+      "title": "決意の唄",
+      "source": "https://www.bilibili.com/video/BV1EDMP6PEBf/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "无职转生",
+      "season": 3
+    },
+    "sha256": "be81bf9fbb45760f6323c46402485903f4340c4f86337fdf5972b17184583c74",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "28.唱片四象限旋转",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      13050,
+      19167,
+      22307,
+      3925,
+      3910,
+      22378
+    ],
+    "audio_source_correlation": 0.9999376249169795,
+    "anime": "欢迎来到实力至上主义教室",
+    "music": {
+      "title": "Minor Piece",
+      "source": "https://www.bilibili.com/video/BV1KWRLBsEBb/?p=5",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "欢迎来到实力至上主义教室",
+      "season": 3
+    },
+    "sha256": "488d190618fb2d1c21f5c4396c3d5873d4c8586ac6ed6524bc79804e33239a7e",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "29.X形交叉开幕",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      26153,
+      56220,
+      56731,
+      49510,
+      54702,
+      53020
+    ],
+    "audio_source_correlation": 0.9997729502291923,
+    "anime": "大王饶命",
+    "music": {
+      "title": "我要生存下去",
+      "source": "https://www.bilibili.com/video/BV15TaZ6iEYV/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "大王饶命",
+      "season": 3
+    },
+    "sha256": "4138a96a8c706127bbcc2a302d19c9bb0ed4ee3f1c3b3b10e52ad7e14ad9d32f",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "30.专辑爱心照片墙",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      4529,
+      11212,
+      9946,
+      17299,
+      18883,
+      26520
+    ],
+    "audio_source_correlation": 0.9997590904160506,
+    "anime": "玉子爱情故事",
+    "music": {
+      "title": "プリンシプル",
+      "source": "https://www.bilibili.com/video/BV1yQdPBbEyY/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "玉子爱情故事",
+      "season": 0
+    },
+    "sha256": "838b61b6c6bc2421201a3595677264cf23ee1f9db145861acdc9e3f1d0667b4b",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  },
+  {
+    "project": "31.动漫分屏眼眸闪切",
+    "version": "0.2.0",
+    "media_checks_pass": true,
+    "decoded_frames": 360,
+    "fps": 30.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "duration": 12.0,
+    "unique_source_files": 24,
+    "source_interval_overlaps": 0,
+    "looping_main_shots": 0,
+    "motion_changed_pixels": [
+      38347,
+      43265,
+      31019,
+      11071,
+      40450,
+      38382
+    ],
+    "audio_source_correlation": 0.9999868521550679,
+    "anime": "我想吃掉你的胰脏",
+    "music": {
+      "title": "春夏秋冬",
+      "source": "https://www.bilibili.com/video/BV1Nt411s7K8/",
+      "source_in": 20,
+      "duration": 12,
+      "anime": "我想吃掉你的胰脏",
+      "season": 0
+    },
+    "sha256": "ace38a13ec2e157b7efbe9a8aae3246ac6bc36f017b25bb6fb18ebd547e835cd",
+    "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+  }
+]
