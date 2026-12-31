@@ -1,0 +1,45 @@
+{
+  "tracks": [
+    {
+      "title": "紅蓮の弓矢",
+      "artist": "Linked Horizon",
+      "source": "https://www.bilibili.com/video/BV1DUNye2EyL/",
+      "uploader": "Cc葱头香菜",
+      "source_in": 35,
+      "duration": 9.5,
+      "source_sha256": "5624a83fb34bb73eecf61947dfeb8620840a7a188334167546419876cca7ae0c"
+    }
+  ],
+  "mix": "48kHz stereo; loudness target -16 LUFS, true peak -1.5dBTP",
+  "cut_detection": "positive log-spectral flux local peaks; not a certified musical beat transcription",
+  "cut_times": [
+    0.0,
+    0.7314,
+    1.0333,
+    1.3351,
+    1.7183,
+    2.0201,
+    2.322,
+    2.7167,
+    3.0534,
+    3.3669,
+    3.7268,
+    4.0635,
+    4.3886,
+    4.6904,
+    5.0387,
+    5.387,
+    5.7353,
+    6.0488,
+    6.3739,
+    6.6757,
+    6.9776,
+    7.3723,
+    7.6974,
+    8.0109,
+    8.3592,
+    8.8584,
+    9.1719
+  ],
+  "no_repeat_edit": "Shot cues may be pruned or shortened to fit unique source footage; do not loop."
+}

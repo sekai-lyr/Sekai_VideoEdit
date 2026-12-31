@@ -1,0 +1,1318 @@
+{
+  "fps": 30,
+  "duration": 16.0,
+  "phases": [
+    {
+      "in": 0,
+      "out": 2.8,
+      "effect": "圆柱照片墙"
+    },
+    {
+      "in": 2.8,
+      "out": 4,
+      "effect": "推进首图"
+    },
+    {
+      "in": 4,
+      "out": 16,
+      "effect": "0.4秒/镜回忆快切"
+    }
+  ],
+  "recipe": "前四秒为三层圆柱照片墙，每层十二张横向640×360卡片，透视深度排序；2.8至4秒过渡到全幅动画。四秒后按歌曲瞬态候选快切，每第五镜头通过缩放窗口向完整画面展开。 每个主镜头及照片墙格各用独立素材，只播放一次；片段使用局部时间，不循环。素材不足时缩短时长。",
+  "version": "3.2.0",
+  "sources": [
+    {
+      "file": "wall-01.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 8.125,
+      "duration": 0.375,
+      "scene_id": "your-name-000",
+      "source_scene": [
+        8.125,
+        8.5
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 8.25,
+      "dhash": "f3809684cfcce6d4f6d859e81b580b100d180ce80ce69c909da08fa0c5a8c2f0"
+    },
+    {
+      "file": "wall-02.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 11.0,
+      "duration": 0.375,
+      "scene_id": "your-name-003",
+      "source_scene": [
+        11.0,
+        11.375
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 11.125,
+      "dhash": "1cac5cac7d9c5dda6f8a6fa95fa9cead4e895e8e2e9f4e9e5e9f6c932e356e16"
+    },
+    {
+      "file": "wall-03.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 21.625,
+      "duration": 0.375,
+      "scene_id": "your-name-018",
+      "source_scene": [
+        21.625,
+        22.0
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 21.75,
+      "dhash": "8aaee3eecb5672933e5457399adbdb73b795ce588ad88b8a6a884bc85a4b6a4b"
+    },
+    {
+      "file": "wall-04.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 25.375,
+      "duration": 0.375,
+      "scene_id": "your-name-021",
+      "source_scene": [
+        25.375,
+        25.75
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 25.5,
+      "dhash": "05200006200140110101010102090201860bac191911ac31a431a421b2219221"
+    },
+    {
+      "file": "wall-05.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 47.0,
+      "duration": 0.375,
+      "scene_id": "your-name-045",
+      "source_scene": [
+        47.0,
+        47.375
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 47.125,
+      "dhash": "f7f45bf4d2f4d2f458966936616e49cc25882d2919385c3808ee0cea08e628f8"
+    },
+    {
+      "file": "wall-06.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 48.5,
+      "duration": 0.375,
+      "scene_id": "your-name-047",
+      "source_scene": [
+        48.5,
+        48.875
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 48.625,
+      "dhash": "b39b489d2aa48366c376f43edfcac91a4d1bdeabccc7e4e5e76aa73aab1a61dc"
+    },
+    {
+      "file": "wall-07.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 59.5,
+      "duration": 0.375,
+      "scene_id": "your-name-062",
+      "source_scene": [
+        59.5,
+        59.875
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 59.625,
+      "dhash": "f4b6d6cb96bd92fabe7fba3ca6b74cdddb67cb74496dfd7735fc957a2df52db6"
+    },
+    {
+      "file": "wall-08.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 62.125,
+      "duration": 0.375,
+      "scene_id": "your-name-066",
+      "source_scene": [
+        62.125,
+        62.5
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 62.25,
+      "dhash": "f094b9d43980eb800f91e204d504f5a43fa76dea4d485e20e810d07776466ba4"
+    },
+    {
+      "file": "wall-09.jpg",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 64.75,
+      "duration": 0.375,
+      "scene_id": "five-cm-038",
+      "source_scene": [
+        64.75,
+        65.125
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 64.875,
+      "dhash": "8d61ceaae8eaf4e6f2c67167f5e7f4d7f557fd73d131e539e939e91deac9d9b2"
+    },
+    {
+      "file": "wall-10.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 66.625,
+      "duration": 0.375,
+      "scene_id": "your-name-076",
+      "source_scene": [
+        66.625,
+        67.0
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 66.75,
+      "dhash": "b0246006610e65066106e00e22082210221062a0d060d622ca20ca61966692ab"
+    },
+    {
+      "file": "wall-11.jpg",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 69.125,
+      "duration": 0.375,
+      "scene_id": "five-cm-041",
+      "source_scene": [
+        69.125,
+        69.5
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 69.25,
+      "dhash": "ca6bd7034f1d4f279f272b176997d1d6e8eab9627b3aff32fff2dfe3de3bdbc8"
+    },
+    {
+      "file": "wall-12.jpg",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 83.875,
+      "duration": 0.375,
+      "scene_id": "five-cm-056",
+      "source_scene": [
+        83.875,
+        84.25
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 84.0,
+      "dhash": "8a739ffddd6eeb6ec55b4d579549aa9df9bc74ab548652ede96c97eefbcba7cf"
+    },
+    {
+      "file": "wall-13.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 94.875,
+      "duration": 0.375,
+      "scene_id": "your-name-103",
+      "source_scene": [
+        94.875,
+        95.25
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 95.0,
+      "dhash": "aea26ac1af310cda0dda096248a2caa25aab3a233b47e257231711651a261a2c"
+    },
+    {
+      "file": "wall-14.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 95.5,
+      "duration": 0.375,
+      "scene_id": "your-name-104",
+      "source_scene": [
+        95.5,
+        95.875
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 95.625,
+      "dhash": "05e547c5d3a18d25ace12cc935f158ca73ca53c0b5e8b3f0f3e85b487b54b284"
+    },
+    {
+      "file": "wall-15.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 96.125,
+      "duration": 0.375,
+      "scene_id": "your-name-105",
+      "source_scene": [
+        96.125,
+        96.5
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 96.25,
+      "dhash": "161e9ade1c96789e78de3cca3cde62de835e836a836a82daa09aa9fe09de69ce"
+    },
+    {
+      "file": "wall-16.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 101.25,
+      "duration": 0.375,
+      "scene_id": "your-name-114",
+      "source_scene": [
+        101.25,
+        101.625
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 101.375,
+      "dhash": "6f027786d7a1470c9b0c930cba0cb10ce19ef517d517d512cd10c503c008ea42"
+    },
+    {
+      "file": "wall-17.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 101.875,
+      "duration": 0.375,
+      "scene_id": "your-name-115",
+      "source_scene": [
+        101.875,
+        102.25
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 102.0,
+      "dhash": "a8da32cc12c71ae511e2592519b119b609332899731933397338511af59bead3"
+    },
+    {
+      "file": "wall-18.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 124.375,
+      "duration": 0.375,
+      "scene_id": "your-name-136",
+      "source_scene": [
+        124.375,
+        124.75
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 124.5,
+      "dhash": "402c0018a0092008a004e016e00ae00a6802488ae002c886d903c7024f06c08b"
+    },
+    {
+      "file": "wall-19.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 133.0,
+      "duration": 0.375,
+      "scene_id": "your-name-150",
+      "source_scene": [
+        133.0,
+        133.375
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 133.125,
+      "dhash": "01ba00e202a60622e4224456543254925612c41ac698c41ccd1d85bd84954495"
+    },
+    {
+      "file": "wall-20.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 135.375,
+      "duration": 0.375,
+      "scene_id": "your-name-155",
+      "source_scene": [
+        135.375,
+        135.75
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 135.5,
+      "dhash": "04c6019d21cc457143faf0fc61d3e5fcf5ff38bff93f512f893ea93d991f531c"
+    },
+    {
+      "file": "wall-21.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 20.875,
+      "duration": 0.5,
+      "scene_id": "your-name-017",
+      "source_scene": [
+        20.875,
+        21.375
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 21.125,
+      "dhash": "c254da16d20adad4eac9ebd5d351759266d25532466cca5592d2154a95286b02"
+    },
+    {
+      "file": "wall-22.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 32.625,
+      "duration": 0.5,
+      "scene_id": "your-name-029",
+      "source_scene": [
+        32.625,
+        33.125
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 32.875,
+      "dhash": "b3146242a392c351c352870aa218a2c8a38e2104b45435d8b5947132215425c6"
+    },
+    {
+      "file": "wall-23.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 39.875,
+      "duration": 0.5,
+      "scene_id": "your-name-036",
+      "source_scene": [
+        39.875,
+        40.375
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 40.125,
+      "dhash": "c68ca62d9aa584a994d555ac358d898d592d6da56aac52ad522ed62dc62ca52c"
+    },
+    {
+      "file": "wall-24.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 40.625,
+      "duration": 0.5,
+      "scene_id": "your-name-037",
+      "source_scene": [
+        40.625,
+        41.125
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 40.875,
+      "dhash": "2a66365a0b531b971917114f795330c775d366ab62236343618b636b65eb616b"
+    },
+    {
+      "file": "wall-25.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 41.375,
+      "duration": 0.5,
+      "scene_id": "your-name-038",
+      "source_scene": [
+        41.375,
+        41.875
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 41.625,
+      "dhash": "033402b403b42a3423342ab426342d2c212c26c42cec35503479355135493549"
+    },
+    {
+      "file": "wall-26.jpg",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 41.625,
+      "duration": 0.5,
+      "scene_id": "five-cm-025",
+      "source_scene": [
+        41.625,
+        42.125
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 41.875,
+      "dhash": "5aec8aace67c64b459dc8938cafc0b3c1f5e1df2082a886e242e3d6e424e620e"
+    },
+    {
+      "file": "wall-27.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 45.5,
+      "duration": 0.5,
+      "scene_id": "your-name-043",
+      "source_scene": [
+        45.5,
+        46.0
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 45.75,
+      "dhash": "bf88fe1afe1af41acb1a5b32dd57eb5dff6c55385d59592559335c3b5c2b5f1b"
+    },
+    {
+      "file": "wall-28.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 46.25,
+      "duration": 0.5,
+      "scene_id": "your-name-044",
+      "source_scene": [
+        46.25,
+        46.75
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 46.5,
+      "dhash": "b484a485a084b244a044a2a0a4a5a1d5b25122202220e483f503e5c7e21fe71f"
+    },
+    {
+      "file": "wall-29.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 49.125,
+      "duration": 0.5,
+      "scene_id": "your-name-048",
+      "source_scene": [
+        49.125,
+        49.625
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 49.375,
+      "dhash": "6faa67be6bb56b357f263b2d31a83e723ed01c556f33319178c072f05c687e4c"
+    },
+    {
+      "file": "wall-30.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 54.25,
+      "duration": 0.5,
+      "scene_id": "your-name-053",
+      "source_scene": [
+        54.25,
+        54.75
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 54.5,
+      "dhash": "a9a8b5c19681cacae7c1c3c0aac06ac22ae22aea8cc2a8e84cda68e8e8e9dae5"
+    },
+    {
+      "file": "wall-31.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 55.0,
+      "duration": 0.5,
+      "scene_id": "your-name-054",
+      "source_scene": [
+        55.0,
+        55.5
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 55.25,
+      "dhash": "4b81120c3024b63aacb331f24b532dbd5acef9534ea465b4a2d68d3e4aadad57"
+    },
+    {
+      "file": "wall-32.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 55.75,
+      "duration": 0.5,
+      "scene_id": "your-name-055",
+      "source_scene": [
+        55.75,
+        56.25
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 56.0,
+      "dhash": "adbabfb7bbb7fbbdfbbdfbbbe974e972eb32ea72eb73e77bf556f5faf6b3f7b3"
+    },
+    {
+      "file": "wall-33.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 58.75,
+      "duration": 0.5,
+      "scene_id": "your-name-061",
+      "source_scene": [
+        58.75,
+        59.25
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 59.0,
+      "dhash": "b7bdb73d9fac8f9a9f9eb9debcfebaeeac92efe2bbe2cfcacb3c8dfa8bfa9bba"
+    },
+    {
+      "file": "wall-34.jpg",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 60.875,
+      "duration": 0.5,
+      "scene_id": "your-name-064",
+      "source_scene": [
+        60.875,
+        61.375
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 61.125,
+      "dhash": "00c000d00b469ac40560132231a015c011c011c023a073b81bd62db211100534"
+    },
+    {
+      "file": "wall-35.jpg",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 69.75,
+      "duration": 0.5,
+      "scene_id": "five-cm-042",
+      "source_scene": [
+        69.75,
+        70.25
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 70.0,
+      "dhash": "ed9fed9feddfec8fecafec4fecefea8feebba6edadd5ef247508c6203980c308"
+    },
+    {
+      "file": "wall-36.jpg",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 78.625,
+      "duration": 0.5,
+      "scene_id": "five-cm-052",
+      "source_scene": [
+        78.625,
+        79.125
+      ],
+      "role": "wall",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 78.875,
+      "dhash": "1b483b9da8d40f95086bbc2e2439053db16582a1c4c06ca09cb394a8b95c1166"
+    },
+    {
+      "file": "clip-01.mp4",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 76.375,
+      "duration": 1.8,
+      "scene_id": "five-cm-051",
+      "source_scene": [
+        76.375,
+        78.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 77.375,
+      "dhash": "09f00ab8cebab2389a79d2b1b56097a4371295e29962fd41fcc1fcc0bdc0fc88"
+    },
+    {
+      "file": "clip-02.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 81.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-087",
+      "source_scene": [
+        81.625,
+        82.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 81.875,
+      "dhash": "97b4c7b42bb463b54dac44fac7925a926e9aaf9a079aa79223c67de278da304a"
+    },
+    {
+      "file": "clip-03.mp4",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 84.5,
+      "duration": 0.36666666666666664,
+      "scene_id": "five-cm-057",
+      "source_scene": [
+        84.5,
+        85.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 84.75,
+      "dhash": "fb97fa5bfa5bfba7fa37fa27fa17f31ff32be207c60abe147c05fd05fbc2f7c2"
+    },
+    {
+      "file": "clip-04.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 84.875,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-089",
+      "source_scene": [
+        84.875,
+        85.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 85.125,
+      "dhash": "cb28b4f52a5415560ab9c9e3a932a9a61ba2b2522e547c13f40cb14c130a28f7"
+    },
+    {
+      "file": "clip-05.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 86.875,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-091",
+      "source_scene": [
+        86.875,
+        87.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 87.125,
+      "dhash": "2004ab1839903304ab923b1996c9e58421897784458a819a450a6a564cb2299a"
+    },
+    {
+      "file": "clip-06.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 87.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-092",
+      "source_scene": [
+        87.625,
+        88.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 87.875,
+      "dhash": "7023564f1432dde26571d1ab9b8c9d2c52ad93addd2ddf270531194d9c8dbda1"
+    },
+    {
+      "file": "clip-07.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 92.5,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-099",
+      "source_scene": [
+        92.5,
+        93.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 92.75,
+      "dhash": "902a111a31bb31af30af312f34371a370237015f029f012f022f602b0a2aa16e"
+    },
+    {
+      "file": "clip-08.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 93.25,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-100",
+      "source_scene": [
+        93.25,
+        93.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 93.5,
+      "dhash": "1814dc150c150cb58ca74e272e371d1b1c3b1ca418a40ae42e241e25c6250e34"
+    },
+    {
+      "file": "clip-09.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 97.125,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-107",
+      "source_scene": [
+        97.125,
+        97.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 97.375,
+      "dhash": "394c603d34386578a170d330c3707370a1208d210e64c7208c2aea2edb2ce43c"
+    },
+    {
+      "file": "clip-10.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 97.875,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-108",
+      "source_scene": [
+        97.875,
+        98.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 98.125,
+      "dhash": "4e784cb8289ce20de398c23dca5d685d906ff82c592dc0ade02de08ce0ade0cd"
+    },
+    {
+      "file": "clip-11.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 132.25,
+      "duration": 0.36666666666666664,
+      "scene_id": "your-name-149",
+      "source_scene": [
+        132.25,
+        132.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 132.5,
+      "dhash": "9cc9895a8a6a235bd42a851a175b362b4b593e5a35ba10aa927a924a928aba8a"
+    },
+    {
+      "file": "clip-12.mp4",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 10.5,
+      "duration": 3.5666666666666664,
+      "scene_id": "five-cm-003",
+      "source_scene": [
+        10.5,
+        14.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 12.25,
+      "dhash": "fd40f900fa62fb24cc68b90691e2f210f550ae58a358dac8fc20e140c60d8f01"
+    },
+    {
+      "file": "clip-13.mp4",
+      "anime": "your-name",
+      "source": "https://www.bilibili.com/video/BV1ps411s7m9/",
+      "source_in": 136.5,
+      "duration": 0.43333333333333335,
+      "scene_id": "your-name-157",
+      "source_scene": [
+        136.5,
+        137.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 136.75,
+      "dhash": "b088e018e09ae11ae072e072f0e2e160e0e9e069e121e151e250e0c864a18110"
+    },
+    {
+      "file": "clip-14.mp4",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 26.0,
+      "duration": 3.6999999999999997,
+      "scene_id": "five-cm-017",
+      "source_scene": [
+        26.0,
+        33.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 29.625,
+      "dhash": "ee97ff913e2cbd3c592d5d2ed799d51a6a89b295310f2b4feb07e503c32da5cd"
+    },
+    {
+      "file": "clip-15.mp4",
+      "anime": "five-cm",
+      "source": "https://www.bilibili.com/video/BV1hD421j7Ci/",
+      "source_in": 23.375,
+      "duration": 0.8666666666666667,
+      "scene_id": "five-cm-013",
+      "source_scene": [
+        23.375,
+        24.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 23.875,
+      "dhash": "ef44ef80dd88dfd09f601eb01ea41fa01ea50f850fc50f651fa10f310f390d59"
+    }
+  ],
+  "focal_points": {},
+  "music": [
+    {
+      "title": "前前前世",
+      "artist": "RADWIMPS",
+      "source": "https://www.bilibili.com/video/BV1kg411r7ud/",
+      "uploader": "RADWIMPS拉德温普斯",
+      "source_in": 61,
+      "duration": 8,
+      "source_sha256": "bd516e12d786b5ae5efb6228b34ced51ab63cbf5c816cc441c711f9711b6d466"
+    },
+    {
+      "title": "One more time, One more chance",
+      "artist": "山崎まさよし",
+      "source": "https://www.bilibili.com/video/BV1qs41117aQ/",
+      "uploader": "Intopass",
+      "source_in": 100,
+      "duration": 8,
+      "source_sha256": "bf2849cf17cd87c5527c3f2093409ab69fa3c925fb6efea9f6ff3710305f5358"
+    }
+  ],
+  "cut_times": [
+    2.8,
+    4.5627,
+    4.8646,
+    5.1664,
+    5.4915,
+    5.8166,
+    6.1185,
+    6.4203,
+    6.7222,
+    7.024,
+    7.3259,
+    7.6394,
+    11.1456,
+    11.5403,
+    15.1859
+  ],
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 2.8,
+      "end": 4.5627,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 4.5627,
+      "end": 4.8646,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 4.8646,
+      "end": 5.1664,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 5.1664,
+      "end": 5.4915,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 5.4915,
+      "end": 5.8166,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 5.8166,
+      "end": 6.1185,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 6.1185,
+      "end": 6.4203,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 6.4203,
+      "end": 6.7222,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 6.7222,
+      "end": 7.024,
+      "loop": false
+    },
+    {
+      "file": "clip-10.mp4",
+      "start": 7.024,
+      "end": 7.3259,
+      "loop": false
+    },
+    {
+      "file": "clip-11.mp4",
+      "start": 7.3259,
+      "end": 7.6394,
+      "loop": false
+    },
+    {
+      "file": "clip-12.mp4",
+      "start": 7.6394,
+      "end": 11.1456,
+      "loop": false
+    },
+    {
+      "file": "clip-13.mp4",
+      "start": 11.1456,
+      "end": 11.5403,
+      "loop": false
+    },
+    {
+      "file": "clip-14.mp4",
+      "start": 11.5403,
+      "end": 15.1859,
+      "loop": false
+    },
+    {
+      "file": "clip-15.mp4",
+      "start": 15.1859,
+      "end": 16.0,
+      "loop": false
+    }
+  ],
+  "no_repeat": true,
+  "wall_images": [
+    "wall-01.jpg",
+    "wall-02.jpg",
+    "wall-03.jpg",
+    "wall-04.jpg",
+    "wall-05.jpg",
+    "wall-06.jpg",
+    "wall-07.jpg",
+    "wall-08.jpg",
+    "wall-09.jpg",
+    "wall-10.jpg",
+    "wall-11.jpg",
+    "wall-12.jpg",
+    "wall-13.jpg",
+    "wall-14.jpg",
+    "wall-15.jpg",
+    "wall-16.jpg",
+    "wall-17.jpg",
+    "wall-18.jpg",
+    "wall-19.jpg",
+    "wall-20.jpg",
+    "wall-21.jpg",
+    "wall-22.jpg",
+    "wall-23.jpg",
+    "wall-24.jpg",
+    "wall-25.jpg",
+    "wall-26.jpg",
+    "wall-27.jpg",
+    "wall-28.jpg",
+    "wall-29.jpg",
+    "wall-30.jpg",
+    "wall-31.jpg",
+    "wall-32.jpg",
+    "wall-33.jpg",
+    "wall-34.jpg",
+    "wall-35.jpg",
+    "wall-36.jpg"
+  ]
+}

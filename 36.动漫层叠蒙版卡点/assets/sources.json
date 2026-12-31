@@ -1,0 +1,108 @@
+{
+  "sources": [
+    {
+      "source": "https://www.bilibili.com/video/BV1ks411W7r5/",
+      "source_in": 29.0,
+      "duration": 3.0,
+      "scene_id": "name__BV1ks411W7r5@29.00-32.00",
+      "title": "【大陆官方预告片】《你的名字。》大陆官方预告片！！！首发“初见版”预告！！！！",
+      "uploader": "贴吧坦克君",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-00.mp4",
+      "role": "main",
+      "sha256": "5d9b985ae5f6b24c96219a360a4f24e7449cb27c06630c91cdca301f1af3c411"
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1ds411H76y/",
+      "source_in": 35.0,
+      "duration": 3.0,
+      "scene_id": "name__BV1ds411H76y@35.00-38.00",
+      "title": "电影《你的名字》插曲《夢灯笼》MV",
+      "uploader": "毛毛爱听凤凰传奇",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-01.mp4",
+      "role": "main",
+      "sha256": "42aaef8b33dd6c9cb5c546cfb551e1a85ec11e59fdf3e0f241b3d8e7956d9fec"
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1HW411g7T8/",
+      "source_in": 32.0,
+      "duration": 3.0,
+      "scene_id": "name__BV1HW411g7T8@32.00-35.00",
+      "title": "【你的名字】スパークル / 火花 / Sparkle 官方MV 特效中日字幕",
+      "uploader": "武昌鱼哇",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-02.mp4",
+      "role": "main",
+      "sha256": "5e01dc566e2163153b7a45f9d7b8fa562c4d9bca3668303d29f0c2b43934713f"
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1ks411W7r5/",
+      "source_in": 83.0,
+      "duration": 3.0,
+      "scene_id": "name__BV1ks411W7r5@83.00-86.00",
+      "title": "【大陆官方预告片】《你的名字。》大陆官方预告片！！！首发“初见版”预告！！！！",
+      "uploader": "贴吧坦克君",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-03.mp4",
+      "role": "main",
+      "sha256": "b9834bf0bfaef9d46ee77014055cb3552c09ccb7d4e0dc7e7b208e954d3775ac"
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1HW411g7T8/",
+      "source_in": 56.0,
+      "duration": 3.0,
+      "scene_id": "name__BV1HW411g7T8@56.00-59.00",
+      "title": "【你的名字】スパークル / 火花 / Sparkle 官方MV 特效中日字幕",
+      "uploader": "武昌鱼哇",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-04.mp4",
+      "role": "main",
+      "sha256": "7f81dd771fd570e08f2bf3ad25a743b75a64b5e418e09e74adb0af6d51b590ff"
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1HW411g7T8/",
+      "source_in": 59.0,
+      "duration": 3.0,
+      "scene_id": "name__BV1HW411g7T8@59.00-62.00",
+      "title": "【你的名字】スパークル / 火花 / Sparkle 官方MV 特效中日字幕",
+      "uploader": "武昌鱼哇",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-05.mp4",
+      "role": "main",
+      "sha256": "a89f785894f0e39e2a1996d9ab1c03e4c3e3a81bcd7d046b76ff1cae6947ebd5"
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1Zs41147BA/",
+      "source_in": 113.0,
+      "duration": 3.0,
+      "scene_id": "name__BV1Zs41147BA@113.00-116.00",
+      "title": "你的名字pv1-3集合",
+      "uploader": "VittorioVenetovv",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-06.mp4",
+      "role": "main",
+      "sha256": "f0f5863cb5e76b7a2b134e0e054f1411f9ba40032967c880f92ae64b8bb21af3"
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1HW411g7T8/",
+      "source_in": 98.0,
+      "duration": 3.0,
+      "scene_id": "name__BV1HW411g7T8@98.00-101.00",
+      "title": "【你的名字】スパークル / 火花 / Sparkle 官方MV 特效中日字幕",
+      "uploader": "武昌鱼哇",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-07.mp4",
+      "role": "main",
+      "sha256": "8cb86326230a4bd12b61fca703b5731a8683f65fc2cce1f6630e795ded368b72"
+    }
+  ]
+}

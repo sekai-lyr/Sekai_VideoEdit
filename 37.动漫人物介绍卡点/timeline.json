@@ -1,0 +1,53 @@
+{
+  "shots": [
+    {
+      "file": "clip-00.mp4",
+      "start": 0.0,
+      "end": 1.8333333333333333,
+      "loop": false
+    },
+    {
+      "file": "clip-01.mp4",
+      "start": 1.8333333333333333,
+      "end": 3.566666666666667,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 3.566666666666667,
+      "end": 5.266666666666667,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 5.266666666666667,
+      "end": 6.966666666666667,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 6.966666666666667,
+      "end": 8.666666666666666,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 8.666666666666666,
+      "end": 10.566666666666666,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 10.566666666666666,
+      "end": 12.1,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 12.1,
+      "end": 14.0,
+      "loop": false
+    }
+  ],
+  "cut_detection": "RMS positive novelty, 20ms windows, strongest near regular targets; not manually listened"
+}

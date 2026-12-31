@@ -1,0 +1,27 @@
+{
+  "tracks": [
+    {
+      "title": "五等分の気持ち",
+      "artist": "中野家の五つ子",
+      "source": "https://www.bilibili.com/video/BV1ySmUBFE6z/",
+      "uploader": "新海__天",
+      "source_in": 53,
+      "duration": 18,
+      "source_sha256": "05e5efdb857a98dccc6e1aeafc9f6d1ae76e4e02700861287fe081ed46973141"
+    }
+  ],
+  "mix": "48kHz stereo; loudness target -16 LUFS, true peak -1.5dBTP",
+  "cut_detection": "positive log-spectral flux local peaks; not a certified musical beat transcription",
+  "cut_times": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0
+  ],
+  "no_repeat_edit": "Shot cues may be pruned or shortened to fit unique source footage; do not loop."
+}

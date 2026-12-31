@@ -1,0 +1,221 @@
+{
+  "number": 6,
+  "title": "岁月回忆旅行",
+  "mode": "travel",
+  "duration": 16.0,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "seed": 20261029,
+  "headline": "穿过时间去见你",
+  "subtitle": "你的名字 × 秒速五厘米",
+  "images": [
+    "clip-01.mp4",
+    "clip-02.mp4",
+    "clip-03.mp4",
+    "clip-04.mp4",
+    "clip-05.mp4",
+    "clip-06.mp4",
+    "clip-07.mp4",
+    "clip-08.mp4",
+    "clip-09.mp4",
+    "clip-10.mp4",
+    "clip-11.mp4",
+    "clip-12.mp4",
+    "clip-13.mp4",
+    "clip-14.mp4",
+    "clip-15.mp4"
+  ],
+  "character": "character.png",
+  "orbit_text": "与你同轨 · EVERY MEMORY HAS AN ORBIT · ",
+  "assets": "assets",
+  "review_times": [
+    0.9,
+    3.8,
+    6.7,
+    9.6,
+    12.5,
+    15.4
+  ],
+  "reference_url": "https://v.douyin.com/dtolaJUoaJU/",
+  "footer": "你的名字 × 秒速五厘米",
+  "asset_origin": "用户指定日本动漫预告；见assets/sources.json",
+  "version": "3.2.0",
+  "focal_points": {},
+  "anime": "你的名字 × 秒速五厘米",
+  "source_trim": [
+    0,
+    1
+  ],
+  "fit": "contain",
+  "music": "music.wav",
+  "music_tracks": [
+    {
+      "title": "前前前世",
+      "artist": "RADWIMPS",
+      "source": "https://www.bilibili.com/video/BV1kg411r7ud/",
+      "uploader": "RADWIMPS拉德温普斯",
+      "source_in": 61,
+      "duration": 8,
+      "source_sha256": "bd516e12d786b5ae5efb6228b34ced51ab63cbf5c816cc441c711f9711b6d466"
+    },
+    {
+      "title": "One more time, One more chance",
+      "artist": "山崎まさよし",
+      "source": "https://www.bilibili.com/video/BV1qs41117aQ/",
+      "uploader": "Intopass",
+      "source_in": 100,
+      "duration": 8,
+      "source_sha256": "bf2849cf17cd87c5527c3f2093409ab69fa3c925fb6efea9f6ff3710305f5358"
+    }
+  ],
+  "cut_times": [
+    2.8,
+    4.5627,
+    4.8646,
+    5.1664,
+    5.4915,
+    5.8166,
+    6.1185,
+    6.4203,
+    6.7222,
+    7.024,
+    7.3259,
+    7.6394,
+    11.1456,
+    11.5403,
+    15.1859
+  ],
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 2.8,
+      "end": 4.5627,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 4.5627,
+      "end": 4.8646,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 4.8646,
+      "end": 5.1664,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 5.1664,
+      "end": 5.4915,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 5.4915,
+      "end": 5.8166,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 5.8166,
+      "end": 6.1185,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 6.1185,
+      "end": 6.4203,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 6.4203,
+      "end": 6.7222,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 6.7222,
+      "end": 7.024,
+      "loop": false
+    },
+    {
+      "file": "clip-10.mp4",
+      "start": 7.024,
+      "end": 7.3259,
+      "loop": false
+    },
+    {
+      "file": "clip-11.mp4",
+      "start": 7.3259,
+      "end": 7.6394,
+      "loop": false
+    },
+    {
+      "file": "clip-12.mp4",
+      "start": 7.6394,
+      "end": 11.1456,
+      "loop": false
+    },
+    {
+      "file": "clip-13.mp4",
+      "start": 11.1456,
+      "end": 11.5403,
+      "loop": false
+    },
+    {
+      "file": "clip-14.mp4",
+      "start": 11.5403,
+      "end": 15.1859,
+      "loop": false
+    },
+    {
+      "file": "clip-15.mp4",
+      "start": 15.1859,
+      "end": 16.0,
+      "loop": false
+    }
+  ],
+  "wall_images": [
+    "wall-01.jpg",
+    "wall-02.jpg",
+    "wall-03.jpg",
+    "wall-04.jpg",
+    "wall-05.jpg",
+    "wall-06.jpg",
+    "wall-07.jpg",
+    "wall-08.jpg",
+    "wall-09.jpg",
+    "wall-10.jpg",
+    "wall-11.jpg",
+    "wall-12.jpg",
+    "wall-13.jpg",
+    "wall-14.jpg",
+    "wall-15.jpg",
+    "wall-16.jpg",
+    "wall-17.jpg",
+    "wall-18.jpg",
+    "wall-19.jpg",
+    "wall-20.jpg",
+    "wall-21.jpg",
+    "wall-22.jpg",
+    "wall-23.jpg",
+    "wall-24.jpg",
+    "wall-25.jpg",
+    "wall-26.jpg",
+    "wall-27.jpg",
+    "wall-28.jpg",
+    "wall-29.jpg",
+    "wall-30.jpg",
+    "wall-31.jpg",
+    "wall-32.jpg",
+    "wall-33.jpg",
+    "wall-34.jpg",
+    "wall-35.jpg",
+    "wall-36.jpg"
+  ],
+  "wall_columns": 12,
+  "no_repeat": true
+}
