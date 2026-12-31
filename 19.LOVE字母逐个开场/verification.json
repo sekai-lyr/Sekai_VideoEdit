@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "media_checks_pass": true,
+  "decoded_frames": 360,
+  "fps": 30.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "duration": 12.0,
+  "unique_source_files": 24,
+  "source_interval_overlaps": 0,
+  "looping_main_shots": 0,
+  "motion_changed_pixels": [
+    37095,
+    38104,
+    54777,
+    52401,
+    57504,
+    57577
+  ],
+  "audio_source_correlation": 0.9999868521550679,
+  "anime": "我想吃掉你的胰脏",
+  "music": {
+    "title": "春夏秋冬",
+    "source": "https://www.bilibili.com/video/BV1Nt411s7K8/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "我想吃掉你的胰脏",
+    "season": 0
+  },
+  "sha256": "e8ef979488b533a7d69747b2aecc41a9ba6d12a2a1e41c5463e88958413d5072",
+  "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+}

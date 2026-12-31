@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "media_checks_pass": true,
+  "decoded_frames": 360,
+  "fps": 30.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "duration": 12.0,
+  "unique_source_files": 24,
+  "source_interval_overlaps": 0,
+  "looping_main_shots": 0,
+  "motion_changed_pixels": [
+    7067,
+    13715,
+    56047,
+    28800,
+    57126,
+    13034
+  ],
+  "audio_source_correlation": 0.9999203582568736,
+  "anime": "声之形",
+  "music": {
+    "title": "恋をしたのは",
+    "source": "https://www.bilibili.com/video/BV1Sx41147VQ/?p=16",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "声之形",
+    "season": 0
+  },
+  "sha256": "b16f0a2b7b278990bc978d33ec05514bf63aaeed0c471c8f075c6dc7aca448c7",
+  "visual_status": "已检查关键帧；素材替换版，未声称与教程逐像素一致"
+}

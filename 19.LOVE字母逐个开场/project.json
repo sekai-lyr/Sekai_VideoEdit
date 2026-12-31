@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 11,
+  "name": "LOVE字母逐个开场",
+  "effect": "love-letters",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "00c650b5bdfd0b77fcef0975a93f9f3ca76c13be6435ef0a33de459ed6e65d0c",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "f745aa1bc9edd94b326b7c123463fb82f2b4a3dd99b2b5ceba1da85f7b4de7ac",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "934b293d475ef9fc3911b36a1e028b4bbeff42bc14c838d3aa655d6f5f71c1bd",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "d96ed6330249148501bd78601490be6a455a9235fb766c88ffb52ef38e0023be",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "1c30facec0a7608cb7335160016a425db8735b497f966386a507c43df2da8214",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "9886e45b588aea89274dc2a3a98db5041047be08639197ef4fea56ac07636b14",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "8bd72266d62fc407202c027c67ada87e76ccb60d4e82fd4272b4c9334533014d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "67ee6c0310183f75b6b7f8ab3918a813cc3612761278bcf8ff9f208db56dcc28",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "3c59c7697faee01a717852df2b6e7f4f0e57de85339f79d870424d0263528a02",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "61144b92396444b258ab905f5e8b1cb2df5fce44955fdebe086042f5508bf45f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "404b2dcf76e4d41b05e049ca9a24f543b1a82a1d571a4ddb45dc89e2effa6e43",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "566bbe764520c3657f731f81eb7ae2d10fdd547b0c48868a4b1dba12ba6a45ed",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "6b4ee00182397dec79dc1f7eb137a3e04d080e039b315d6455899299db0c5e86",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "8e4f9300c5a3c6d74a19db3fcaf53f0473852a8ed30a4f97ed6388e5f7d74aa3",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "2d7a76270f42520f9cb3c4fc95a559c51cfa001f1bd1d4995630d47e94938afe",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "0633fb1dd503273062dec1a5ec09741482ec437f1a7c3d486278812b6b26fcdd",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "0b728de886e6afbcfc9cc461a83d89c34b8a4b70f345885a5a7019d9b5530be6",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "d7e436c61e3c0bb7eae0a9c78fc779393812e1e4931f4c8fec48c82b8c53d7fb",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "7735d0788258aa4d010ff769dd0a596d96a09d96f53fcb589210b8cf1fa2705a",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "f490df64ae0d0cc23677469588e05897609f1e00f30024a700a49320294047c2",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "8158f0c26bdb7201e1c138e92a9ca060484076b1d8cc7b603feec17e1f5df1a5",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "4ec282b794e9c91ec8efe3349fa1d434f3f71b256869a4aa34a704962f8f1408",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "e09894fe73be5f8985dd4840178b5c93120abe0a35c1cfc094271e8a6626c829",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "c60340271093b6f4fd2e8bf1c6c162f791d2979e5979891f314bdc8e00ec2851",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      100.0
+    ],
+    [
+      325,
+      100.0
+    ],
+    [
+      535,
+      100.0
+    ],
+    [
+      640,
+      100.0
+    ],
+    [
+      115,
+      180.0
+    ],
+    [
+      220,
+      180.0
+    ],
+    [
+      325,
+      180.0
+    ],
+    [
+      430,
+      180.0
+    ],
+    [
+      535,
+      180.0
+    ],
+    [
+      640,
+      180.0
+    ],
+    [
+      745,
+      180.0
+    ],
+    [
+      220,
+      260.0
+    ],
+    [
+      325,
+      260.0
+    ],
+    [
+      430,
+      260.0
+    ],
+    [
+      535,
+      260.0
+    ],
+    [
+      640,
+      260.0
+    ],
+    [
+      325,
+      340.0
+    ],
+    [
+      430,
+      340.0
+    ],
+    [
+      535,
+      340.0
+    ],
+    [
+      430,
+      420.0
+    ]
+  ],
+  "reference": {
+    "id": 11,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399482332 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399482332.mp4"
+    ],
+    "duration": 16.3,
+    "sha256": "1d24bcd5b2fa1db68ee0b25a08ff0df2efae4a6369c81cd40e92f001c7d828f2"
+  },
+  "visual": "L O V E四个大衬线字横排，各自附英文释义和中文；镜头依次靠近单字，背景色同步切换，最后回到四字全景。",
+  "timing": "0–2四字总览；2–4.25 L；4.25–6.5 O；6.5–8.75 V；8.75–10.5 E；10.5–12全景。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "我想吃掉你的胰脏",
+  "season": 0,
+  "anime_short": "樱良",
+  "anime_roman": "SAKURA",
+  "music": {
+    "title": "春夏秋冬",
+    "source": "https://www.bilibili.com/video/BV1Nt411s7K8/",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "我想吃掉你的胰脏",
+    "season": 0
+  },
+  "material_key": "pancreas-music"
+}

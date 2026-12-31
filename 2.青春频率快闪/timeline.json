@@ -1,0 +1,1118 @@
+{
+  "fps": 30,
+  "duration": 13.033333333333333,
+  "phases": [
+    {
+      "in": 0,
+      "out": 3.2,
+      "effect": "0.8秒/镜"
+    },
+    {
+      "in": 3.2,
+      "out": 12.8,
+      "effect": "0.4秒/镜"
+    },
+    {
+      "in": 12.8,
+      "out": 16,
+      "effect": "0.2秒/镜"
+    }
+  ],
+  "recipe": "按cut_times瞬态候选快切；每四镜头中的第二镜头缩为1536×864卡片，放入1920×1080的模糊背景。每镜头前16%轻微提亮，部分镜头添加不超过6像素红色通道错位。结尾1.5秒显示原创短句。 每个主镜头及照片墙格各用独立素材，只播放一次；片段使用局部时间，不循环。素材不足时缩短时长。",
+  "version": "3.2.0",
+  "sources": [
+    {
+      "file": "clip-01.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 65.75,
+      "duration": 0.7333333333333333,
+      "scene_id": "haikyu-match-061",
+      "source_scene": [
+        65.75,
+        66.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 66.125,
+      "dhash": "90d06944594f59ab69ab64ee78c662c662e642e652c652e652e4d2c69aceaace"
+    },
+    {
+      "file": "clip-02.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 61.5,
+      "duration": 0.6,
+      "scene_id": "haikyu-match-056",
+      "source_scene": [
+        61.5,
+        62.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 61.875,
+      "dhash": "9058e95228d3b168876940a352b1430d9b3995bdcd59f3796dac7dc4d699c59d"
+    },
+    {
+      "file": "clip-03.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 14.0,
+      "duration": 0.43333333333333335,
+      "scene_id": "haikyu-match-006",
+      "source_scene": [
+        14.0,
+        14.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 14.25,
+      "dhash": "94e864e29ce01c60846bd8b201a0013009a089980b988b58875cc6d247d6875c"
+    },
+    {
+      "file": "clip-04.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 18.25,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-014",
+      "source_scene": [
+        18.25,
+        18.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 18.5,
+      "dhash": "972aea5dee99bece1f06ed0dfe90cf925ba32a353b223725b0a03161296ea462"
+    },
+    {
+      "file": "clip-05.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 29.0,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-027",
+      "source_scene": [
+        29.0,
+        29.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 29.25,
+      "dhash": "9668e5a5acaa6b9f945a1652f6486a89e019f019701db68b669b2985bf462e42"
+    },
+    {
+      "file": "clip-06.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 37.375,
+      "duration": 0.43333333333333335,
+      "scene_id": "haikyu-match-033",
+      "source_scene": [
+        37.375,
+        37.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 37.625,
+      "dhash": "96a8e4947b9601568354815487ac84ec9a288a6c8e6c86ae948c968c8d8ea74e"
+    },
+    {
+      "file": "clip-07.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 82.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-082",
+      "source_scene": [
+        82.625,
+        83.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 82.875,
+      "dhash": "915a62a44924487120720a740850a8b028b028202400300038001a015c02dd0c"
+    },
+    {
+      "file": "clip-08.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 27.625,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-025",
+      "source_scene": [
+        27.625,
+        28.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 27.875,
+      "dhash": "9348e6c5551a549f5112331265886119e119b53936bd388b3b0724a52aa62224"
+    },
+    {
+      "file": "clip-09.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 67.625,
+      "duration": 0.4666666666666667,
+      "scene_id": "haikyu-match-064",
+      "source_scene": [
+        67.625,
+        68.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 67.875,
+      "dhash": "9468320b760b5149516ada2a553276925a9146cd4519835986ab8633862a2c62"
+    },
+    {
+      "file": "clip-10.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 71.0,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-068",
+      "source_scene": [
+        71.0,
+        71.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 71.25,
+      "dhash": "96b8ce50db9059b15ab15531dd31dd31ddb8dcf8fcd8bcc8bcc8bcc8bf48bf48"
+    },
+    {
+      "file": "clip-11.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 63.875,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-058",
+      "source_scene": [
+        63.875,
+        64.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 64.25,
+      "dhash": "960a6f0e3e411f081e521d8257035a9859111ae9585e5c16ba1cbc5c5c04b982"
+    },
+    {
+      "file": "clip-12.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 69.0,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-066",
+      "source_scene": [
+        69.0,
+        69.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 69.375,
+      "dhash": "94706d363d239d23a92bba47b947b34f2a4ba65a297729502b535a4d31959195"
+    },
+    {
+      "file": "clip-13.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 78.875,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-077",
+      "source_scene": [
+        78.875,
+        79.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 79.25,
+      "dhash": "9498e9cb9989b107b2a9d005502f548f764bf30bf62bfa0bfb0c714070836893"
+    },
+    {
+      "file": "clip-14.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 41.0,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-038",
+      "source_scene": [
+        41.0,
+        42.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 41.5,
+      "dhash": "d18a018301830080068005882c8808e004c0b59899987b18ab109350416bd0b9"
+    },
+    {
+      "file": "clip-15.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 74.25,
+      "duration": 0.43333333333333335,
+      "scene_id": "haikyu-match-073",
+      "source_scene": [
+        74.25,
+        75.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 74.75,
+      "dhash": "7618ea062b4b481b5a5bda7a5829d89adb20f6187408514b515e673648b15729"
+    },
+    {
+      "file": "clip-16.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 32.75,
+      "duration": 0.5333333333333333,
+      "scene_id": "haikyu-match-030",
+      "source_scene": [
+        32.75,
+        33.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 33.25,
+      "dhash": "922aea2a2dae88ba4c8a9c4a0cca58c25cc399439cd3d98398835a8356835683"
+    },
+    {
+      "file": "clip-17.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 39.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-037",
+      "source_scene": [
+        39.625,
+        40.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 40.125,
+      "dhash": "9328e71403202aa514bbad0b4d4b0e694199829586d490d5643a663e62995c23"
+    },
+    {
+      "file": "clip-18.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 54.75,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-049",
+      "source_scene": [
+        54.75,
+        55.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 55.25,
+      "dhash": "91ca65830f871f230b67892391e690e2b0f2a2f3a071c8fb83f909ed09ee109f"
+    },
+    {
+      "file": "clip-19.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 62.5,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-057",
+      "source_scene": [
+        62.5,
+        63.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 63.0,
+      "dhash": "92882d08de0151282b29acf12b59aba33b7179e9925968b5c773cb3292f94753"
+    },
+    {
+      "file": "clip-20.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 75.5,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-074",
+      "source_scene": [
+        75.5,
+        76.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 76.0,
+      "dhash": "9688a7ce5b6e474656abca2b67866ec76ca36ce740c5634243aa476154e335e7"
+    },
+    {
+      "file": "clip-21.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 76.875,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-075",
+      "source_scene": [
+        76.875,
+        78.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 77.375,
+      "dhash": "913862171e970c0f848f860ad60ad40fd412d5965612961af35addcad18ad3aa"
+    },
+    {
+      "file": "clip-22.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 80.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-080",
+      "source_scene": [
+        80.625,
+        81.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 81.125,
+      "dhash": "93aa63c4fb84db1dd39cdb04d6cc9b08935d871c8734437c8f319a5da219ab16"
+    },
+    {
+      "file": "clip-23.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 29.75,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-028",
+      "source_scene": [
+        29.75,
+        31.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 30.375,
+      "dhash": "94b865b07523342034612a602a462e6e2ea2bea2ab01bb41b7811686a686468e"
+    },
+    {
+      "file": "clip-24.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 31.25,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-029",
+      "source_scene": [
+        31.25,
+        32.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 31.875,
+      "dhash": "98e869aa7a36d926688f6c862c2c255d6c872d472d472b5637506614c8b0aa90"
+    },
+    {
+      "file": "clip-25.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 56.125,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-050",
+      "source_scene": [
+        56.125,
+        57.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 56.75,
+      "dhash": "d0b9a0b3003322a30297969393519f51ddd1cfd9c5c8cf46cd0b864323131393"
+    },
+    {
+      "file": "clip-26.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 12.0,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-004",
+      "source_scene": [
+        12.0,
+        13.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 12.625,
+      "dhash": "91aa6df5d585fd3477707da49f8593850d0415851391e19278c856cc01df42b8"
+    },
+    {
+      "file": "clip-27.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 21.5,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-017",
+      "source_scene": [
+        21.5,
+        22.875
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 22.125,
+      "dhash": "d87a7c59a45bb06faa675e744f375e0f9c2d9e29162b9b339b779777d8278a67"
+    },
+    {
+      "file": "clip-28.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 34.125,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-031",
+      "source_scene": [
+        34.125,
+        35.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 34.75,
+      "dhash": "95aaed3e7c3ef0be6dae6dae61af73bb798379035c825c235f276f4577277523"
+    },
+    {
+      "file": "clip-29.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 35.75,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-032",
+      "source_scene": [
+        35.75,
+        37.125
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 36.375,
+      "dhash": "94f8e3d166d12ad36ed36ce36cd174e3745372617061726362d26ad160d170e1"
+    },
+    {
+      "file": "clip-30.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 53.125,
+      "duration": 0.43333333333333335,
+      "scene_id": "haikyu-match-048",
+      "source_scene": [
+        53.125,
+        54.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 53.75,
+      "dhash": "cd4ab62a75169c96ec358ca4ca2c2c4c6ecc4681eed116c236f264dc472e6f2e"
+    },
+    {
+      "file": "clip-31.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 58.0,
+      "duration": 0.43333333333333335,
+      "scene_id": "haikyu-match-052",
+      "source_scene": [
+        58.0,
+        59.375
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 58.625,
+      "dhash": "947b63372c37383768b3145332b33283329329910c7153d96e5839b01d9516d0"
+    },
+    {
+      "file": "clip-32.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 25.125,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-022",
+      "source_scene": [
+        25.125,
+        26.625
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 25.875,
+      "dhash": "97cb0fcf0f8e0fdd3e9f96ef5dcf9ddf9d5dcedf1e9ede1e5d5e595f5957f83f"
+    },
+    {
+      "file": "clip-33.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 10.125,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-003",
+      "source_scene": [
+        10.125,
+        11.75
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 10.875,
+      "dhash": "e51c8d249434dc0cd3c8734965c6601368240e242453ba99160515819d55d531"
+    },
+    {
+      "file": "clip-34.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 19.375,
+      "duration": 0.39999999999999997,
+      "scene_id": "haikyu-match-016",
+      "source_scene": [
+        19.375,
+        21.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 20.25,
+      "dhash": "54580451049386d807910257124a0269136e0368020b430c82c8858b858b8689"
+    },
+    {
+      "file": "clip-35.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 49.625,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-044",
+      "source_scene": [
+        49.625,
+        51.5
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 50.5,
+      "dhash": "914828cb8c666226631d38c794479172aa9968ccf4c6356215658acc42be930e"
+    },
+    {
+      "file": "clip-36.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 45.25,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-040",
+      "source_scene": [
+        45.25,
+        47.25
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 46.25,
+      "dhash": "91e262e06ad46e743f643b2c3d6c3e9c3aac3c6c3ca9a9886928532875286972"
+    },
+    {
+      "file": "clip-37.mp4",
+      "anime": "haikyu-match",
+      "source": "https://www.bilibili.com/video/BV13J4m1u7qS/",
+      "source_in": 42.25,
+      "duration": 0.36666666666666664,
+      "scene_id": "haikyu-match-039",
+      "source_scene": [
+        42.25,
+        45.0
+      ],
+      "role": "main",
+      "fit": "contain",
+      "crop": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sample": 43.625,
+      "dhash": "937a0cda0db059e058c01a80a5822d42f442f884f681f640fb60fba0fdc0f260"
+    }
+  ],
+  "focal_points": {},
+  "music": [
+    {
+      "title": "FLY HIGH!!",
+      "artist": "BURNOUT SYNDROMES",
+      "source": "https://www.bilibili.com/video/BV1Hy4y1S75z/",
+      "uploader": "索尼音乐中国",
+      "source_in": 54,
+      "duration": 13.033333333333333,
+      "source_sha256": "fe691d92d2231bbed31be2035583244f79f559ef021aef45401d10f7406d10cc"
+    }
+  ],
+  "cut_times": [
+    0.0,
+    0.685,
+    1.219,
+    1.6138,
+    1.9156,
+    2.2291,
+    2.6239,
+    2.9257,
+    3.2624,
+    3.6688,
+    3.9706,
+    4.3305,
+    4.6556,
+    5.0039,
+    5.329,
+    5.7005,
+    6.1765,
+    6.4784,
+    6.8267,
+    7.1517,
+    7.5,
+    7.8483,
+    8.1502,
+    8.4869,
+    8.8236,
+    9.1371,
+    9.4389,
+    9.764,
+    10.0891,
+    10.4025,
+    10.7973,
+    11.1804,
+    11.4939,
+    11.8073,
+    12.144,
+    12.4459,
+    12.7478
+  ],
+  "width": 1920,
+  "height": 1080,
+  "shots": [
+    {
+      "file": "clip-01.mp4",
+      "start": 0.0,
+      "end": 0.685,
+      "loop": false
+    },
+    {
+      "file": "clip-02.mp4",
+      "start": 0.685,
+      "end": 1.219,
+      "loop": false
+    },
+    {
+      "file": "clip-03.mp4",
+      "start": 1.219,
+      "end": 1.6138,
+      "loop": false
+    },
+    {
+      "file": "clip-04.mp4",
+      "start": 1.6138,
+      "end": 1.9156,
+      "loop": false
+    },
+    {
+      "file": "clip-05.mp4",
+      "start": 1.9156,
+      "end": 2.2291,
+      "loop": false
+    },
+    {
+      "file": "clip-06.mp4",
+      "start": 2.2291,
+      "end": 2.6239,
+      "loop": false
+    },
+    {
+      "file": "clip-07.mp4",
+      "start": 2.6239,
+      "end": 2.9257,
+      "loop": false
+    },
+    {
+      "file": "clip-08.mp4",
+      "start": 2.9257,
+      "end": 3.2624,
+      "loop": false
+    },
+    {
+      "file": "clip-09.mp4",
+      "start": 3.2624,
+      "end": 3.6688,
+      "loop": false
+    },
+    {
+      "file": "clip-10.mp4",
+      "start": 3.6688,
+      "end": 3.9706,
+      "loop": false
+    },
+    {
+      "file": "clip-11.mp4",
+      "start": 3.9706,
+      "end": 4.3305,
+      "loop": false
+    },
+    {
+      "file": "clip-12.mp4",
+      "start": 4.3305,
+      "end": 4.6556,
+      "loop": false
+    },
+    {
+      "file": "clip-13.mp4",
+      "start": 4.6556,
+      "end": 5.0039,
+      "loop": false
+    },
+    {
+      "file": "clip-14.mp4",
+      "start": 5.0039,
+      "end": 5.329,
+      "loop": false
+    },
+    {
+      "file": "clip-15.mp4",
+      "start": 5.329,
+      "end": 5.7005,
+      "loop": false
+    },
+    {
+      "file": "clip-16.mp4",
+      "start": 5.7005,
+      "end": 6.1765,
+      "loop": false
+    },
+    {
+      "file": "clip-17.mp4",
+      "start": 6.1765,
+      "end": 6.4784,
+      "loop": false
+    },
+    {
+      "file": "clip-18.mp4",
+      "start": 6.4784,
+      "end": 6.8267,
+      "loop": false
+    },
+    {
+      "file": "clip-19.mp4",
+      "start": 6.8267,
+      "end": 7.1517,
+      "loop": false
+    },
+    {
+      "file": "clip-20.mp4",
+      "start": 7.1517,
+      "end": 7.5,
+      "loop": false
+    },
+    {
+      "file": "clip-21.mp4",
+      "start": 7.5,
+      "end": 7.8483,
+      "loop": false
+    },
+    {
+      "file": "clip-22.mp4",
+      "start": 7.8483,
+      "end": 8.1502,
+      "loop": false
+    },
+    {
+      "file": "clip-23.mp4",
+      "start": 8.1502,
+      "end": 8.4869,
+      "loop": false
+    },
+    {
+      "file": "clip-24.mp4",
+      "start": 8.4869,
+      "end": 8.8236,
+      "loop": false
+    },
+    {
+      "file": "clip-25.mp4",
+      "start": 8.8236,
+      "end": 9.1371,
+      "loop": false
+    },
+    {
+      "file": "clip-26.mp4",
+      "start": 9.1371,
+      "end": 9.4389,
+      "loop": false
+    },
+    {
+      "file": "clip-27.mp4",
+      "start": 9.4389,
+      "end": 9.764,
+      "loop": false
+    },
+    {
+      "file": "clip-28.mp4",
+      "start": 9.764,
+      "end": 10.0891,
+      "loop": false
+    },
+    {
+      "file": "clip-29.mp4",
+      "start": 10.0891,
+      "end": 10.4025,
+      "loop": false
+    },
+    {
+      "file": "clip-30.mp4",
+      "start": 10.4025,
+      "end": 10.7973,
+      "loop": false
+    },
+    {
+      "file": "clip-31.mp4",
+      "start": 10.7973,
+      "end": 11.1804,
+      "loop": false
+    },
+    {
+      "file": "clip-32.mp4",
+      "start": 11.1804,
+      "end": 11.4939,
+      "loop": false
+    },
+    {
+      "file": "clip-33.mp4",
+      "start": 11.4939,
+      "end": 11.8073,
+      "loop": false
+    },
+    {
+      "file": "clip-34.mp4",
+      "start": 11.8073,
+      "end": 12.144,
+      "loop": false
+    },
+    {
+      "file": "clip-35.mp4",
+      "start": 12.144,
+      "end": 12.4459,
+      "loop": false
+    },
+    {
+      "file": "clip-36.mp4",
+      "start": 12.4459,
+      "end": 12.7478,
+      "loop": false
+    },
+    {
+      "file": "clip-37.mp4",
+      "start": 12.7478,
+      "end": 13.033333333333333,
+      "loop": false
+    }
+  ],
+  "no_repeat": true,
+  "wall_images": []
+}

@@ -1,0 +1,50 @@
+{
+  "file": "film.mp4",
+  "sha256": "0e76191f0b6775155c2114fcb9d78ab88e3636d3ef85b4e8e95e8f4a35a7331f",
+  "bytes": 11509767,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration": 13.03,
+  "decoded_frames": 391,
+  "decode_exit_code": 0,
+  "audio_stereo_48khz": true,
+  "audio_peak_dbfs": -10.0,
+  "audio_mean_dbfs": -19.3,
+  "expected_duration": 13.033333333333333,
+  "expected_frames": 391,
+  "audio_source_correlation": 0.9983238187951031,
+  "audio_matches_declared_music": true,
+  "music_tracks": [
+    {
+      "title": "FLY HIGH!!",
+      "artist": "BURNOUT SYNDROMES",
+      "source": "https://www.bilibili.com/video/BV1Hy4y1S75z/",
+      "uploader": "索尼音乐中国",
+      "source_in": 54,
+      "duration": 13.033333333333333,
+      "source_sha256": "fe691d92d2231bbed31be2035583244f79f559ef021aef45401d10f7406d10cc"
+    }
+  ],
+  "uniqueness": {
+    "passed": true,
+    "unique_assets": 37,
+    "unique_main_shots": 37,
+    "unique_wall_slots": 0,
+    "duplicate_file_hashes": 0,
+    "reused_scene_ids": 0,
+    "overlapping_source_intervals": 0,
+    "looping_shots": 0,
+    "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+  },
+  "media_checks_pass": true,
+  "review_frames_from_encoded_video": [
+    0.9,
+    3.207,
+    5.513,
+    7.82,
+    10.127,
+    12.433
+  ],
+  "visual_review": "See storyboard and actual playback; structural checks do not grade aesthetics."
+}

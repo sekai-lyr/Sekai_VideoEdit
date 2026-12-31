@@ -1,0 +1,269 @@
+{
+  "version": "0.2.0",
+  "reference_id": 10,
+  "name": "旋框数字卡点",
+  "effect": "rotating-square",
+  "duration": 12.0,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "working_resolution": [
+    960,
+    540
+  ],
+  "seed": 20261111,
+  "sources": [
+    {
+      "file": "assets/clip-00.mp4",
+      "sha256": "52dd70b66ec042398d9a88897d45a1d7b6dba842590bf6714e1309a64f190f67",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-01.mp4",
+      "sha256": "7ab9ab11f6ac4922516b56b1aff1f679503c91e98334837d80c0b2b81365129e",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-02.mp4",
+      "sha256": "3dbed8e0495177b8ebdf6b8ed208737dae65927a535315408008e250d8c765cd",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-03.mp4",
+      "sha256": "d9472748725f9ea2d9abc7a5f34a164c2b218e2b02af8b2ae8a7283cf3ba882a",
+      "usage": "main"
+    },
+    {
+      "file": "assets/clip-04.mp4",
+      "sha256": "ca9ebcf5c22b83dc20c26a6dabd9dc14fca18fdbf8e9a6b6b53003f40a079b75",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-05.mp4",
+      "sha256": "99a4a5f5aa673d2e87c3bb77f91b7d61804fef8f9250e09d32868273bd1d8e6d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-06.mp4",
+      "sha256": "b5e99b012f60f154f8eb16be59948751b130565c438d544d869aa08443983bfd",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-07.mp4",
+      "sha256": "6890162cc0093565cb33f397e565448fba95f4ee6626cd14c6c4a14adf28ed44",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-08.mp4",
+      "sha256": "eebea2cbbc7d15153df24cffda92c468d0a3e0dffafb26662ce317aac062bd3d",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-09.mp4",
+      "sha256": "0c7cf6dd7cd8a9b83c2b3bfe571a4a482cfba971e9a7308633f4404c9eb45be4",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-10.mp4",
+      "sha256": "4e5cb91b393ddacf3826a72a23ac1419f224668b5485b0a3df41d89c9637eb17",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-11.mp4",
+      "sha256": "4ecc05bc3b309e0834a96b6f4a9cad1861d623692be9ee9896d1aa7dca1d2222",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-12.mp4",
+      "sha256": "bcaa7a37a9035124267431c924d850447f0824f6b1e62790eb0bc2282a767279",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-13.mp4",
+      "sha256": "c8a1e29f18d281240b3d4acddcbb8f5558fb0960c5856d9e3a881a2c7ed9a5d1",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-14.mp4",
+      "sha256": "50a3bf3626fa070b8c408c44f03fa028c300d9e7394c8ecba75d2cff269e2ca6",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-15.mp4",
+      "sha256": "3aa5e4f8a2b8b961bd7a2c4a6143e307bce94f3655b9491a2d2254cb8eb6a12f",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-16.mp4",
+      "sha256": "84f358b272fcc58bb2f5a3515a7fb21bd1cad780d582e2d4ea453ff9b0c9bbcb",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-17.mp4",
+      "sha256": "de90c2b07676da2b87dc675916e67111472d61511891d5ba4faae65591822fa6",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-18.mp4",
+      "sha256": "0a042188f6d6557ba5a14410b8aa552de870beec109d50419719e0ebb432ff23",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-19.mp4",
+      "sha256": "b133a346e70cfff37fd570718e71d40414ca888351cd7bdbe55c5a3912cd70d8",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-20.mp4",
+      "sha256": "0864194a69059f7527bd84e57e61e481c87b56a90911161ebb96cd9cc5fed618",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-21.mp4",
+      "sha256": "ee4f4d70c0a07ed7027cf435ecb7b6c9edfc419ed9c9c55646ecc522732d5d5e",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-22.mp4",
+      "sha256": "bba0dd24434d3d4087d2e5830fe591c9d43598c6f35354bf6650229a5af0c80e",
+      "usage": "still"
+    },
+    {
+      "file": "assets/clip-23.mp4",
+      "sha256": "ffdfe6d32d8b6ace7112412c0d876aa092eab314e8f6a5590a1b73832cc910ca",
+      "usage": "still"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3,
+      "source": 0
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "source": 1
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "source": 2
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "source": 3
+    }
+  ],
+  "heart_positions": [
+    [
+      220,
+      100.0
+    ],
+    [
+      325,
+      100.0
+    ],
+    [
+      535,
+      100.0
+    ],
+    [
+      640,
+      100.0
+    ],
+    [
+      115,
+      180.0
+    ],
+    [
+      220,
+      180.0
+    ],
+    [
+      325,
+      180.0
+    ],
+    [
+      430,
+      180.0
+    ],
+    [
+      535,
+      180.0
+    ],
+    [
+      640,
+      180.0
+    ],
+    [
+      745,
+      180.0
+    ],
+    [
+      220,
+      260.0
+    ],
+    [
+      325,
+      260.0
+    ],
+    [
+      430,
+      260.0
+    ],
+    [
+      535,
+      260.0
+    ],
+    [
+      640,
+      260.0
+    ],
+    [
+      325,
+      340.0
+    ],
+    [
+      430,
+      340.0
+    ],
+    [
+      535,
+      340.0
+    ],
+    [
+      430,
+      420.0
+    ]
+  ],
+  "reference": {
+    "id": 10,
+    "file": "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399276072 (1).mp4",
+    "duplicates": [
+      "F:\\Sekai_Data\\Sekai_Download\\微信视频合集\\mmexport1794399276072.mp4"
+    ],
+    "duration": 18.033333333333335,
+    "sha256": "5f73b6f7eea11bed1b6839a2ce71a0ba08228a16e9b855f8b344b74a115251d8"
+  },
+  "visual": "纯色背景上两个细白正方框以不同角速度旋转，中心数字快速切换，四周细框与角落True love排版。",
+  "timing": "0–1灰光开场；1–11每0.7秒换底色和数字；双框持续旋转，末秒黑底小字收尾。",
+  "status": "rendered-technical-verification-passed-keyframes-reviewed",
+  "provenance_file": "sources.json",
+  "anime": "欢迎来到实力至上主义教室",
+  "season": 3,
+  "anime_short": "实教",
+  "anime_roman": "CLASSROOM",
+  "music": {
+    "title": "Minor Piece",
+    "source": "https://www.bilibili.com/video/BV1KWRLBsEBb/?p=5",
+    "source_in": 20,
+    "duration": 12,
+    "anime": "欢迎来到实力至上主义教室",
+    "season": 3
+  },
+  "material_key": "elite-s3-scenes"
+}
