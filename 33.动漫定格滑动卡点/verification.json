@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "uniqueness": {
+    "passed": true,
+    "unique_assets": 8,
+    "unique_main_shots": 8,
+    "unique_wall_slots": 0,
+    "duplicate_file_hashes": 0,
+    "reused_scene_ids": 0,
+    "overlapping_source_intervals": 0,
+    "looping_shots": 0,
+    "scope": "This export: asset hashes, recorded source scenes/ranges and schedule. Not semantic recognition of all animation artwork."
+  },
+  "full_decode": true,
+  "width": 1920,
+  "height": 1080,
+  "duration": 14.0,
+  "audio": "aac",
+  "audio_rms": 0.3116990029811859,
+  "heard_by_agent": false,
+  "working_size": [
+    960,
+    540
+  ],
+  "native_1080_detail": false
+}

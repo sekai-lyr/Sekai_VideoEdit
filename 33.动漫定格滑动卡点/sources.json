@@ -1,0 +1,17 @@
+{
+  "reference": {
+    "name": "02-freeze",
+    "source_url": "https://v.douyin.com/zGZCvCVF6SI/",
+    "id": "7702646828131431531",
+    "status": "id_resolved"
+  },
+  "anime": "你的名字",
+  "sekai_evidence": [
+    {
+      "title": "你的名字",
+      "source_file": "sekai-20260512-screenshot-anime-seed.sql",
+      "user": "sekai"
+    }
+  ],
+  "material_origin": "Previously downloaded online anime clips; real source URL and ranges in assets/sources.json"
+}

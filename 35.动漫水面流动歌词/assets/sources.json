@@ -1,0 +1,108 @@
+{
+  "sources": [
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep500908?theme=movie",
+      "source_in": 1.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV12Y4y1Y7g9__official@1.00-4.00",
+      "title": "天气之子 精彩看点 5",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-00.mp4",
+      "role": "main",
+      "sha256": "f36885a68c96808a4c5296f0d7c1fdcafbbcfe938e2509eddf1fa9165450192c"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep500864?theme=movie",
+      "source_in": 7.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1mY411P73S__official@7.00-10.00",
+      "title": "天气之子 精彩看点 2",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-01.mp4",
+      "role": "main",
+      "sha256": "9a46113178062653b8921f590643077359fa71cd80a62889e1f36d7509a1c6cf"
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1wb411M7br/",
+      "source_in": 38.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1wb411M7br@38.00-41.00",
+      "title": "《天气之子》官方预告片",
+      "uploader": "光影的视界",
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-02.mp4",
+      "role": "main",
+      "sha256": "6d24539b7bfc368b821de5797f90762e6c2ba143cc3857fb380276727e74d11e"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep500858?theme=movie",
+      "source_in": 13.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1HA4y1D78N__official@13.00-16.00",
+      "title": "天气之子 精彩看点 1",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-03.mp4",
+      "role": "main",
+      "sha256": "1078ac13cd2463dedd68d38417932d901767e67b0c3e4122b7c4b9888207247f"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep743889?theme=movie",
+      "source_in": 38.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV17Y4y1D7eK__p01@38.00-41.00",
+      "title": "精彩看点20 身体愈发透明 要进入那片光芒之中",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-04.mp4",
+      "role": "main",
+      "sha256": "7fc65e2722d7882d9f8fe9d02efc02944682478e2b131beda5ea273b95de6d55"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep743890?theme=movie",
+      "source_in": 28.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1dm4y1r7nY__official@28.00-31.00",
+      "title": "精彩看点21 那顿晚饭是最美味的 孤身一人来到东京",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-05.mp4",
+      "role": "main",
+      "sha256": "c8cb97e88a84b78f2550abe46e5f055bf7232d74a770f33cb1077b282699b1e9"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep500883?theme=movie",
+      "source_in": 40.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1ou411k7yp__official@40.00-43.00",
+      "title": "天气之子 精彩看点 4",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-06.mp4",
+      "role": "main",
+      "sha256": "9b6d437f9cf1afac3d833ecde92055e12bcb01ad731c09ec3df5790f442ea419"
+    },
+    {
+      "source": "https://www.bilibili.com/bangumi/play/ep500864?theme=movie",
+      "source_in": 34.0,
+      "duration": 3.0,
+      "scene_id": "weather__BV1mY411P73S__official@34.00-37.00",
+      "title": "天气之子 精彩看点 2",
+      "uploader": null,
+      "width": 1920,
+      "height": 1080,
+      "file": "clip-07.mp4",
+      "role": "main",
+      "sha256": "7e6f76e35b2c45a191706b1cba0ae7d4c418da31f45e2b302db81f8a431570fd"
+    }
+  ]
+}
